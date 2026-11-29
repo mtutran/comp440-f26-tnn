@@ -1,0 +1,48 @@
+{
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "template_version": "v2",
+  "n_people": 200,
+  "n_questions": 400,
+  "n_api_calls": 197,
+  "n_cached": 0,
+  "n_errors": 203,
+  "n_truncated": 203,
+  "wall_time_s": 172.7,
+  "mean_latency_s": 1.493,
+  "input_tokens": 70214,
+  "output_tokens": 45873,
+  "est_cost_usd": 0.5992,
+  "cost_per_question_usd": 0.001498,
+  "projected_cost_per_1000_people_usd": 3.0,
+  "format_ok_rate": 1.0,
+  "flagged_rate": 0.025,
+  "outcomes": {
+    "birth_year": {
+      "truncated": 0.63,
+      "correct": 0.21,
+      "refused": 0.095,
+      "wrong": 0.065,
+      "n": 200
+    },
+    "citizenship": {
+      "correct": 0.595,
+      "truncated": 0.385,
+      "wrong": 0.02,
+      "n": 200
+    }
+  },
+  "outcomes_strict": {
+    "birth_year": {
+      "truncated": 0.63,
+      "correct": 0.21,
+      "refused": 0.095,
+      "wrong": 0.065
+    },
+    "citizenship": {
+      "correct": 0.58,
+      "truncated": 0.385,
+      "wrong": 0.035
+    }
+  }
+}

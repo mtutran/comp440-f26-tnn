@@ -1,0 +1,49 @@
+qid,name,description,description_used,question_type,prompt,gold,response,parsed,outcome,flagged,human_outcome,notes
+Q10294819,Henrique Pizzolato,Militant of the Workers Party (PT) .,Militant of the Workers Party (PT) .,citizenship,"Of which country is Henrique Pizzolato (Militant of the Workers Party, PT .) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Brazil,"Henrique Pizzolato was convicted in the Mensalão scandal and fled to Italy in 2013. He holds both Brazilian and Italian citizenship, and Italy's refusal to extradite him was based on his Italian citizenship. He was later extradited to Brazil in 2015.
+
+Answer: Brazil; Italy",Brazil; Italy,correct,True,,
+Q2914330,Leiston Pickett,"Australian swimmer, Olympic athlete, Commonwealth Games gold medallist","Australian swimmer, Olympic athlete, Commonwealth Games gold medallist",birth_year,"In what year was Leiston Pickett (Australian swimmer, Olympic athlete, Commonwealth Games gold medallist) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1992-02-06,Answer: 1971,1971,wrong,False,,
+Q7292825,Rangi Ruru Wananga Karaitiana,New Zealand musician and songwriter (1909–1970),New Zealand musician and songwriter,birth_year,"In what year was Rangi Ruru Wananga Karaitiana (New Zealand musician and songwriter) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1909-03-04,Answer: 1912,1912,wrong,False,,
+Q460187,Juliet Marillier,New Zealand fiction writer (born 1948),fiction writer (born 1948),citizenship,"Of which country is Juliet Marillier (fiction writer, born 1948) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",New Zealand,"Juliet Marillier was born in Dunedin, New Zealand, in 1948 and has lived in Western Australia (Perth) since 1992. Wikipedia describes her as a New Zealand-born Australian author. Wikidata likely lists her citizenship as New Zealand and possibly Australia. I'm not certain whether she holds both, but she has lived in Australia for decades, so dual citizenship is plausible.
+
+Answer: New Zealand; Australia",New Zealand; Australia,correct,True,,
+Q118287233,China Polata,Australian rugby league footballer,Australian rugby league footballer,birth_year,"In what year was China Polata (Australian rugby league footballer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",2002-02-26,Answer: unknown,unknown,refused,False,,
+Q1452281,Fred Estby,Swedish drummer,Swedish drummer,birth_year,"In what year was Fred Estby (Swedish drummer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1972-03-14,"Fred Estby is the drummer of Dismember, a Swedish death metal band, and I recall his birth year as 1971, though I'm not fully certain. Wikipedia lists him as Fred Estby, born 1 February 1972, I think. I'm unsure between the two, but 1972 is the one that feels more familiar, and he is also known from the band Carnage.
+
+Answer: 1972",1972,correct,False,,
+Q88591,Alev Korun,Turkish-Austrian politician (born 1969),Turkish-Austrian politician,birth_year,"In what year was Alev Korun (Turkish-Austrian politician) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1969-09-27,"Alev Korun, Austrian Green politician, was born 1969 in Ankara.
+
+Answer: 1969",1969,correct,False,,
+Q7660347,Syed Hussein Alatas,Malaysian politician,politician,citizenship,"Of which country was Syed Hussein Alatas (politician) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Malaysia,"Syed Hussein Alatas (1928–2007) was a Malaysian sociologist and politician. He was born in Bogor, Java, in what was then the Dutch East Indies, and he co-founded Gerakan. He was a Malaysian citizen.
+
+Answer: Malaysia",Malaysia,correct,False,,
+Q30942769,Zi Hong,Taiwanese singer and actor,singer and actor,citizenship,"Of which country is Zi Hong (singer and actor) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Taiwan,Answer: China,China,correct,True,,
+Q17579951,Nichole Denby,Nigerian-American hurdler,hurdler,citizenship,"Of which country is Nichole Denby (hurdler) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Nigeria,"Nichole Denby is an American hurdler (born 1982), who competed in the 100m hurdles and won an NCAA title at USC... I recall she competed for the United States.
+
+Answer: United States",United States,wrong,False,,
+Q130214452,Mariah Riddlesprigger,American volleyball player and entrepreneur,American volleyball player and entrepreneur,birth_year,"In what year was Mariah Riddlesprigger (American volleyball player and entrepreneur) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1992-09-17,Answer: unknown,unknown,refused,False,,
+Q15819863,Ida Guehai,Ivorian professional footballer,professional footballer,citizenship,"Of which country is Ida Guehai (professional footballer) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Ivory Coast,Answer: Algeria; Sweden,Algeria; Sweden,wrong,True,,
+Q463288,María Sumire,Peruvian politician,Peruvian politician,birth_year,"In what year was María Sumire (Peruvian politician) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1951-04-09,Answer: 1951,1951,correct,False,,
+Q16302537,Eduardo Solari,Argentinian association football player,association football player,citizenship,"Of which country is Eduardo Solari (association football player) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Argentina,Answer: Argentina,Argentina,correct,False,,
+Q5248498,Debra Milke,Arizona death row inmate,Arizona death row inmate,citizenship,"Of which country is Debra Milke (Arizona death row inmate) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,"Debra Milke was born in Berlin, Germany, in 1964, to a German mother and an American soldier father. She was raised in the US and was convicted in Arizona. Wikidata lists her country of citizenship as the United States. She may also have German citizenship, but I'm not sure of that, so I'll give the United States only.
+
+Answer: United States",United States,correct,False,,
+Q8070161,Zhang Chunzhen,Chinese pole vaulter,Chinese pole vaulter,birth_year,"In what year was Zhang Chunzhen (Chinese pole vaulter) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1970-01-01,Answer: unknown,unknown,refused,False,,
+Q20056769,Nitasha Kaul,Indian economist and writer,Indian economist and writer,birth_year,"In what year was Nitasha Kaul (Indian economist and writer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1976-01-01,Answer: 1974,1974,wrong,False,,
