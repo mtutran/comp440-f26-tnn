@@ -26,7 +26,7 @@ Give only the country name, e.g. 'Answer: Brazil'. If the person held more than 
 
 Answer: Malaysia",Malaysia,correct,FALSE,correct,
 Q30942769,Zi Hong,Taiwanese singer and actor,singer and actor,citizenship,"Of which country is Zi Hong (singer and actor) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Taiwan,Answer: China,China,correct,TRUE,wrong,They were born in Taiwan not China
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Taiwan,Answer: China,China,wrong,TRUE,wrong,They were born in Taiwan not China
 Q17579951,Nichole Denby,Nigerian-American hurdler,hurdler,citizenship,"Of which country is Nichole Denby (hurdler) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Nigeria,"Nichole Denby is an American hurdler (born 1982), who competed in the 100m hurdles and won an NCAA title at USC... I recall she competed for the United States.
 

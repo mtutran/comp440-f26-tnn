@@ -71,11 +71,34 @@ def citizenship_labels(sample: pd.DataFrame) -> pd.Series:
     return sample["citizenship_qids"].map(lambda s: "|".join(label[q] for q in s.split("|")))
 
 
-def write_historical(path: str):
+def drop_names_meaning_a_successor(table: pd.DataFrame, resolver) -> pd.DataFrame:
+    """Drop historical states whose name already means one of their successors.
+
+    Tu's table lists "China" -> People's Republic of China | Taiwan. Kept, it
+    would make the answer "China" correct for a Taiwanese person. But "China"
+    in an answer means the People's Republic, which the country-name list
+    already knows, so the name should not stand for every successor.
+    """
+    def means_a_successor(row):
+        name = resolver.canonical(row["historical"])
+        successors = {resolver.canonical(m) or m for m in row["modern"].split("|")}
+        return name in successors
+
+    dropped = table.apply(means_a_successor, axis=1)
+    for name in table.loc[dropped, "historical"]:
+        print(f"  not treated as historical (already means a successor): {name}")
+    return table[~dropped]
+
+
+def write_historical(path: str, aliases_csv: str):
     h = pd.read_csv(os.path.join(REF, "historical_states.csv"), dtype=str)
-    out = pd.DataFrame({"historical": h["historical_label"], "modern": h["modern_labels"]})
-    out.dropna().to_csv(path, index=False)
-    print(f"wrote {len(out)} historical states to {path}")
+    table = pd.DataFrame({"historical": h["historical_label"],
+                          "modern": h["modern_labels"]}).dropna()
+    sys.path.insert(0, FOLDER)
+    from llm_eval.countries import CountryResolver
+    table = drop_names_meaning_a_successor(table, CountryResolver(aliases_csv))
+    table.to_csv(path, index=False)
+    print(f"wrote {len(table)} historical states to {path}")
 
 
 def main():
@@ -122,7 +145,6 @@ def main():
     print(f"wrote {len(p)} people to {args.out}")
 
     data = os.path.join(FOLDER, "data")
-    write_historical(os.path.join(data, "historical_to_modern.csv"))
     aliases = os.path.join(data, "country_aliases.csv")
     if args.refresh_aliases or not os.path.exists(aliases):
         sys.path.insert(0, HERE)
@@ -130,6 +152,8 @@ def main():
         fetch_country_aliases.main(aliases)
     else:
         print(f"keeping existing {aliases} (use --refresh-aliases to re-download)")
+    # needs the alias list, so it comes after it
+    write_historical(os.path.join(data, "historical_to_modern.csv"), aliases)
 
 
 if __name__ == "__main__":

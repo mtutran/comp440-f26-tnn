@@ -1,0 +1,5 @@
+qid,name,description,description_used,question_type,prompt,gold,response,parsed,outcome,flagged,human_outcome,notes,checker,disagree
+Q17579951,Nichole Denby,Nigerian-American hurdler,hurdler,citizenship,"Of which country is Nichole Denby (hurdler) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Nigeria,"Nichole Denby is an American hurdler (born 1982), who competed in the 100m hurdles and won an NCAA title at USC... I recall she competed for the United States.
+
+Answer: United States",United States,wrong,False,correct,"Gold response is incomplete, she is also a US citizen (wikipedia).",Nadezhda,True

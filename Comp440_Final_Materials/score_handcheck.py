@@ -58,6 +58,9 @@ def main(out_dir):
     for qt, s in df.groupby("question_type"):
         print(f"  {qt:12s} {int(s['disagree'].sum())}/{len(s)} = {s['disagree'].mean():.1%}")
     if "flagged" in df:
+        # Google Sheets / Excel save booleans as TRUE/FALSE; normalize to True/False
+        df["flagged"] = df["flagged"].str.strip().str.lower().map(
+            {"true": "True", "false": "False"}).fillna(df["flagged"])
         print("\nBy grader flag (flagged rows were over-sampled):")
         err = {}
         for fl, s in df.groupby("flagged"):
