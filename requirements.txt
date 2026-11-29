@@ -1,5 +1,9 @@
-pandas
-requests
-SPARQLWrapper
-matplotlib
-datasets
+# Python 3.10+.  Install with:  make setup   (or: pip install -r requirements.txt)
+pandas>=2.0        # every step: CSV tables
+numpy              # sampling and coverage statistics
+requests>=2.28     # Wikidata, QLever, Wikipedia and Anthropic APIs
+pytest>=7          # tests (make test)
+
+# exploration/ only (first look at PopQA)
+datasets           # downloads PopQA from Hugging Face
+matplotlib         # figures/popularity.png
