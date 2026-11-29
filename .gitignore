@@ -1,1 +1,14 @@
+# Python
 .venv/
+__pycache__/
+.pytest_cache/
+
+# secrets: the API key lives in the shell settings, never in the repo
+.env
+*.key
+
+# LLM answer cache + spending record (only one computer runs queries; back it up)
+cache/
+
+# macOS
+.DS_Store

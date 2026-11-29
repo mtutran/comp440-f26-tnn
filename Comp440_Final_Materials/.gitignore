@@ -1,5 +1,0 @@
-.env
-*.key
-cache/
-__pycache__/
-.pytest_cache/

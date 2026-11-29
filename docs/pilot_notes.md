@@ -33,7 +33,7 @@ Tu's `data/reference/historical_states.csv` has a row "China" -> People's Republ
 of China | Taiwan (China as a historical whole). Once the grader accepted states
 with several successors, any answer "China" matched gold "Taiwan".
 
-Fix (`prepare_pilot_input.py`): a historical name that the country-name list
+Fix (`llm_eval/prepare_input.py`): a historical name that the country-name list
 already resolves to one of its own successors means that country, so it is not
 expanded. This drops three rows: China (-> PRC), Republic of China (-> Taiwan),
 Republic of Egypt (-> Egypt, no change). The pilot was re-graded from the cache
