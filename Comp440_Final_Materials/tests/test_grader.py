@@ -104,3 +104,11 @@ def test_historical_state_with_several_successors(tmp_path):
 
 def test_cabo_verde_alias():
     assert G.grade("citizenship", "Answer: Cabo Verde", "Cape Verde").outcome == CORRECT
+
+
+def test_truncated_replies_count_toward_past_spending(tmp_path):
+    from llm_eval.query import LLMClient
+    db = str(tmp_path / "cache.sqlite")
+    c = LLMClient("mock", "m", cache_path=db, price_in=2, price_out=10)
+    c.cache.log_uncached("mock", "m", 1_000_000, 100_000, "truncated")
+    assert abs(LLMClient("mock", "m", cache_path=db, price_in=2, price_out=10).spent_before - 3.0) < 1e-9

@@ -64,8 +64,9 @@ def main():
                     choices=list(QUESTION_TYPES))
     ap.add_argument("--limit", type=int, help="only the first N people (e.g. 200 for the pilot)")
     ap.add_argument("--workers", type=int, default=4, help="parallel requests")
-    ap.add_argument("--max-tokens", type=int, default=150,
-                    help="raise this (e.g. 1024) for reasoning models")
+    ap.add_argument("--max-tokens", type=int, default=2048,
+                    help="reply ceiling, including Sonnet 5.5's hidden reasoning (pilot: "
+                         "hard questions used ~290 tokens, max 513; 150 cut half off)")
     ap.add_argument("--temperature", type=float, default=None,
                     help="leave unset for Claude Sonnet 5.5, which doesn't accept it")
     ap.add_argument("--cache", default="cache/llm_cache.sqlite")
@@ -73,8 +74,9 @@ def main():
     ap.add_argument("--price-out", type=float, default=0.0, help="USD per 1M output tokens")
     ap.add_argument("--max-cost", type=float,
                     help="hard cap in USD for THIS run; stops making calls before exceeding it")
-    ap.add_argument("--max-total-cost", type=float,
-                    help="hard cap in USD across ALL runs of this model (counted from the cache)")
+    ap.add_argument("--max-total-cost", type=float, default=30.0,
+                    help="hard cap in USD across ALL runs of this model (counted from the "
+                         "cache); default $30 = the project budget")
     ap.add_argument("--yes", action="store_true", help="skip the cost confirmation prompt")
     ap.add_argument("--raw-descriptions", action="store_true",
                     help="don't remove answer leaks from descriptions (not recommended)")
@@ -142,7 +144,7 @@ def _run(args, people, gold_col, client, grader, out):
     print(f"New API calls needed: {len(new)} (the other {len(jobs) - len(new)} are cached, free)")
     if args.price_in or args.price_out:
         print(f"Worst-case cost of this run: ${worst:.2f}   "
-              f"(already spent on this model, from the cache: ${client.spent_before:.2f})")
+              f"(already spent on this model, from the cache log: ${client.spent_before:.2f})")
         if args.max_cost is not None:
             print(f"Run cap (--max-cost): ${args.max_cost:.2f}")
         if args.max_total_cost is not None:
@@ -219,7 +221,8 @@ def _run(args, people, gold_col, client, grader, out):
     n_trunc = int((df["error"] == "truncated").sum())
     if n_trunc:
         print(f"\n{n_trunc} replies were CUT OFF at --max-tokens {args.max_tokens} and not graded. "
-              "Rerun with a bigger --max-tokens (e.g. 300); they'll be asked again.")
+              "Rerun with a bigger --max-tokens; every question is then asked again at the new "
+              "setting, so check the cost estimate first.")
     errs = df.loc[df["error"].notna() & ~df["error"].isin(["budget_exceeded", "truncated"]), "error"]
     if len(errs):
         print(f"\n{len(errs)} questions FAILED. Error message(s):")

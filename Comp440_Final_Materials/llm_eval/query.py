@@ -100,6 +100,13 @@ class ResponseCache:
                 " key TEXT PRIMARY KEY, provider TEXT, model TEXT,"
                 " prompt TEXT, response_json TEXT, created_at REAL)"
             )
+            # Calls we paid for but didn't save as answers (cut-off replies),
+            # so past spending still counts them.
+            self._conn.execute(
+                "CREATE TABLE IF NOT EXISTS uncached_spend ("
+                " provider TEXT, model TEXT, input_tokens INTEGER,"
+                " output_tokens INTEGER, reason TEXT, created_at REAL)"
+            )
             self._conn.commit()
 
     @staticmethod
@@ -139,6 +146,23 @@ class ResponseCache:
                 (provider, model),
             ).fetchall()
         return [json.loads(j) for (j,) in rows]
+
+    def log_uncached(self, provider, model, input_tokens, output_tokens, reason):
+        """Records a billed call that isn't saved as an answer (e.g. a cut-off reply)."""
+        with self._lock:
+            self._conn.execute(
+                "INSERT INTO uncached_spend VALUES (?, ?, ?, ?, ?, ?)",
+                (provider, model, input_tokens, output_tokens, reason, time.time()),
+            )
+            self._conn.commit()
+
+    def uncached_for(self, provider, model):
+        """(input_tokens, output_tokens) of every billed-but-unsaved call for one model."""
+        with self._lock:
+            return self._conn.execute(
+                "SELECT input_tokens, output_tokens FROM uncached_spend"
+                " WHERE provider = ? AND model = ?", (provider, model),
+            ).fetchall()
 
     def __len__(self):
         with self._lock:
@@ -297,9 +321,10 @@ class LLMClient:
             Newer Claude models like Sonnet 5.5 don't allow setting it, so
             only set it for a model that accepts it (e.g. 0.0 for the most
             likely answer every time).
-        max_tokens: the longest reply allowed. 150 leaves room for Sonnet 5.5,
-            which sometimes explains before answering (32 was too short and
-            cut answers off), while still keeping each call cheap
+        max_tokens: the longest reply allowed, including Sonnet 5.5's hidden
+            reasoning, which is billed as output. 150 cut off half the pilot's
+            answers (hard questions used ~290 tokens, up to 513), so the
+            default is 2048. It's a ceiling: you pay only for tokens used.
         price_in, price_out: dollars per million tokens (Sonnet 5.5: 2 and 10)
         max_cost: max dollars for this run
         max_total_cost: max dollars for all runs together
@@ -307,7 +332,7 @@ class LLMClient:
 
     def __init__(self, provider, model, cache_path="cache/llm_cache.sqlite",
                  base_url=None, api_key_env=None,
-                 temperature=None, max_tokens=150,
+                 temperature=None, max_tokens=2048,
                  max_retries=6, timeout=60.0,
                  system_prompt=SYSTEM_PROMPT,
                  price_in=0.0, price_out=0.0,
@@ -359,10 +384,13 @@ class LLMClient:
     def cache_spend(self):
         """
         How much we've already spent on this model in past runs.
-        Every answer in the cache was paid for once, so we just add them up.
+        Every answer in the cache was paid for once, so we add them up, plus
+        the cut-off replies we paid for but didn't save.
         """
-        return sum(self.cost(d.get("input_tokens"), d.get("output_tokens"))
-                   for d in self.cache.responses_for(self.provider, self.model))
+        saved = sum(self.cost(d.get("input_tokens"), d.get("output_tokens"))
+                    for d in self.cache.responses_for(self.provider, self.model))
+        return saved + sum(self.cost(i, o)
+                           for i, o in self.cache.uncached_for(self.provider, self.model))
 
     def _worst_case(self, user):
         """
@@ -457,6 +485,7 @@ class LLMClient:
                 # save it. Rerunning with a bigger --max-tokens asks it again.
                 if stop == "max_tokens":
                     resp.error = "truncated"
+                    self.cache.log_uncached(self.provider, self.model, tin, tout, "truncated")
                     return resp
                 self.cache.put(key, self.provider, self.model, user, asdict(resp))
                 return resp

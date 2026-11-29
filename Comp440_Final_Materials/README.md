@@ -106,7 +106,7 @@ python scripts/prepare_pilot_input.py
 # real pilot: 200 people x 2 question types
 python run_eval.py --people data/pilot_input.csv --limit 200 \
   --provider anthropic --model claude-sonnet-5-5 --price-in 2 --price-out 10 \
-  --max-cost 1 --max-total-cost 10 \
+  --max-cost 2 --max-total-cost 30 \
   --historical-csv data/historical_to_modern.csv \
   --aliases-csv data/country_aliases.csv \
   --out results/pilot_sonnet
@@ -117,19 +117,33 @@ Check the model's current per-million-token prices before you fill in
 works with any OpenAI-compatible endpoint (Together, Groq, OpenRouter, a local
 Ollama server at `http://localhost:11434/v1`). Use `--provider anthropic` for
 Claude models. The proposal calls for two models of different sizes, so run
-the command once per model with a different `--out`. For reasoning models,
-raise `--max-tokens` (e.g. 1024), or they may be cut off before answering.
+the command once per model with a different `--out`.
+
+### Reply limit (`--max-tokens`, default 2048)
+
+Sonnet 5.5 reasons silently before answering, and that hidden reasoning counts
+toward the reply limit and is billed as output. In the first pilot (limit 150),
+203 of 400 replies were cut off before answering, more often for low-coverage
+people, which would bias the results. Re-asking 20 of them at 2048 tokens: none
+were cut off; they used 286 tokens on average (max 513). Easy questions use ~80.
+The limit is a ceiling, not what you pay: you're billed only for tokens used.
+Changing it changes the cache key, so every question is asked again.
 
 ### Spending limits
 
 Before sending anything, the script prints how many new calls are needed and the
 worst-case cost, then asks `Proceed? [y/N]` (skip with `--yes`). Two hard caps:
 
-- `--max-cost 1.00`: this run never spends more than $1.00
-- `--max-total-cost 10.00`: all runs of this model together never pass $10.00
-  (past spending is counted from the cache, so keep using the same cache file)
+- `--max-cost 2.00`: this run never spends more than $2.00 (no default; pass it)
+- `--max-total-cost 30.00` (**default**, the project budget): all runs of this model
+  together never pass $30. Past spending is counted from the cache, including
+  cut-off replies that were billed but not saved, so:
+  - run every query from **one computer** with the **same cache file**
+    (`cache/llm_cache.sqlite`, not in git; back it up, don't delete it)
+  - a second model gets its own $30 count: lower the cap per model to split the budget
 
-Both need `--price-in` and `--price-out`. The script reserves each call's worst case
+Both need `--price-in` and `--price-out` (Sonnet 5.5: 2 and 10); without them the
+script refuses to run. The script reserves each call's worst case
 (`--max-tokens` of output) before sending it, so it stops just under the cap. Questions
 it didn't ask are marked `not_asked`. Raise the cap and rerun to finish them, and
 answered questions won't be re-billed. The caps count what this script spends; they
