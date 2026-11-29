@@ -1,6 +1,6 @@
 # Does an LLM know less about less-covered people?
 
-COMP 440 final project (Fall 2026): Nadezhda Dominguez Salinas, Tu Tran, Nayla.
+COMP 440 final project (Fall 2026): Nadezhda Dominguez Salinas, Tu Tran, Nayla Trigueros Ortiz
 
 **Question.** When a large language model answers simple factual questions about
 people (birth year, citizenship), does its accuracy track how much English
