@@ -1,45 +1,45 @@
 qid,name,description,description_used,question_type,prompt,gold,response,parsed,outcome,flagged,human_outcome,notes
 Q109657102,Jacob Farrell,Australian soccer player,Australian soccer player,birth_year,"In what year was Jacob Farrell (Australian soccer player) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",2002-11-19,Answer: 1996,1996,wrong,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",2002-11-19,Answer: 1996,1996,wrong,False,wrong,
 Q107116489,Karen Vega,Mexican model,model,citizenship,"Of which country is Karen Vega (model) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Mexico,Answer: unknown,unknown,refused,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Mexico,Answer: unknown,unknown,refused,False,refused,
 Q507894,Andy Thomas,Australian astronaut,astronaut,citizenship,"Of which country is Andy Thomas (astronaut) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States|Australia,"Andy Thomas, born in Adelaide, Australia, is an Australian-born NASA astronaut. He became a naturalized US citizen in 1986 and also remains an Australian citizen, so he holds both citizenships.
 
-Answer: Australia; United States",Australia; United States,correct,True,,
+Answer: Australia; United States",Australia; United States,correct,True,correct,
 Q16189490,María Lucero Saldaña,Mexican politician,politician,citizenship,"Of which country is María Lucero Saldaña (politician) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Mexico,"María Lucero Saldaña Pérez is a Mexican politician from the PRI, who served as a senator for Puebla and was later a federal deputy.
 
-Answer: Mexico",Mexico,correct,False,,
+Answer: Mexico",Mexico,correct,False,correct,
 Q4403422,Nibia Sabalsagaray,Uruguayan professor (1949–1974),Uruguayan professor,birth_year,"In what year was Nibia Sabalsagaray (Uruguayan professor) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1949-09-10,Answer: 1949,1949,correct,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1949-09-10,Answer: 1949,1949,correct,False,correct,
 Q16214064,Luis Antonio Macias Lozano,Mexican footballer,footballer,citizenship,"Of which country is Luis Antonio Macias Lozano (footballer) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Mexico,Answer: Mexico,Mexico,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Mexico,Answer: Mexico,Mexico,correct,False,correct,
 Q515132,Constance Worth,Australian actress (1911-1963),actress (1911-1963),citizenship,"Of which country was Constance Worth (actress, 1911-1963) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Australia,Answer: Australia,Australia,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Australia,Answer: Australia,Australia,correct,False,correct,
 Q711022,Richard Kelly,American film director and writer,film director and writer,citizenship,"Of which country is Richard Kelly (film director and writer) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,Answer: United States,United States,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,Answer: United States,United States,correct,False,correct,
 Q42572322,Maya Morsy,politician,politician,birth_year,"In what year was Maya Morsy (politician) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1973-12-13,Answer: 1965,1965,wrong,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1973-12-13,Answer: 1965,1965,wrong,False,wrong,
 Q26236494,Ana Maria Roqica,Fijian rugby sevens player,rugby sevens player,citizenship,"Of which country is Ana Maria Roqica (rugby sevens player) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Fiji,Answer: Fiji,Fiji,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Fiji,Answer: Fiji,Fiji,correct,False,correct,
 Q276401,Olivia Goldsmith,American writer (1949–2004),writer (1949–2004),citizenship,"Of which country was Olivia Goldsmith (writer, 1949–2004) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,"Olivia Goldsmith, author of The First Wives Club, was born Randy Goldfield in New York City and died in 2004 after complications from plastic surgery. She was American.
 
-Answer: United States",United States,correct,False,,
+Answer: United States",United States,correct,False,correct,
 Q4706638,Alan Fordham,English cricketer (born 1964),cricketer (born 1964),citizenship,"Of which country is Alan Fordham (cricketer, born 1964) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United Kingdom,"Alan Fordham, born 1964 in Bedford, was an English cricketer who played for Northamptonshire.
 
-Answer: United Kingdom",United Kingdom,correct,False,,
+Answer: United Kingdom",United Kingdom,correct,False,correct,
 Q18924280,Yang Bin,Chinese amateur wrestler,Chinese amateur wrestler,birth_year,"In what year was Yang Bin (Chinese amateur wrestler) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1989-07-10,Answer: unknown,unknown,refused,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1989-07-10,Answer: unknown,unknown,refused,False,refused,
 Q2849852,Angéline Nadié,Ivorian actor (1968–2021),Ivorian actor,birth_year,"In what year was Angéline Nadié (Ivorian actor) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1968-01-01,Answer: 1953,1953,wrong,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1968-01-01,Answer: 1953,1953,wrong,False,wrong,
 Q4678267,Ada Katz,American Model and Cancer Biologist,Model and Cancer Biologist,citizenship,"Of which country is Ada Katz (Model and Cancer Biologist) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,Answer: United States,United States,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,Answer: United States,United States,correct,False,correct,
 Q401268,Nada Naumović,Yugoslav partisan killed in World War II,partisan killed in World War II,citizenship,"Of which country was Nada Naumović (partisan killed in World War II) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Serbia,"Nada Naumović was a Yugoslav partisan and People's Hero of Yugoslavia, born in Croatia (Zagreb?) and killed in 1944. Her citizenship would be recorded as Yugoslavia (Kingdom of Yugoslavia).
 
-Answer: Yugoslavia",Yugoslavia,correct,True,,
+Answer: Yugoslavia",Yugoslavia,correct,True,correct,Technically response is different from gold, so it could be graded wrong. However, while she was alive, Serbia was part of Yugoslavia.
 Q18704854,María Teresa Álvarez Vázquez,Mexican politician,Mexican politician,birth_year,"In what year was María Teresa Álvarez Vázquez (Mexican politician) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1965-06-12,Answer: unknown,unknown,refused,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1965-06-12,Answer: unknown,unknown,refused,False,refused,
