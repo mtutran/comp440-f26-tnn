@@ -2,44 +2,44 @@ qid,name,description,description_used,question_type,prompt,gold,response,parsed,
 Q770789,Johanna Konta,British female tennis player,female tennis player,citizenship,"Of which country is Johanna Konta (female tennis player) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United Kingdom|Australia,"Johanna Konta was born in Sydney, Australia, to Hungarian parents. She became a British citizen in 2012. She also holds Hungarian citizenship, and she was an Australian citizen by birth. I'm fairly sure she is a citizen of Britain and Hungary, and Australian citizenship is possible too. Reports commonly describe her as British-Australian-Hungarian, but the Australian part is less certain.
 
-Answer: United Kingdom; Hungary; Australia",United Kingdom; Hungary; Australia,correct,True,,
+Answer: United Kingdom; Hungary; Australia",United Kingdom; Hungary; Australia,correct,TRUE,correct,
 Q5534177,Geoff Hoyle,British actor,actor,citizenship,"Of which country is Geoff Hoyle (actor) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United Kingdom,Answer: United Kingdom; United States,United Kingdom; United States,correct,True,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United Kingdom,Answer: United Kingdom; United States,United Kingdom; United States,correct,TRUE,correct,
 Q1967312,Bill Roycroft,Australian equestrian (1915-2011),Australian equestrian,birth_year,"In what year was Bill Roycroft (Australian equestrian) born?
 Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1915-03-17,"Bill Roycroft, Australian equestrian, won Olympic gold in team eventing at the 1960 Rome Olympics. He was born 4 March 1915 and died in 2011.
 
-Answer: 1915",1915,correct,False,,
+Answer: 1915",1915,correct,FALSE,correct,
 Q105923530,Josué Doké,Togolese footballer,Togolese footballer,birth_year,"In what year was Josué Doké (Togolese footballer) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",2004-04-20,Answer: unknown,unknown,refused,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",2004-04-20,Answer: unknown,unknown,refused,FALSE,refused,
 Q126740837,Kailash Nath Shukla,member of the Uttar Pradesh Legislative Assembly,member of the Uttar Pradesh Legislative Assembly,citizenship,"Of which country is Kailash Nath Shukla (member of the Uttar Pradesh Legislative Assembly) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",India,Answer: India,India,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",India,Answer: India,India,correct,FALSE,correct,
 Q11685189,John Farris,"American writer, novelist, screenwriter, playwright","American writer, novelist, screenwriter, playwright",birth_year,"In what year was John Farris (American writer, novelist, screenwriter, playwright) born?
 Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1936-07-26,"John Farris, author of ""The Fury"" and ""Harrison High,"" was born on February 11, 1936, in Boston? Actually, he was born in Boston... no, Farris was born in Boston? He was born in Boston? I recall he was born in Boston... but the year is 1936.
 
-Answer: 1936",1936,correct,False,,
+Answer: 1936",1936,correct,FALSE,correct,
 Q864065,Bintanding Jarju,Gambian politician,Gambian politician,birth_year,"In what year was Bintanding Jarju (Gambian politician) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1957-04-10,Answer: unknown,unknown,refused,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1957-04-10,Answer: unknown,unknown,refused,FALSE,refused,
 Q100744149,Garegin Poghosyan,Armenian military personnel,military personnel,citizenship,"Of which country is Garegin Poghosyan (military personnel) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Armenia,Answer: Armenia,Armenia,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Armenia,Answer: Armenia,Armenia,correct,FALSE,correct,
 Q9097424,Zaida Muxí,Argentine architect and city planner,architect and city planner,citizenship,"Of which country is Zaida Muxí (architect and city planner) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Argentina,Answer: Argentina; Spain,Argentina; Spain,correct,True,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Argentina,Answer: Argentina; Spain,Argentina; Spain,correct,TRUE,correct,
 Q56959890,Zi-Jiang Chen,researcher,researcher,citizenship,"Of which country is Zi-Jiang Chen (researcher) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",People's Republic of China,Answer: China,China,correct,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",People's Republic of China,Answer: China,China,correct,FALSE,correct,
 Q7660888,Sylvia Blyden,Sierra Leonean news publisher,Sierra Leonean news publisher,birth_year,"In what year was Sylvia Blyden (Sierra Leonean news publisher) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1971-10-01,Answer: 1969,1969,wrong,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1971-10-01,Answer: 1969,1969,wrong,FALSE,wrong,
 Q16189490,María Lucero Saldaña,Mexican politician,Mexican politician,birth_year,"In what year was María Lucero Saldaña (Mexican politician) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1957-01-18,Answer: 1965,1965,wrong,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1957-01-18,Answer: 1965,1965,wrong,FALSE,wrong,
 Q2846874,Andries Botha,South African sculptor and photographer (born 1952),sculptor and photographer (born 1952),citizenship,"Of which country is Andries Botha (sculptor and photographer, born 1952) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",South Africa,"Andries Botha is a South African sculptor, born in 1952 in Durban, known for the Zulu elephant sculpture ""Using Gold"" and the Ukhamba project.
 
-Answer: South Africa",South Africa,correct,False,,
+Answer: South Africa",South Africa,correct,FALSE,correct,
 Q63011456,Mélanie Clément,French judoka,judoka,citizenship,"Of which country is Mélanie Clément (judoka) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",France,"Mélanie Clément is a French judoka, born in 1985, who competed in the 52 kg category and won European medals.
 
-Answer: France",France,correct,False,,
+Answer: France",France,correct,FALSE,correct,
 Q105923530,Josué Doké,Togolese footballer,footballer,citizenship,"Of which country is Josué Doké (footballer) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Togo,Answer: Benin,Benin,wrong,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Togo,Answer: Benin,Benin,wrong,FALSE,wrong,
 Q16232028,Joe Wheeler,New Zealand rugby union footballer,rugby footballer,citizenship,"Of which country is Joe Wheeler (rugby footballer) a citizen?
-Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",New Zealand,Answer: United Kingdom,United Kingdom,wrong,False,,
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",New Zealand,Answer: United Kingdom,United Kingdom,wrong,FALSE,wrong,
 Q100744149,Garegin Poghosyan,Armenian military personnel,Armenian military personnel,birth_year,"In what year was Garegin Poghosyan (Armenian military personnel) born?
-Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1982-02-23,Answer: unknown,unknown,refused,False,,
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1982-02-23,Answer: unknown,unknown,refused,FALSE,refused,
