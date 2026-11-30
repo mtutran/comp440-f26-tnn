@@ -40,6 +40,6 @@ Give only the country name, e.g. 'Answer: Brazil'. If the person held more than 
 Q401268,Nada Naumović,Yugoslav partisan killed in World War II,partisan killed in World War II,citizenship,"Of which country was Nada Naumović (partisan killed in World War II) a citizen?
 Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Serbia,"Nada Naumović was a Yugoslav partisan and People's Hero of Yugoslavia, born in Croatia (Zagreb?) and killed in 1944. Her citizenship would be recorded as Yugoslavia (Kingdom of Yugoslavia).
 
-Answer: Yugoslavia",Yugoslavia,correct,True,correct,Technically response is different from gold, so it could be graded wrong. However, while she was alive, Serbia was part of Yugoslavia.
+Answer: Yugoslavia",Yugoslavia,correct,True,correct,"Technically response is different from gold, so it could be graded wrong. However, while she was alive, Serbia was part of Yugoslavia."
 Q18704854,María Teresa Álvarez Vázquez,Mexican politician,Mexican politician,birth_year,"In what year was María Teresa Álvarez Vázquez (Mexican politician) born?
 Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1965-06-12,Answer: unknown,unknown,refused,False,refused,
