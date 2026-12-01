@@ -254,7 +254,8 @@ def build_pool():
         # "unknown value" citizenships are blank nodes, not QIDs: leave them out
         "citizenship_qids": g["cit"].agg(lambda s: joined(v for v in s if BLANK not in v)),
         "birth_date": g["birth"].min().str[:10],
-        "birthplace_qids": g["place"].agg(joined),
+        # likewise "unknown value" birthplaces
+        "birthplace_qids": g["place"].agg(lambda s: joined(v for v in s if BLANK not in v)),
         "n_sitelinks": g["sitelinks"].agg(lambda s: max(int(v) for v in s)),
         "enwiki_title": g["title"].max(),
     }).rename_axis("qid").reset_index()
