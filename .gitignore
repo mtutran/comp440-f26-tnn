@@ -12,3 +12,6 @@ cache/
 
 # macOS
 .DS_Store
+
+# candidate pool (1.27M rows, ~120 MB): rebuilt from the QLever cache by sampling.sample_people
+data/processed/candidate_pool.csv
