@@ -1,0 +1,7 @@
+region,accuracy,accuracy_answered_only,refusal_rate,n
+Africa,0.422,0.574,0.266,64
+Asia,0.471,0.647,0.271,70
+Europe,0.578,0.661,0.125,64
+Latin America & Caribbean,0.486,0.63,0.229,70
+Northern America,0.803,0.841,0.045,66
+Oceania,0.485,0.64,0.242,66
