@@ -2,3 +2,4 @@
 {"date": "2026-11-19", "sample": "pilot", "n_fetched": 4, "elapsed_s": 11.6, "rate_limit_wait": 0.0, "pause_wait": 6.0, "retries": 0, "deadline_retries": 0, "requests": 14}
 {"date": "2026-12-01", "sample": "full", "n_fetched": 2998, "elapsed_s": 7486.0, "rate_limit_wait": 15.0, "pause_wait": 4497.0, "retries": 1, "deadline_retries": 2, "requests": 9117}
 {"date": "2026-12-01", "sample": "full", "n_fetched": 2, "elapsed_s": 5.5, "rate_limit_wait": 0.0, "pause_wait": 3.0, "retries": 0, "deadline_retries": 0, "requests": 8}
+{"date": "2026-12-02", "sample": "full", "n_fetched": 3000, "elapsed_s": 2422.1, "rate_limit_wait": 0.0, "pause_wait": 1500.0, "retries": 0, "deadline_retries": 0, "requests": 3000, "backfill": "created_at"}
