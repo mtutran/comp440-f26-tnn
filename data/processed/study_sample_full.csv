@@ -812,7 +812,6 @@ Asia|male|low,Q113457886,Yao Ching-jang,Taiwanese artist (1941–2000),male,Q188
 Asia|male|low,Q16169248,Aziz Syamsuddin,Indonesian politician,male,Q252,1970-07-31,Q3630,3,Azis Syamsuddin,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q28829084,Rajiv Saizal,politician,male,Q668,1971-07-11,,3,Rajiv Saizal,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q1491397,Remzi Kaplan,Turkish businessperson (born 1960),male,Q43,1960-08-03,Q210292,2,Remzi Kaplan,,Asia,Asia,True,citizenship,low
-Asia|male|low,Q21341034,Varad Giri,Indian herpetologist,male,Q668,1971-01-01,,2,Varad B. Giri,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q6365405,Kanth Kaler,Folk Punjabi singer,male,Q668,1972-05-07,Q2546657,3,Kanth Kaler,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q61080302,Sohanur Rahman Sohan,Bengali film director,male,Q902,1960-10-15,,3,Sohanur Rahman Sohan,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q123196431,Roshdi Sarraj,Palestinian journalist and fixer,male,Q219060,1992-01-01,Q39121,3,Roshdi Sarraj,,Asia,Asia,True,citizenship,low
@@ -832,6 +831,7 @@ Asia|male|low,Q27662271,Elyor Karimov,Uzbekistani scientist,male,Q265,1964-02-10
 Asia|male|low,Q42224294,Hameed Mohammed Yahya Aklan,Yemeni radiologist and academic,male,Q805,1969-10-25,Q328128,3,Hameed Mohammed Yahya Aklan,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q58009759,Syed Rafat Alam,former Chief Justice of Madhya Pradesh High Court,male,Q668,1950-08-08,,2,Syed Rafat Alam,,Asia,Asia,True,citizenship,low
 Asia|male|low,Q16138591,Takorn Tantasith,Thai politician,male,Q869,1960-09-10,Q382144,2,Takorn Tantasith,,Asia,Asia,True,citizenship,low
+Asia|male|low,Q27957329,Dinuk Wikramanayaka,cricketer,male,Q854,1994-05-15,Q203197,3,Dinuk Wikramanayaka,,Asia,Asia,True,citizenship,low
 Asia|male|medium,Q16224985,Sujit Nayak,Indian cricketer,male,Q668,1989-06-23,Q1156,4,Sujit Nayak,,Asia,Asia,True,citizenship,medium
 Asia|male|medium,Q16091649,Jeong Seong-hwa,South Korean actor,male,Q884,1975-01-02,Q20934,5,Jung Sung-hwa,,Asia,Asia,True,citizenship,medium
 Asia|male|medium,Q15108799,Huang Kaixiang,Chinese badminton player,male,Q148,1996-01-15,Q68534,5,Huang Kaixiang,,Asia,Asia,True,citizenship,medium
@@ -2800,7 +2800,6 @@ Oceania|male|low,Q19666901,Peter Yaxley,"New Zealand rugby league footballer, re
 Oceania|male|low,Q16224054,Blake Williams,Australian motorcycle rider,male,Q408,1985-04-04,Q3141|Q4873824,1,Blake Williams,,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q6265024,John Wylie,Australian investment banker,male,Q408,1961-01-01,Q34932,1,John Wylie (businessman),,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q4792682,Armand Marie Leroi,evolutionary biologist,male,Q664,1964-07-16,Q23661,2,Armand Marie Leroi,,Oceania,Oceania,False,citizenship,low
-Oceania|male|low,Q22108094,Lester Robert Glen Cannon,Australian helminthologist,male,Q408,1940-01-01,,2,Lester Robert Glen Cannon,,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q5944234,Hunter,Australian rapper and hip hop artist (1975–2011),male,Q408,1975-10-01,,2,Hunter (rapper),,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q6111816,Jack Coote,Australian rugby league footballer and coach,male,Q408,1907-01-01,,1,Jack Coote,,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q58207628,,New Zealand born geographer (1938- ),male,Q30|Q664,1938-03-21,Q79990,1,William A. V. Clark,Q664,Oceania,Oceania,False,birthplace,low
@@ -2832,6 +2831,7 @@ Oceania|male|low,Q89424097,Matthew Bach,Australian politician,male,Q408,1983-03-
 Oceania|male|low,Q100724892,Reginald Westwood,New Zealand cricketer (1907-1980),male,Q664,1907-10-19,Q985095,2,Reginald Westwood,,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q6114913,Jack Ross,New Zealand poet and novelist,male,Q664,1962-11-06,,3,Jack Ross (writer),,Oceania,Oceania,False,citizenship,low
 Oceania|male|low,Q7488184,Shane Morwood,Australian rules footballer,male,Q408,1961-12-01,,1,Shane Morwood,,Oceania,Oceania,False,citizenship,low
+Oceania|male|low,Q6536880,Lewis Miller,Australian painter (born 1959),male,Q408,1959-01-01,Q3141,3,Lewis Miller (Australian artist),,Oceania,Oceania,False,citizenship,low
 Oceania|male|medium,Q100276550,Grayson Bell,Australian swimmer,male,Q408,1997-03-21,,6,Grayson Bell,,Oceania,Oceania,False,citizenship,medium
 Oceania|male|medium,Q6306972,Julian Beale,Australian politician (1934-2021),male,Q408,1934-10-10,Q3130,4,Julian Beale,,Oceania,Oceania,False,citizenship,medium
 Oceania|male|medium,Q5292712,Don Grimes,Australian politician (1937–2021),male,Q408,1937-10-04,Q331764,4,Don Grimes,,Oceania,Oceania,False,citizenship,medium
