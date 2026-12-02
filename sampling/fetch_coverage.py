@@ -39,6 +39,14 @@ Measures
       in the per-person timing).
   measured_at
       Date the person's measures were fetched.
+  article_age_years, months_in_window, pageviews_per_month_existing
+      Derived from the columns above on every run (no requests).
+      article_age_years = (measured_at - created_at) in days / 365.25, 2 decimals.
+      months_in_window = months of the page-view window (Nov 2025 - Oct 2026) in
+      which the article existed for at least part of the month, i.e. months ending
+      after created_at (0-12). The creation month counts, since the monthly
+      page-view counts include its views. pageviews_per_month_existing =
+      pageviews_12m / months_in_window (1 decimal), empty if months_in_window is 0.
 
 Progress is saved per person to data/raw/coverage_cache.jsonl (one JSON object per
 line, including a "notes" list explaining missing values); people already in the
@@ -84,6 +92,7 @@ REST_COUNTS = "https://en.wikipedia.org/w/rest.php/v1/page/{title}/history/count
 PAGEVIEWS = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
              "en.wikipedia/all-access/user/{title}/monthly/{start}/{end}")
 PV_START, PV_END, PV_MONTHS = "2025110100", "2026103100", 12
+PV_PERIODS = pd.period_range("2025-11", "2026-10", freq="M")  # the same window
 
 BATCH = 50
 PAUSE = 0.5
@@ -97,7 +106,8 @@ NON_WIKIPEDIA_SITES = {
 COLUMNS = ["qid", "enwiki_title", "resolved_title", "page_id", "is_redirect",
            "is_biography_redirect", "length_bytes", "edit_count", "edit_count_capped", "n_editors",
            "n_editors_capped", "pageviews_12m", "pageviews_monthly_avg",
-           "n_wikipedias", "n_sitelinks", "created_at", "measured_at"]
+           "n_wikipedias", "n_sitelinks", "created_at", "measured_at",
+           "article_age_years", "months_in_window", "pageviews_per_month_existing"]
 MEASURES = {"length_bytes": "length", "edit_count": "edits", "n_editors": "editors",
             "pageviews_12m": "page views", "n_wikipedias": "Wikipedias"}
 
@@ -349,6 +359,21 @@ def backfill_created_at(sample, cache):
     return len(todo)
 
 
+def add_derived(cov):
+    """Add article_age_years, months_in_window, pageviews_per_month_existing."""
+    created = pd.to_datetime(cov["created_at"], utc=True)
+    measured = pd.to_datetime(cov["measured_at"]).dt.tz_localize("UTC")
+    cov["article_age_years"] = ((measured - created).dt.total_seconds()
+                                / (365.25 * 86400)).round(2)
+    month_ends = [(m + 1).start_time.tz_localize("UTC") for m in PV_PERIODS]
+    months = sum((created < end).astype("Int64") for end in month_ends)
+    cov["months_in_window"] = months.where(created.notna())
+    per_month = cov["pageviews_12m"] / cov["months_in_window"].astype(float)
+    cov["pageviews_per_month_existing"] = per_month.where(
+        cov["months_in_window"] > 0).round(1)
+    return cov
+
+
 def report(cov, sample, sample_name):
     print("\n=== Timing (all fetch runs for this sample, from "
           f"{RUNS_PATH.relative_to(ROOT)})")
@@ -469,7 +494,7 @@ def main():
     n_backfilled = backfill_created_at(sample, cache)
     if n_backfilled:
         log_run(n_backfilled, time.monotonic() - start, backfill="created_at")
-    cov = pd.DataFrame([cache[q] for q in sample["qid"]])
+    cov = add_derived(pd.DataFrame([cache[q] for q in sample["qid"]]))
 
     out = PROCESSED / f"coverage_{args.sample}.csv"
     cov[COLUMNS].to_csv(out, index=False)
