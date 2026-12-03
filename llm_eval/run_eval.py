@@ -9,6 +9,17 @@ How the pilot was run (once, on 2026-11-29, by Nadezhda with the project key;
         --limit 200 --provider anthropic --model claude-sonnet-5-5 \
         --price-in 2 --price-out 10 --max-cost 2 --out results/pilot_sonnet_2048
 
+How the full run was run (once, on 2026-12-02, by Nadezhda with the project key;
+3,000 people x 2 questions, $13.63, 54 minutes, no errors or cut-off replies;
+results in results/full_sonnet_2048/). The input was made with
+`python -m llm_eval.prepare_input --sample data/processed/study_sample_full.csv
+--out data/processed/llm_input_full.csv`. The caps kept this run under $15 and
+all runs together under the $30 budget:
+    python -m llm_eval.run_eval --people data/processed/llm_input_full.csv \
+        --provider anthropic --model claude-sonnet-5-5 \
+        --price-in 2 --price-out 10 --max-total-cost 30 --max-cost 15 \
+        --out results/full_sonnet_2048
+
 Demo with a fake model (no API key, no cost):  make demo
 
 Answers are cached, so re-running a command re-grades from the cache without new

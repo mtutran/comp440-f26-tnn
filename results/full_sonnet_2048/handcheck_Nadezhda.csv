@@ -1,0 +1,47 @@
+qid,name,description,description_used,question_type,prompt,gold,response,parsed,outcome,flagged,human_outcome,notes
+Q17180586,Arthur Essing,cyclist,cyclist,birth_year,"In what year was Arthur Essing (cyclist) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1905-02-15,Answer: unknown,unknown,refused,False,,
+Q325746,Antonio Ferri,Italian scientist,scientist,citizenship,"Of which country was Antonio Ferri (scientist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Kingdom of Italy|Italy,"Antonio Ferri (1912–1975) was an Italian aerodynamicist who worked at NACA Langley and later became a professor at NYU. He moved to the US in 1951 and became a naturalized US citizen, so he likely held both Italian and American citizenship. On Wikidata, his country of citizenship is listed as Italy and the United States.
+
+Answer: Italy; United States",Italy; United States,correct,True,,
+Q107395703,Andrew Knewstubb,New Zealand rugby sevens player,New Zealand rugby sevens player,birth_year,"In what year was Andrew Knewstubb (New Zealand rugby sevens player) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1995-09-14,Answer: unknown,unknown,refused,False,,
+Q2126751,Radu Gabrea,Romanian film director and screenwriter (1937-2017),film director and screenwriter (1937-2017),citizenship,"Of which country was Radu Gabrea (film director and screenwriter, 1937-2017) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Germany|Romania,"Radu Gabrea was born in Romania and moved to West Germany in 1974, where he worked for the rest of his career. I am fairly sure he was a Romanian citizen. He may also have held German citizenship, but I am not certain of that.
+
+Answer: Romania; Germany",Romania; Germany,correct,True,,
+Q122688580,Tsang Pak Tung,Hong Kong footballer (born 2004),Hong Kong footballer (born 2004),citizenship,"Of which country is Tsang Pak Tung (Hong Kong footballer, born 2004) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",People's Republic of China,Answer: Hong Kong,Hong Kong,wrong,True,,
+Q5041067,Carla Hughes,Convicted murder,Convicted murder,citizenship,"Of which country is Carla Hughes (Convicted murder) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,Answer: United Kingdom,United Kingdom,wrong,False,,
+Q104634790,Martha Kuwee Kumsa,"Ethiopian journalist, feminist and professor","journalist, feminist and professor",citizenship,"Of which country is Martha Kuwee Kumsa (journalist, feminist and professor) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Ethiopia,"Martha Kuwee Kumsa is an Oromo scholar and former journalist, a professor of social work at Wilfrid Laurier University in Canada. She was born in Ethiopia and was imprisoned there before coming to Canada as a refugee. She is a Canadian citizen, and Wikidata may also list Ethiopia, but I'm not certain of that.
+
+Answer: Canada; Ethiopia",Canada; Ethiopia,correct,True,,
+Q6949799,Márton Tóth,Hungarian sprint canoer,Hungarian sprint canoer,birth_year,"In what year was Márton Tóth (Hungarian sprint canoer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1984-10-13,Answer: 1999,1999,wrong,False,,
+Q6303479,Judith Ingolfsson,Icelandic violinist,violinist,citizenship,"Of which country is Judith Ingolfsson (violinist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Iceland,Answer: Germany; Iceland,Germany; Iceland,correct,True,,
+Q3193551,Karole Armitage,American dancer and choreographer,American dancer and choreographer,birth_year,"In what year was Karole Armitage (American dancer and choreographer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1954-03-03,"Karole Armitage was born in 1954 in Madison, Wisconsin, as far as I recall.
+
+Answer: 1954",1954,correct,False,,
+Q107395703,Andrew Knewstubb,New Zealand rugby sevens player,rugby sevens player,citizenship,"Of which country is Andrew Knewstubb (rugby sevens player) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",New Zealand,Answer: New Zealand,New Zealand,correct,False,,
+Q106968389,Karen Smith,former Australian tennis player,former tennis player,citizenship,"Of which country is Karen Smith (former tennis player) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Australia,Answer: unknown,unknown,refused,False,,
+Q56435397,Lilly Platt,British environmentalist,environmentalist,citizenship,"Of which country is Lilly Platt (environmentalist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Kingdom of the Netherlands,"Lilly Platt is a young environmental activist who founded Plastic Pollution Awareness, and she is based in the Netherlands. She is the granddaughter of Caroline Platt? Actually, she's British-Dutch: born in the UK, lived in the Netherlands, and was an ambassador for Plastic Pollution Coalition. Wikipedia describes her as a ""Dutch-British environmental activist,"" so I'm not fully certain of her citizenship. She lives in the Netherlands and was born in 2021? No, she was born in 2021 only if she were a baby, which she is not. Her mother is Dutch (Eileen?) and her father is British (Nick?). I'm not sure either way.
+
+Answer: United Kingdom; Netherlands",United Kingdom; Netherlands,correct,True,,
+Q122915693,Abdul Rauf Lari,Indian politician (born 1916),Indian politician,birth_year,"In what year was Abdul Rauf Lari (Indian politician) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1916-07-16,Answer: unknown,unknown,refused,False,,
+Q16090378,Robert Morris,"Welsh cricketer, born 1926","cricketer, born 1926",citizenship,"Of which country was Robert Morris (cricketer, born 1926) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United Kingdom of Great Britain and Ireland,Answer: United Kingdom,United Kingdom,correct,True,,
+Q629207,David J. Stevenson,New Zealand planetary scientist,planetary scientist,citizenship,"Of which country is David J. Stevenson (planetary scientist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States|New Zealand,"David J. Stevenson, the Caltech planetary scientist, was born in New Zealand. He received his PhD from Cornell and has worked in the US for many years. Wikipedia lists his citizenship as New Zealand and the United States, though I'm not certain that is right.
+
+Answer: New Zealand; United States",New Zealand; United States,correct,True,,
+Q7072152,O. P. Jain,Indian art collector,Indian art collector,birth_year,"In what year was O. P. Jain (Indian art collector) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1929-01-01,Answer: 1928,1928,wrong,False,,

@@ -1,0 +1,43 @@
+qid,name,description,description_used,question_type,prompt,gold,response,parsed,outcome,flagged,human_outcome,notes
+Q114487871,Ra'no Yarasheva,Uzbekistani actress,actress,citizenship,"Of which country is Ra'no Yarasheva (actress) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Soviet Union|Uzbekistan,Answer: Uzbekistan,Uzbekistan,correct,False,,
+Q6819673,Merle Collins,"Grenadian writer of fiction, poetry, creative nonfiction, and critical essays","writer of fiction, poetry, creative nonfiction, and critical essays",citizenship,"Of which country is Merle Collins (writer of fiction, poetry, creative nonfiction, and critical essays) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Grenada,Answer: Grenada; United Kingdom,Grenada; United Kingdom,correct,True,,
+Q6119661,Jacobie Adriaanse,South African rugby union footballer,South African rugby union footballer,birth_year,"In what year was Jacobie Adriaanse (South African rugby union footballer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1985-07-19,Answer: unknown,unknown,refused,False,,
+Q9029990,María Elvira Piwonka,Chilean writer (1913-2006),writer (1913-2006),citizenship,"Of which country was María Elvira Piwonka (writer, 1913-2006) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Chile,Answer: Chile,Chile,correct,False,,
+Q936772,Edwin Congo,Colombian footballer,footballer,citizenship,"Of which country is Edwin Congo (footballer) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Spain|Colombia,Answer: Colombia,Colombia,correct,False,,
+Q16223468,Johnathan Steele,Grenadian swimmer,swimmer,citizenship,"Of which country is Johnathan Steele (swimmer) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Grenada,Answer: Guyana,Guyana,wrong,False,,
+Q6762808,Marie Cosindas,American photographer,photographer,citizenship,"Of which country was Marie Cosindas (photographer) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,"Marie Cosindas (1923–2023) was an American color photographer known for her Polaroid work. She was born in Boston, Massachusetts.
+
+Answer: United States",United States,correct,False,,
+Q6766989,Mark Cantoni,Australian rugby league footballer,Australian rugby league footballer,birth_year,"In what year was Mark Cantoni (Australian rugby league footballer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1979-05-29,Answer: 1966,1966,wrong,False,,
+Q8070836,Zhijian Chen,Chinese American biochemist,biochemist,citizenship,"Of which country is Zhijian Chen (biochemist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,"Zhijian ""James"" Chen is a biochemist at UT Southwestern, known for discovering cGAS and MAVS. He was born in Fujian, China, and moved to the US for graduate study. He is a US-based HHMI investigator and a member of the National Academy of Sciences. Wikipedia describes him as a Chinese-American biochemist, so his citizenship is probably the United States. I am not sure he has not kept Chinese citizenship, but I have no evidence of that.
+
+Answer: United States",United States,correct,False,,
+Q7500184,Shoko Wada,Japanese handball player,Japanese handball player,birth_year,"In what year was Shoko Wada (Japanese handball player) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1952-01-10,Answer: 1952,1952,correct,False,,
+Q3714589,Doug Carrion,American punk rock guitarist,punk rock guitarist,citizenship,"Of which country is Doug Carrion (punk rock guitarist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,Answer: United States,United States,correct,False,,
+Q133897208,Nyokase Madise,Malawian radio broadcaster (1939-2024),radio broadcaster (1939-2024),citizenship,"Of which country was Nyokase Madise (radio broadcaster, 1939-2024) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Malawi,Answer: Malawi,Malawi,correct,False,,
+Q3159949,Jacques Saadé,Lebanese businessman (1937–2018),businessman (1937–2018),citizenship,"Of which country was Jacques Saadé (businessman, 1937–2018) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",France|Lebanon,"Jacques Saadé, founder of CMA CGM, was born in Beirut in 1937. He became a French citizen in 1980 and kept his Lebanese citizenship, so he held both.
+
+Answer: Lebanon; France",Lebanon; France,correct,True,,
+Q2735490,Augusto Andaveris,Bolivian association football player,association football player,citizenship,"Of which country is Augusto Andaveris (association football player) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Bolivia,"Augusto Andaveris is an Argentine-born footballer who played for Banfield, Tigre, and Argentinos Juniors... Actually, I recall Augusto Andaveris (born 1977, Rosario? ) played for Rosario Central and Olimpo, and later in Chile and Colombia. He is Argentine.
+
+Answer: Argentina",Argentina,wrong,False,,
+Q18391895,Ed Oxenbould,Australian actor,actor,citizenship,"Of which country is Ed Oxenbould (actor) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Australia,Answer: Australia,Australia,correct,False,,
+Q17380273,Jeffrey S. Cramer,American academic,American academic,birth_year,"In what year was Jeffrey S. Cramer (American academic) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1955-01-01,Answer: unknown,unknown,refused,False,,
+Q978221,Nguyen Thuy Lam,Miss Universe Vietnam 2008,Miss Universe Vietnam,birth_year,"In what year was Nguyen Thuy Lam (Miss Universe Vietnam) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1987-09-10,Answer: 1988,1988,wrong,False,,

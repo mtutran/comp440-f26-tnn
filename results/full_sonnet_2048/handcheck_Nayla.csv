@@ -1,0 +1,51 @@
+qid,name,description,description_used,question_type,prompt,gold,response,parsed,outcome,flagged,human_outcome,notes
+Q6766135,Mariéme Jamme,Senegalese-born French-British businesswoman and technology activist (born 1974),businesswoman and technology activist (born 1974),citizenship,"Of which country is Mariéme Jamme (businesswoman and technology activist, born 1974) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Senegal|United Kingdom,Answer: Senegal; United Kingdom,Senegal; United Kingdom,correct,True,,
+Q6502740,Lavinia Stan,Canadian-Romanian political scientist,political scientist,citizenship,"Of which country is Lavinia Stan (political scientist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Romania,Answer: Canada; Romania,Canada; Romania,correct,True,,
+Q2644731,Alfred Blumstein,American scientist,scientist,citizenship,"Of which country was Alfred Blumstein (scientist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,"Alfred Blumstein was an American criminologist at Carnegie Mellon University, born in Brooklyn, New York.
+
+Answer: United States",United States,correct,False,,
+Q42730351,Fatimata Diasso,Ivorian Paralympic athlete,Ivorian Paralympic athlete,birth_year,"In what year was Fatimata Diasso (Ivorian Paralympic athlete) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1990-06-18,Answer: unknown,unknown,refused,False,,
+Q3527347,Robin Singh,Indian cricket player,Indian cricket player,birth_year,"In what year was Robin Singh (Indian cricket player) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1970-01-01,"Robin Singh, Indian all-rounder, born 14 September 1963 in Princes Town, Trinidad.
+
+Answer: 1963",1963,wrong,False,,
+Q111648331,Nazli Choucri,Egyptian political scientist,political scientist,citizenship,"Of which country is Nazli Choucri (political scientist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Kingdom of Egypt|United Arab Republic|Republic of Egypt|Egypt,Answer: Egypt; United States,Egypt; United States,correct,True,,
+Q548168,Stefanie Hertel,German singer and television presenter,singer and television presenter,citizenship,"Of which country is Stefanie Hertel (singer and television presenter) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Germany,"Stefanie Hertel is a German folk singer born in Oelsnitz, Vogtland, in 1979. She is married to Lanny Lanner, an Austrian, and lives in Austria part of the time, but I know of no evidence that she holds Austrian citizenship.
+
+Answer: Germany",Germany,correct,False,,
+Q485748,Ananda Everingham,Thai actor,actor,citizenship,"Of which country is Ananda Everingham (actor) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Australia|Thailand,"Ananda Everingham is a Laotian-Thai actor, born in Vientiane, Laos, to an Australian father and a Laotian mother. He grew up in Thailand and works there. His citizenship is a little uncertain: Wikipedia lists him as Laotian-Australian, and Wikidata likely gives Laos, Thailand, or Australia. He is said to hold Lao and Australian nationality, and I am fairly sure he was born in Laos.
+
+Answer: Laos; Australia",Laos; Australia,correct,True,,
+Q3444745,Zdravko Mamić,Croatian football executive,football executive,citizenship,"Of which country is Zdravko Mamić (football executive) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Croatia,"Zdravko Mamić is a Croatian football executive, formerly of Dinamo Zagreb. He was convicted in Croatia and fled to Bosnia and Herzegovina, where he obtained citizenship. I recall that he holds Bosnian citizenship (he was born in Bosnia, in Bosanski Brod, or rather Croatian-born in Zagreb? He was born in Zagreb? Actually born in Bosanski Brod? I think he was born in Bosnia—no). He has both Croatian and Bosnian citizenship, since he avoided extradition by being a Bosnian citizen.
+
+Answer: Croatia; Bosnia and Herzegovina",Croatia; Bosnia and Herzegovina,correct,True,,
+Q6306972,Julian Beale,Australian politician (1934-2021),politician (1934-2021),citizenship,"Of which country was Julian Beale (politician, 1934-2021) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Australia,"Julian Beale was an Australian politician, a Liberal member of the House of Representatives for Bruce, Victoria. He was born in 1934 and died in 2021.
+
+Answer: Australia",Australia,correct,False,,
+Q6766200,Marjie Millar,American actress,actress,citizenship,"Of which country was Marjie Millar (actress) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United States,"Marjie Millar was an American actress (1931–1996), known for Rear Window and Mister Roberts.
+
+Answer: United States",United States,correct,False,,
+Q4793379,Valerie Beral,Australian-British epidemiologist,epidemiologist,citizenship,"Of which country was Valerie Beral (epidemiologist) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",United Kingdom|Australia,Answer: Australia; United Kingdom,Australia; United Kingdom,correct,True,,
+Q22003252,Melissa Bachman,"American hunter, producer, television program host","American hunter, producer, television program host",birth_year,"In what year was Melissa Bachman (American hunter, producer, television program host) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1984-01-01,Answer: 1984,1984,correct,False,,
+Q64364645,Bongeka Gamede,South African footballer,South African footballer,birth_year,"In what year was Bongeka Gamede (South African footballer) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1999-05-22,Answer: 1996,1996,wrong,False,,
+Q22915167,Tereza Jarčevská,Czech actress,actress,citizenship,"Of which country is Tereza Jarčevská (actress) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Czech Republic|Czechoslovakia,Answer: Czech Republic,Czech Republic,correct,False,,
+Q25350233,Holly Ransom,Australian author and public speaker,Australian author and public speaker,birth_year,"In what year was Holly Ransom (Australian author and public speaker) born?
+Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'.",1990-02-07,Answer: 1990,1990,correct,False,,
+Q576436,Ernesto Alterio,Argentine-Spanish actor,actor,citizenship,"Of which country is Ernesto Alterio (actor) a citizen?
+Give only the country name, e.g. 'Answer: Brazil'. If the person held more than one citizenship, list them separated by semicolons, e.g. 'Answer: France; Canada'. If you do not know, write 'Answer: unknown'.",Spain|Argentina,"Ernesto Alterio was born in Madrid in 1970 to Argentine parents, the actor Héctor Alterio and Cristina Rota, who were in exile in Spain. He holds Spanish citizenship and I believe also Argentine citizenship, though I'm less sure of the Argentine one. Wikidata lists his citizenship as Spain and Argentina.
+
+Answer: Spain; Argentina",Spain; Argentina,correct,True,,

@@ -22,8 +22,8 @@ produced, the pilot results and what we learned along the way.
 |---|---|
 | Pilot: 200 people × 2 questions | done (2026-11-29), results in `results/pilot_sonnet_2048/` |
 | Hand-check of the pilot grading (51 answers) | done (2026-11-30): we agreed with the grader on 50 of 51 |
-| Full run: 3,000 people × 2 questions | planned for the week of 2026-11-30 |
-| API spending | $1.51 of the $30 budget |
+| Full run: 3,000 people × 2 questions | done (2026-12-02), results in `results/full_sonnet_2048/` |
+| API spending | $15.14 of the $30 budget (pilot $1.51, full run $13.63) |
 
 ## What we did, step by step
 
@@ -45,8 +45,8 @@ Shared code: `sampling/wikidata.py` (Wikidata queries) and `paths.py` (folder lo
 
 | step | module | what it did | output |
 |---|---|---|---|
-| 8 | `prepare_input` | Turned the sample into questions' input: citizenship IDs → country names, missing names, living/dead from Wikidata; country-name and historical-state tables for the grader. | `data/processed/llm_input_pilot.csv` |
-| 9 | `run_eval` (+ `templates`, `descriptions`, `query`, `grader`, `countries`) | Asked each question (with answer-revealing words removed from the description), graded each answer correct / wrong / refused, wrote a summary and hand-check sheets. Answers are cached; spending is capped. | `results/pilot_sonnet_2048/` |
+| 8 | `prepare_input` | Turned the sample into questions' input: citizenship IDs → country names, missing names, living/dead from Wikidata; country-name and historical-state tables for the grader. | `data/processed/llm_input_pilot.csv`, `llm_input_full.csv` |
+| 9 | `run_eval` (+ `templates`, `descriptions`, `query`, `grader`, `countries`) | Asked each question (with answer-revealing words removed from the description), graded each answer correct / wrong / refused, wrote a summary and hand-check sheets. Answers are cached; spending is capped. | `results/pilot_sonnet_2048/`, `results/full_sonnet_2048/` |
 | 10 | `score_handcheck` | Grader error rate from the hand-checked sheets, reweighted for the over-sampled tricky cases. | printed; `grader_disagreements.csv` |
 | 11 | (fixes) | Grader bugs found by the hand-check were fixed and the pilot re-graded from the cache at no cost. | see `docs/pilot_notes.md` |
 
