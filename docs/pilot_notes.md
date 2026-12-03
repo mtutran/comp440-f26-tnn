@@ -42,3 +42,43 @@ updated, so human answers were kept.
 
 Gold gaps like Nichole Denby's are not grader errors; report them separately as a
 limitation of using Wikidata as ground truth.
+
+## 3. Hand-check, all three sheets (2026-11-30, after the China fix)
+
+Each of us (Tu, Nayla and Nadezhda) checked 17 of the grader's decisions, so 51
+in total: 22 birth-year answers and 29 citizenship answers. For each one we looked
+up the person ourselves and decided whether the model's answer was correct, wrong
+or a refusal. Then we compared our verdicts with the grader's using `make score`.
+
+| | grader got it wrong |
+|---|---|
+| all answers | 1 of 51 = 2.0% (95% CI 0.3% to 10.3%) |
+| birth year | 0 of 22 |
+| citizenship | 1 of 29 = 3.4% |
+| **adjusted to the full run** | **2.3%** |
+
+The adjusted number is the one we will report. Our sample included extra answers
+the grader had flagged as tricky, and those are rare in a real run (about 2%), so
+`make score` weights them down to match.
+
+We agreed with the grader on 50 of the 51 answers: 29 correct, 12 wrong and 9
+refusals.
+
+The one disagreement was Nichole Denby again (see section 2). Wikidata lists her
+only as Nigerian, the model said American, and she does in fact hold US
+citizenship. The grader did its job correctly with the information it had; the
+problem is that Wikidata is missing something. So we count real grader mistakes as
+0 of 51 now that the China bug is fixed, and we list Wikidata gaps separately as a
+limitation of the study.
+
+**Do we need to change the grader (step 11)?** No. The only real bug we found,
+China matching Taiwan, was already fixed and the pilot re-graded. Two cases made
+us stop and think, but we decided the grader handled them the way we want:
+
+- **Nada Naumović.** Wikidata says Serbia, the model said Yugoslavia, and the
+  grader marked it correct because it treats a former country as matching the
+  country that replaced it. Tu agreed, since Serbia was part of Yugoslavia during
+  her lifetime. We should mention this rule in the final report.
+- **Fred Estby.** The model started reasoning toward the wrong year but ended
+  with the right one on its `Answer:` line. The grader only reads that line,
+  which is what we intended.
