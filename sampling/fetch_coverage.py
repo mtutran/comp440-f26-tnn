@@ -30,8 +30,23 @@ Measures
       monthly, Nov 2025 - Oct 2026, on the resolved title. A 404 (no data) counts
       as 0 views. pageviews_monthly_avg = pageviews_12m / 12 (months before an
       article existed count as 0).
+  created_at
+      Timestamp (UTC, ISO 8601) of the resolved article's first revision: Action
+      API prop=revisions, rvdir=newer, rvlimit=1, rvprop=timestamp, one title per
+      request. Empty when there is no article of the person's own. Added
+      2026-12-02: people already in the cache without it get it in a backfill
+      step that makes only these requests (logged as a separate run, not counted
+      in the per-person timing).
   measured_at
       Date the person's measures were fetched.
+  article_age_years, months_in_window, pageviews_per_month_existing
+      Derived from the columns above on every run (no requests).
+      article_age_years = (measured_at - created_at) in days / 365.25, 2 decimals.
+      months_in_window = months of the page-view window (Nov 2025 - Oct 2026) in
+      which the article existed for at least part of the month, i.e. months ending
+      after created_at (0-12). The creation month counts, since the monthly
+      page-view counts include its views. pageviews_per_month_existing =
+      pageviews_12m / months_in_window (1 decimal), empty if months_in_window is 0.
 
 Progress is saved per person to data/raw/coverage_cache.jsonl (one JSON object per
 line, including a "notes" list explaining missing values); people already in the
@@ -77,6 +92,7 @@ REST_COUNTS = "https://en.wikipedia.org/w/rest.php/v1/page/{title}/history/count
 PAGEVIEWS = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
              "en.wikipedia/all-access/user/{title}/monthly/{start}/{end}")
 PV_START, PV_END, PV_MONTHS = "2025110100", "2026103100", 12
+PV_PERIODS = pd.period_range("2025-11", "2026-10", freq="M")  # the same window
 
 BATCH = 50
 PAUSE = 0.5
@@ -90,7 +106,8 @@ NON_WIKIPEDIA_SITES = {
 COLUMNS = ["qid", "enwiki_title", "resolved_title", "page_id", "is_redirect",
            "is_biography_redirect", "length_bytes", "edit_count", "edit_count_capped", "n_editors",
            "n_editors_capped", "pageviews_12m", "pageviews_monthly_avg",
-           "n_wikipedias", "n_sitelinks", "measured_at"]
+           "n_wikipedias", "n_sitelinks", "created_at", "measured_at",
+           "article_age_years", "months_in_window", "pageviews_per_month_existing"]
 MEASURES = {"length_bytes": "length", "edit_count": "edits", "n_editors": "editors",
             "pageviews_12m": "page views", "n_wikipedias": "Wikipedias"}
 
@@ -225,6 +242,26 @@ def pageviews(title):
     return sum(item["views"] for item in r.json().get("items", [])), False
 
 
+def first_revision(title):
+    """Timestamp of the page's first revision, or None if the page is missing."""
+    pause()
+    r = get(ACTION_API, {"action": "query", "prop": "revisions", "titles": title,
+                         "rvdir": "newer", "rvlimit": 1, "rvprop": "timestamp",
+                         "format": "json", "formatversion": 2})
+    pages = r.json().get("query", {}).get("pages", [])
+    revs = pages[0].get("revisions") if pages else None
+    return revs[0]["timestamp"] if revs else None
+
+
+def add_created_at(row):
+    """Set row["created_at"] (and a note if it could not be found)."""
+    row["created_at"] = None
+    if row["page_id"] is not None:
+        row["created_at"] = first_revision(row["resolved_title"])
+        if row["created_at"] is None:
+            row["notes"].append("created_at: no revisions found")
+
+
 def measure_chunk(chunk):
     """Fetch every measure for up to BATCH people; return one dict per person."""
     titles = [t for t in chunk["enwiki_title"] if t]
@@ -275,6 +312,7 @@ def measure_chunk(chunk):
             if was_404:
                 notes.append("pageviews: 404, counted as 0")
         row["notes"] = notes
+        add_created_at(row)
         rows.append(row)
     return rows
 
@@ -300,7 +338,40 @@ def fetch(sample):
                 f.write(json.dumps(row) + "\n")
                 cache[row["qid"]] = row
         print(f"  {min(i + BATCH, len(todo))}/{len(todo)} done")
-    return pd.DataFrame([cache[q] for q in sample["qid"]]), len(todo)
+    return cache, len(todo)
+
+
+def backfill_created_at(sample, cache):
+    """Add created_at to cached people fetched before it existed; append the updated
+    rows to the cache (load_cache keeps each person's last row). Returns the count."""
+    todo = [q for q in sample["qid"] if "created_at" not in cache[q]]
+    if todo:
+        print(f"created_at backfill: {len(todo)} cached people without it")
+    with CACHE_PATH.open("a") as f:
+        for i, qid in enumerate(todo, 1):
+            row = dict(cache[qid], notes=list(cache[qid]["notes"]))
+            add_created_at(row)
+            f.write(json.dumps(row) + "\n")
+            f.flush()
+            cache[qid] = row
+            if i % BATCH == 0 or i == len(todo):
+                print(f"  {i}/{len(todo)} done")
+    return len(todo)
+
+
+def add_derived(cov):
+    """Add article_age_years, months_in_window, pageviews_per_month_existing."""
+    created = pd.to_datetime(cov["created_at"], utc=True)
+    measured = pd.to_datetime(cov["measured_at"]).dt.tz_localize("UTC")
+    cov["article_age_years"] = ((measured - created).dt.total_seconds()
+                                / (365.25 * 86400)).round(2)
+    month_ends = [(m + 1).start_time.tz_localize("UTC") for m in PV_PERIODS]
+    months = sum((created < end).astype("Int64") for end in month_ends)
+    cov["months_in_window"] = months.where(created.notna())
+    per_month = cov["pageviews_12m"] / cov["months_in_window"].astype(float)
+    cov["pageviews_per_month_existing"] = per_month.where(
+        cov["months_in_window"] > 0).round(1)
+    return cov
 
 
 def report(cov, sample, sample_name):
@@ -309,6 +380,8 @@ def report(cov, sample, sample_name):
     runs = ([json.loads(x) for x in RUNS_PATH.read_text().splitlines() if x]
             if RUNS_PATH.exists() else [])
     runs = [r for r in runs if r.get("sample") == sample_name]
+    backfills = [r for r in runs if r.get("backfill")]
+    runs = [r for r in runs if not r.get("backfill")]
     if runs:
         t = {k: sum(r[k] for r in runs) for k in ["n_fetched", "elapsed_s", "requests",
              "rate_limit_wait", "retries", "deadline_retries", "pause_wait"]}
@@ -322,10 +395,14 @@ def report(cov, sample, sample_name):
               f"people at this rate (more if rate limits kick in)")
     else:
         print("  no timing recorded")
+    for r in backfills:
+        print(f"  {r['backfill']} backfill on {r['date']}: {r['n_fetched']} people, "
+              f"{r['elapsed_s'] / 60:.1f} min, {r['requests']} requests, "
+              f"{r['retries']} retries")
 
     print("\n=== Missing or capped values")
     for col in ["length_bytes", "edit_count", "n_editors", "pageviews_12m",
-                "n_wikipedias", "n_sitelinks"]:
+                "n_wikipedias", "n_sitelinks", "created_at"]:
         print(f"  {col}: {cov[col].isna().sum()} missing")
     print(f"  edit_count capped: {int(cov['edit_count_capped'].fillna(False).sum())}; "
           f"n_editors capped: {int(cov['n_editors_capped'].fillna(False).sum())}")
@@ -401,14 +478,23 @@ def main():
 
     sample = pd.read_csv(PROCESSED / f"study_sample_{args.sample}.csv", dtype=str,
                          keep_default_na=False)
-    start = time.monotonic()
-    cov, n_fetched = fetch(sample)
-    elapsed = time.monotonic() - start
-    if n_fetched:
+    def log_run(n, elapsed, **extra):
         with RUNS_PATH.open("a") as f:
             f.write(json.dumps({"date": date.today().isoformat(), "sample": args.sample,
-                                "n_fetched": n_fetched, "elapsed_s": round(elapsed, 1),
-                                **STATS}) + "\n")
+                                "n_fetched": n, "elapsed_s": round(elapsed, 1),
+                                **STATS, **extra}) + "\n")
+        for k in STATS:
+            STATS[k] = type(STATS[k])(0)
+
+    start = time.monotonic()
+    cache, n_fetched = fetch(sample)
+    if n_fetched:
+        log_run(n_fetched, time.monotonic() - start)
+    start = time.monotonic()
+    n_backfilled = backfill_created_at(sample, cache)
+    if n_backfilled:
+        log_run(n_backfilled, time.monotonic() - start, backfill="created_at")
+    cov = add_derived(pd.DataFrame([cache[q] for q in sample["qid"]]))
 
     out = PROCESSED / f"coverage_{args.sample}.csv"
     cov[COLUMNS].to_csv(out, index=False)

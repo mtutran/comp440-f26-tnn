@@ -34,6 +34,11 @@ Step D  Equal-allocation stratified sample over region x gender x coverage, fixe
         not the person's own (a list, team, ...), the person is replaced by another
         random member of the same cell (separate seeded stream, so the rest of the
         draw is unchanged), until every cell is full or out of candidates.
+        A second pass (added 2026-12-01, with its own seeded stream, so it changes
+        only the cells of the people it removes) re-checks the whole sample and also
+        replaces people whose article is shorter than 300 bytes or is a soft
+        redirect (e.g. {{Wikispecies redirect}}). Articles under 1,000 bytes in the
+        final sample are printed for checking by hand.
 
 Birth dates: a person matches if any birth date has year >= 1900; birth_date is the
 earliest such date. Pre-1900 alternative dates are not seen, so a person with
@@ -80,6 +85,16 @@ BIRTH_CHUNK = 1000  # people per cached birthplace-lookup chunk (100 per WDQS qu
 MIN_YEAR, MAX_YEAR = 1900, 2100
 GENDERS = {"Q6581072": "female", "Q6581097": "male"}
 LEVELS = ["low", "medium", "high"]
+MIN_ARTICLE_BYTES = 300  # shorter English articles are not treated as biographies
+SHOW_SHORT_BYTES = 1000  # pages shorter than this in the final sample are listed
+# Soft redirects: a short page pointing elsewhere (often to Wikispecies) instead of an
+# article. The API lists a template under its own name even when a page uses an
+# alias (e.g. {{wspec}}), so these names cover the aliases too.
+SOFT_REDIRECT_CATEGORIES = ["Category:Wikipedia soft redirects",
+                            "Category:Redirects to Wikispecies",
+                            "Category:Redirects to Wiktionary"]
+SOFT_REDIRECT_TEMPLATES = ["Template:Soft redirect", "Template:Wikispecies redirect",
+                           "Template:Wiktionary redirect"]
 
 PREFIXES = """PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
@@ -254,7 +269,8 @@ def build_pool():
         # "unknown value" citizenships are blank nodes, not QIDs: leave them out
         "citizenship_qids": g["cit"].agg(lambda s: joined(v for v in s if BLANK not in v)),
         "birth_date": g["birth"].min().str[:10],
-        "birthplace_qids": g["place"].agg(joined),
+        # likewise "unknown value" birthplaces
+        "birthplace_qids": g["place"].agg(lambda s: joined(v for v in s if BLANK not in v)),
         "n_sitelinks": g["sitelinks"].agg(lambda s: max(int(v) for v in s)),
         "enwiki_title": g["title"].max(),
     }).rename_axis("qid").reset_index()
@@ -368,6 +384,86 @@ def not_own_biography(people):
     return bad
 
 
+def soft_redirects(titles):
+    """The resolved titles among `titles` that are soft redirects (in one of
+    SOFT_REDIRECT_CATEGORIES or using one of SOFT_REDIRECT_TEMPLATES)."""
+    params = {"action": "query", "titles": "|".join(titles), "redirects": 1,
+              "prop": "categories|templates",
+              "clcategories": "|".join(SOFT_REDIRECT_CATEGORIES), "cllimit": "max",
+              "tltemplates": "|".join(SOFT_REDIRECT_TEMPLATES), "tllimit": "max",
+              "format": "json", "formatversion": 2}
+    found, cont = set(), {}
+    while True:
+        r = fc.get(fc.ACTION_API, {**params, **cont}).json()
+        for page in r.get("query", {}).get("pages", []):
+            if page.get("categories") or page.get("templates"):
+                found.add(page["title"])
+        if "continue" not in r:
+            return found
+        cont = r["continue"]
+
+
+def article_check(people, seen):
+    """{qid: reason} for people without an English biography of their own: the title
+    is missing or redirects to another item's page (as in not_own_biography), or the
+    article is shorter than MIN_ARTICLE_BYTES or is a soft redirect.
+
+    Records (resolved_title, length_bytes, soft_redirect) per checked QID in `seen`.
+    """
+    bad = {}
+    for i in range(0, len(people), fc.BATCH):
+        chunk = people.iloc[i:i + fc.BATCH]
+        titles = chunk["enwiki_title"].tolist()
+        info, soft = fc.page_info(titles), soft_redirects(titles)
+        for qid, title in zip(chunk["qid"], titles):
+            resolved, page_id, is_redirect, length, item = info[title]
+            seen[qid] = (resolved, length, resolved in soft)
+            if page_id is None or (is_redirect and item != qid):
+                bad[qid] = "missing or redirects to another page"
+            elif resolved in soft:
+                bad[qid] = "soft redirect"
+            elif length < MIN_ARTICLE_BYTES:
+                bad[qid] = f"article under {MIN_ARTICLE_BYTES} bytes"
+    return bad
+
+
+def replace_failing(sample, cells, members, tried, rng, check):
+    """Replace everyone for whom check(people) -> {qid: reason} gives a reason with an
+    untried member of their cell drawn from rng; replacements are checked in turn.
+
+    Returns (sample, {cell: people replaced}, {removed qid: reason}).
+    """
+    cell_of = lambda df: list(zip(df["region"], df["gender"], df["coverage"]))
+    replaced, reasons = {cell: 0 for cell in cells}, {}
+    to_check = sample
+    while len(to_check):
+        bad = check(to_check)
+        if not bad:
+            break
+        reasons.update(bad)
+        removed = sample[sample["qid"].isin(bad)]
+        sample = sample[~sample["qid"].isin(bad)]
+        new_parts = []
+        for cell in cells:
+            k = sum(c == cell for c in cell_of(removed))
+            if not k:
+                continue
+            untried = members[cell][~members[cell]["qid"].isin(tried)]
+            draw = untried.sample(n=min(k, len(untried)), random_state=rng)
+            tried |= set(draw["qid"])
+            replaced[cell] += len(draw)
+            new_parts.append(draw)
+        to_check = pd.concat(new_parts) if new_parts else sample.iloc[:0]
+        sample = pd.concat([sample, to_check])
+    return sample, replaced, reasons
+
+
+def replacement_table(replaced):
+    table = pd.Series(replaced).unstack([1, 2]).reindex(
+        columns=pd.MultiIndex.from_product([["female", "male"], LEVELS]))
+    return indent(table.to_string())
+
+
 def draw_sample(pool, size):
     print(f"Step D: stratified sample, size {size}, seed {SEED}")
     rng = np.random.default_rng(SEED)
@@ -386,31 +482,22 @@ def draw_sample(pool, size):
                                   random_state=rng) for cell in cells]
     sample = pd.concat(parts, ignore_index=True)
 
-    # Replace people without an English Wikipedia biography of their own. Replacements
-    # use a separate seeded stream, so everyone who passes keeps their place.
-    replace_rng = np.random.default_rng([SEED, 1])
+    # Replace people without an English Wikipedia biography of their own, in two
+    # passes. Each pass draws replacements from its own seeded stream, so everyone
+    # who passes keeps their place, and the second pass (added after the full sample
+    # was first drawn) changes only the cells of the people it removes.
+    #   1. title missing or redirecting to a page about something else
+    #   2. everything in 1, plus articles under MIN_ARTICLE_BYTES and soft redirects
+    #      (checked over the whole sample, including pass-1 replacements)
     cell_of = lambda df: list(zip(df["region"], df["gender"], df["coverage"]))
     tried = set(sample["qid"])
-    replaced = {cell: 0 for cell in cells}
-    to_check = sample
-    while len(to_check):
-        bad = not_own_biography(to_check)
-        if not bad:
-            break
-        removed = sample[sample["qid"].isin(bad)]
-        sample = sample[~sample["qid"].isin(bad)]
-        new_parts = []
-        for cell in cells:
-            k = sum(c == cell for c in cell_of(removed))
-            if not k:
-                continue
-            untried = members[cell][~members[cell]["qid"].isin(tried)]
-            draw = untried.sample(n=min(k, len(untried)), random_state=replace_rng)
-            tried |= set(draw["qid"])
-            replaced[cell] += len(draw)
-            new_parts.append(draw)
-        to_check = pd.concat(new_parts) if new_parts else sample.iloc[:0]
-        sample = pd.concat([sample, to_check])
+    sample, replaced, _ = replace_failing(
+        sample, cells, members, tried, np.random.default_rng([SEED, 1]),
+        lambda people: dict.fromkeys(not_own_biography(people), "redirect"))
+    seen = {}
+    sample, replaced2, reasons2 = replace_failing(
+        sample, cells, members, tried, np.random.default_rng([SEED, 2]),
+        lambda people: article_check(people, seen))
     order = {cell: i for i, cell in enumerate(cells)}
     sample = (sample.assign(_cell=[order[c] for c in cell_of(sample)])
               .sort_values("_cell", kind="stable").drop(columns="_cell")
@@ -418,11 +505,25 @@ def draw_sample(pool, size):
     sample.insert(0, "stratum", sample["region"] + SEP + sample["gender"] + SEP
                   + sample["coverage"])
 
-    print(f"  Replacements (drawn person's enwiki_title is missing or redirects to a "
-          f"page about something else): {sum(replaced.values())} in total")
-    table = pd.Series(replaced).unstack([1, 2]).reindex(
-        columns=pd.MultiIndex.from_product([["female", "male"], LEVELS]))
-    print(indent(table.to_string()))
+    print(f"  Replacements, pass 1 (drawn person's enwiki_title is missing or redirects "
+          f"to a page about something else): {sum(replaced.values())} in total")
+    print(replacement_table(replaced))
+    print(f"  Replacements, pass 2 (also articles under {MIN_ARTICLE_BYTES} bytes and soft "
+          f"redirects): {sum(replaced2.values())} in total")
+    if reasons2:
+        print(replacement_table(replaced2))
+        labels = dict(zip(pool["qid"], pool["label"]))
+        for qid, reason in reasons2.items():
+            resolved, length, _ = seen[qid]
+            print(f"    removed {qid} {labels.get(qid) or ''} ({resolved}, {length} bytes): "
+                  f"{reason}")
+
+    short = [(q, *seen[q]) for q in sample["qid"] if (seen[q][1] or 0) < SHOW_SHORT_BYTES]
+    print(f"  Articles under {SHOW_SHORT_BYTES} bytes in the final sample: {len(short)}")
+    strata = dict(zip(sample["qid"], sample["stratum"]))
+    for qid, resolved, length, _ in sorted(short, key=lambda t: t[2]):
+        print(f"    {length:>4} bytes  {qid:<11} {strata[qid]:<34} "
+              f"https://en.wikipedia.org/wiki/{resolved.replace(' ', '_')}")
 
     counts = dict(zip(*np.unique(np.array([order[c] for c in cell_of(sample)]),
                                  return_counts=True)))
