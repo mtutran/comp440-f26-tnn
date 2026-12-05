@@ -1,0 +1,129 @@
+person,value,label,alias
+Q6766097,Q1006950,New York Film Academy,NYFA
+Q56268277,Q10532898,"University of Medicine, Mandalay","Institute of Medicine, Mandalay"
+Q59779548,Q1124657,Bar-Ilan University,Bar Ilan University
+Q59779548,Q1124657,Bar-Ilan University,BIU
+Q59779548,Q1124657,Bar-Ilan University,Universiṭat Bar-Ilan
+Q59779548,Q1124657,Bar-Ilan University,University Bar Ilan
+Q59779548,Q1124657,Bar-Ilan University,University Bar-Ilan
+Q109359669,Q11439555,,
+Q16194108,Q1144262,University of Western Ontario,UWO
+Q16194108,Q1144262,University of Western Ontario,Western University
+Q109359669,Q11592579,Chikushigaoka Koto Gakko,
+Q109359669,Q1188786,Kyushu University,KU
+Q109359669,Q1188786,Kyushu University,Kyūshū Daigaku
+Q99658476,Q12598868,Busan Sport High School,
+Q7081684,Q12601500,Seocho High School,
+Q92011646,Q12618652,Changwon Gyeongil Girls' High School,
+Q16239478,Q1305521,University of South Dakota,USD
+Q16239478,Q1305521,University of South Dakota,usd.edu
+Q11580090,Q1326230,Nihon University,Nihon Daigaku
+Q84056363,Q1333303,Hong Kong University of Science and Technology,HKUST
+Q84056363,Q1333303,Hong Kong University of Science and Technology,The Hong Kong University of Science and Technology
+Q19592298,Q1399299,Slade School of Fine Art,Slade Art School
+Q19592298,Q1399299,Slade School of Fine Art,Slade School of Art
+Q19592298,Q1399299,Slade School of Fine Art,The Slade
+Q19592298,Q1399299,Slade School of Fine Art,The Slade School of Fine Art
+Q6766097,Q1472358,University of Houston,Houston University
+Q6766097,Q1472358,University of Houston,uh.edu
+Q137749653,Q1622135,Osnabrück University of Applied Sciences,Hochschule Osnabrück
+Q137749653,Q1622135,Osnabrück University of Applied Sciences,Osnabrück UAS
+Q59779548,Q168756,"University of California, Berkeley",berkeley.edu
+Q59779548,Q168756,"University of California, Berkeley",Berkeley University
+Q59779548,Q168756,"University of California, Berkeley",Cal-Berkeley
+Q59779548,Q168756,"University of California, Berkeley",UCB
+Q59779548,Q168756,"University of California, Berkeley",U.C. Berkeley
+Q59779548,Q168756,"University of California, Berkeley",University of California at Berkeley
+Q59779548,Q168756,"University of California, Berkeley",University of California Berkeley
+Q59779548,Q168756,"University of California, Berkeley",University of California–Berkeley
+Q59779548,Q168756,"University of California, Berkeley",University of California College of Agriculture
+Q59779548,Q168756,"University of California, Berkeley",Univ. of California Berkeley
+Q8080162,Q192334,University of North Carolina at Chapel Hill,UNC-CH
+Q8080162,Q192334,University of North Carolina at Chapel Hill,UNCCH
+Q8080162,Q192334,University of North Carolina at Chapel Hill,UNC Chapel Hill
+Q8080162,Q192334,University of North Carolina at Chapel Hill,UNC-Chapel Hill
+Q8080162,Q192334,University of North Carolina at Chapel Hill,University of North Carolina at Chapel Hill for its Department of Romance Studies
+Q8080162,Q192334,University of North Carolina at Chapel Hill,University of North Carolina–Chapel Hill
+Q84056363,Q221645,Stockholm University,Stockholm.
+Q84056363,Q221645,Stockholm University,Stockholms universitet
+Q84056363,Q221645,Stockholm University,SU
+Q84056363,Q221645,Stockholm University,su.se
+Q84056363,Q221645,Stockholm University,Sweden.
+Q84056363,Q221645,Stockholm University,University of Stockholm
+Q12409528,Q2911112,Hebrew Reali School,Hebrew Reali
+Q12409528,Q2911112,Hebrew Reali School,Hebrew Reali School in Haifa
+Q12409528,Q2911112,Hebrew Reali School,Reali
+Q12409528,Q2911112,Hebrew Reali School,Reali Haifa
+Q12409528,Q2911112,Hebrew Reali School,Reali School
+Q9076104,Q32746,National Taiwan University,NATAU
+Q9076104,Q32746,National Taiwan University,NTU
+Q4725826,Q3547601,National University,National University-Manila
+Q90406937,Q39913,Seoul National University,Seoul-dae
+Q90406937,Q39913,Seoul National University,Seoul Daehakgyo
+Q90406937,Q39913,Seoul National University,Seoul University
+Q90406937,Q39913,Seoul National University,SNU
+Q90406937,Q39913,Seoul National University,Sŏul Taehakkyo
+Q24231897,Q41114,Ewha Womans University,Ewha Womans University faculty
+Q24231897,Q41114,Ewha Womans University,Ewha Women's University
+Q92011646,Q41114,Ewha Womans University,Ewha Womans University faculty
+Q92011646,Q41114,Ewha Womans University,Ewha Women's University
+Q28937196,Q41506,Stanford University,Leland Stanford Jr. University
+Q28937196,Q41506,Stanford University,Leland Stanford Junior University
+Q28937196,Q41506,Stanford University,Leland Stanford University
+Q28937196,Q41506,Stanford University,Stanford
+Q28937196,Q41506,Stanford University,stanford.edu
+Q28937196,Q41506,Stanford University,The Farm
+Q28937196,Q41506,Stanford University,The Leland Stanford Junior University
+Q28937196,Q41506,Stanford University,University of Stanford
+Q84056363,Q41506,Stanford University,Leland Stanford Jr. University
+Q84056363,Q41506,Stanford University,Leland Stanford Junior University
+Q84056363,Q41506,Stanford University,Leland Stanford University
+Q84056363,Q41506,Stanford University,Stanford
+Q84056363,Q41506,Stanford University,stanford.edu
+Q84056363,Q41506,Stanford University,The Farm
+Q84056363,Q41506,Stanford University,The Leland Stanford Junior University
+Q84056363,Q41506,Stanford University,University of Stanford
+Q16194108,Q432637,George Washington University,Columbia College at Washington
+Q16194108,Q432637,George Washington University,Columbian College
+Q16194108,Q432637,George Washington University,Columbian University
+Q16194108,Q432637,George Washington University,GW
+Q16194108,Q432637,George Washington University,GWU
+Q16194108,Q432637,George Washington University,The George Washington University
+Q28937196,Q49127,John F. Kennedy School of Government,Harvard Kennedy School
+Q28937196,Q49127,John F. Kennedy School of Government,Harvard Kennedy School of Government
+Q28937196,Q49127,John F. Kennedy School of Government,Harvard University Kennedy School of Government
+Q28937196,Q49127,John F. Kennedy School of Government,HKS
+Q28937196,Q49127,John F. Kennedy School of Government,John Fitzgerald Kennedy School of Government
+Q28937196,Q49127,John F. Kennedy School of Government,John F Kennedy School of Government
+Q28937196,Q49127,John F. Kennedy School of Government,Kennedy School
+Q28937196,Q49127,John F. Kennedy School of Government,Kennedy School of Government
+Q84056363,Q5189702,Miranda House,
+Q108406000,Q5336855,Eden Girls' College,Eden College
+Q108406000,Q5336855,Eden Girls' College,Eden Mohila College
+Q108406000,Q56876176,Shamsul Haque Khan School And College,Shamsul Haque Khan School & College
+Q8080289,Q6099542,Istanbul University Faculty of Law,Darülfünun Hukuk Medresesi
+Q8080289,Q6099542,Istanbul University Faculty of Law,Darülfünun-ı Osmani Hukuk Fakültesi/Şubesi
+Q8080289,Q6099542,Istanbul University Faculty of Law,İstanbul Darülfünunu Hukuk Fakültesi
+Q8080289,Q6099542,Istanbul University Faculty of Law,Mekteb-i Hukuk-ı Şahâne
+Q8080289,Q6099542,Istanbul University Faculty of Law,Mekteb-i Hukuk-ı Sultânî
+Q5437174,Q624831,Hanyang Women's University,
+Q6288303,Q665105,University of Delhi,Delhi University
+Q84056363,Q665105,University of Delhi,Delhi University
+Q9076104,Q712849,National Chengchi University,Chengchi
+Q9076104,Q712849,National Chengchi University,Chengda
+Q9076104,Q712849,National Chengchi University,NCCU
+Q9076104,Q712849,National Chengchi University,Universitas Nationalis Chengchi
+Q26043982,Q743615,University of Tsukuba,Tsukuba daigaku
+Q26043982,Q743615,University of Tsukuba,Tsukuba University
+Q11580090,Q743615,University of Tsukuba,Tsukuba daigaku
+Q11580090,Q743615,University of Tsukuba,Tsukuba University
+Q14992764,Q7450032,Senate of Serampore College,
+Q11624209,Q7842,University of Tokyo,"Imperial College of Engineering, Tokyo"
+Q11624209,Q7842,University of Tokyo,The University of Tokyo
+Q11624209,Q7842,University of Tokyo,Todai
+Q11624209,Q7842,University of Tokyo,Tōkyō Daigaku
+Q11624209,Q7842,University of Tokyo,Tokyo University
+Q11624209,Q7842,University of Tokyo,UTokyo
+Q137749653,Q7896280,University of Science and Culture,
+Q26043982,Q963709,Tokai University,Tōkai
+Q26043982,Q963709,Tokai University,Tōkai Daigaku
