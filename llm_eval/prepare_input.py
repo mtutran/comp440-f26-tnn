@@ -9,6 +9,8 @@ Writes:
         demonyms from Wikidata (fetched once; --refresh-aliases to re-download)
     data/reference/historical_to_modern.csv   historical states -> modern
         countries, from historical_states.csv (several successors joined with "|")
+    data/reference/occupation_terms.csv   every occupation name and alternative
+        name in the sample, removed from descriptions for the occupation question
 
 What it fixes in the sample:
     - citizenship is stored as Wikidata IDs; it becomes country names
@@ -16,6 +18,12 @@ What it fixes in the sample:
     - is_deceased comes from Wikidata's date of death (P570). People with no death
       date who were born over 100 years ago get "unknown", so the question says
       "is or was" instead of claiming they are alive.
+    - occupation and occupation_aliases come from reference_facts_full.csv
+      (sampling.fetch_reference_facts), for the occupation question.
+
+How the occupation columns were added to the full-run input (2026-12-05): with
+--occupations-only, which adds just those columns to the existing file, so the
+other columns stay exactly as the birth-year and citizenship run used them.
 
 How the pilot input was made:  python -m llm_eval.prepare_input
 """
@@ -24,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+from pathlib import Path
 
 import pandas as pd
 import requests
@@ -121,9 +130,35 @@ def add_is_deceased(p):
           f"{(p.is_deceased == 'false').sum()} false, {(p.is_deceased == '').sum()} unknown")
 
 
+def add_occupations(p, facts_path):
+    """occupation (names) and occupation_aliases (alternative names), both joined
+    with "|", from the reference facts. Returns every name and alternative name."""
+    f = pd.read_csv(facts_path, dtype=str)
+    missing = set(p["qid"]) - set(f["qid"])
+    if missing:
+        raise SystemExit(f"{len(missing)} people are not in {facts_path}; "
+                         "run sampling.fetch_reference_facts for this sample")
+    f = f.set_index("qid")
+    # an empty entry means a value with no English name; drop it
+    p["occupation"] = p["qid"].map(f["occupation_labels"]).fillna("").map(
+        lambda s: "|".join(x for x in s.split("|") if x))
+    p["occupation_aliases"] = p["qid"].map(f["occupation_aliases"]).fillna("")
+    print(f"occupation: {(p.occupation != '').sum()} of {len(p)} people have one")
+    terms = set()
+    for col in ["occupation", "occupation_aliases"]:
+        terms.update(t for s in p[col] for t in s.split("|") if t)
+    return sorted(terms)
+
+
+def write_occupation_terms(terms, path):
+    pd.DataFrame({"term": terms}).to_csv(path, index=False)
+    print(f"wrote {len(terms)} occupation terms to {path}")
+
+
 OUTPUT_COLUMNS = ["qid", "name", "description", "birth_year", "citizenship", "is_deceased",
                   "death_date", "stratum", "gender", "region", "region_detail", "global_south",
-                  "coverage", "n_sitelinks", "enwiki_title", "citizenship_qids"]
+                  "coverage", "n_sitelinks", "enwiki_title", "citizenship_qids",
+                  "occupation", "occupation_aliases"]
 
 
 def main():
@@ -133,7 +168,19 @@ def main():
     ap.add_argument("--out", default=PROCESSED / "llm_input_pilot.csv")
     ap.add_argument("--refresh-aliases", action="store_true",
                     help="re-download country_name_aliases.csv even if it exists")
+    ap.add_argument("--facts", default=PROCESSED / "reference_facts_full.csv",
+                    help="occupations from sampling.fetch_reference_facts")
+    ap.add_argument("--occupations-only", action="store_true",
+                    help="only add the occupation columns to the existing --out file")
     args = ap.parse_args()
+
+    if args.occupations_only:
+        p = pd.read_csv(args.out, dtype=str, keep_default_na=False)
+        terms = add_occupations(p, args.facts)
+        p.to_csv(args.out, index=False)
+        print(f"added occupation columns to {args.out}")
+        write_occupation_terms(terms, REF / "occupation_terms.csv")
+        return
 
     p = pd.read_csv(args.sample, dtype=str)
     need = {"qid", "label", "description", "citizenship_qids", "birth_date", "enwiki_title"}
@@ -144,6 +191,7 @@ def main():
     p["citizenship"] = citizenship_labels(p)
     p["birth_year"] = p["birth_date"]
     add_is_deceased(p)
+    terms = add_occupations(p, args.facts) if Path(args.facts).exists() else None
     p[[c for c in OUTPUT_COLUMNS if c in p.columns]].to_csv(args.out, index=False)
     print(f"wrote {len(p)} people to {args.out}")
 
@@ -154,6 +202,8 @@ def main():
         print(f"keeping existing {aliases} (use --refresh-aliases to re-download)")
     # the historical table needs the alias list, so it comes after it
     write_historical(REF / "historical_to_modern.csv", aliases)
+    if terms:
+        write_occupation_terms(terms, REF / "occupation_terms.csv")
 
 
 if __name__ == "__main__":

@@ -112,3 +112,28 @@ def test_truncated_replies_count_toward_past_spending(tmp_path):
     c = LLMClient("mock", "m", cache_path=db, price_in=2, price_out=10)
     c.cache.log_uncached("mock", "m", 1_000_000, 100_000, "truncated")
     assert abs(LLMClient("mock", "m", cache_path=db, price_in=2, price_out=10).spent_before - 3.0) < 1e-9
+
+
+# ----- occupation
+FOOTBALL = ("association football player", "footballer|player|soccer player")
+
+
+@pytest.mark.parametrize("resp,gold,aliases,expected,partial", [
+    ("Answer: footballer", *FOOTBALL, CORRECT, False),               # alternative name
+    ("Answer: Association Football Player.", *FOOTBALL, CORRECT, False),
+    ("Answer: professional footballer", *FOOTBALL, CORRECT, True),   # contains a name
+    ("Answer: basketball player", *FOOTBALL, WRONG, False),          # "player" is too generic
+    ("Answer: actor", "film actor", "film actress", CORRECT, True),  # broader name
+    ("Answer: actress", "film actor", "film actress", CORRECT, True),
+    ("Answer: film director", "film actor", "film actress", WRONG, False),
+    ("Answer: unknown", "politician", "", REFUSED, False),
+    ("I don't know.", "politician", "", REFUSED, False),
+])
+def test_occupation(resp, gold, aliases, expected, partial):
+    g = G.grade("occupation", resp, gold, aliases)
+    assert g.outcome == expected and g.partial_match == partial
+
+
+def test_occupation_several_values_lenient_and_strict():
+    g = G.grade("occupation", "Answer: footballer; coach", *FOOTBALL)
+    assert g.outcome == CORRECT and g.outcome_strict == WRONG and g.n_pred == 2

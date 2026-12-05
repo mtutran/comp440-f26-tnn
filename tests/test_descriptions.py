@@ -48,3 +48,30 @@ def test_questions_no_longer_leak():
 def test_fully_removed_description_drops_brackets():
     q = build_question("citizenship", "Jane Doe", "American", None)
     assert "()" not in q and "Jane Doe a citizen" in q
+
+
+OCC = DescriptionCleaner(occupation_terms=["physicist", "chemist", "footballer", "actress",
+                                           "politician", "MP", "singer", "songwriter"])
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("Polish-French physicist and chemist (1867–1934)", "Polish-French (1867–1934)"),
+    ("Ecuadorian footballer", "Ecuadorian"),
+    ("British actress and singer-songwriter", "British"),
+    ("Kenyan politician, MP for Nairobi", "Kenyan, for Nairobi"),
+    ("Ghanaian footballers", "Ghanaian"),                      # plural
+    ("footballer", None),                                      # nothing left
+])
+def test_occupation_cleaning(raw, expected):
+    assert OCC.clean("occupation", raw) == expected
+
+
+def test_occupation_cleaning_needs_terms():
+    with pytest.raises(ValueError):
+        C.clean("occupation", "Ecuadorian footballer")
+
+
+def test_occupation_question_does_not_leak():
+    q = build_question("occupation", "Marie Curie", "Polish-French physicist and chemist (1867–1934)",
+                       True, cleaner=OCC)
+    assert "physicist" not in q.split("?")[0] and "Marie Curie (Polish-French, 1867–1934)" in q

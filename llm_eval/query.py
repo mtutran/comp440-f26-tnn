@@ -264,7 +264,7 @@ def _call_mock(model, system, user, temperature, max_tokens, *_, **__):
     Fake model for testing without an API key or spending money.
 
     The answer is based on a hash of the question, so it's the same every
-    time. About 20% are refusals and the rest are random years/countries
+    time. About 20% are refusals and the rest are random years/countries/jobs
     (in different formats like "USA" vs "United States") so the grader
     gets tested too. The answers aren't supposed to be correct.
     """
@@ -275,6 +275,12 @@ def _call_mock(model, system, user, temperature, max_tokens, *_, **__):
         if kind < 2:
             return "Answer: unknown", 60, 4, "end_turn"
         return f"Answer: {1850 + h % 150}", 60, 5, "end_turn"
+    if "occupation" in user:
+        if kind < 2:
+            return "Answer: unknown", 60, 4, "end_turn"
+        jobs = ["physicist", "Politician", "writer; activist", "professional footballer",
+                "actress", "philosopher", "chemist", "mathematician"]
+        return f"Answer: {jobs[h % len(jobs)]}", 60, 5, "end_turn"
     if kind < 2:
         return "I'm not sure who this is.", 60, 8, "end_turn"
     countries = ["United States", "France", "Kenya", "India", "USA", "Brazil",

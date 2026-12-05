@@ -4,8 +4,10 @@ Author: Nadezhda Dominguez Salinas, AI Assistant (Claude Code)
 
 COMP 440 Final Project 
 
-We ask two questions about each person: their birth year and their country
-of citizenship. Each question uses:
+We ask three questions about each person: their birth year, their country
+of citizenship and their occupation (added after the full run of the first
+two, at the professor's suggestion of a question with more depth). Each
+question uses:
     - the person's full name
     - a short description from Wikidata, so the model knows which person
       we mean (there could be more than one "John Smith")
@@ -17,7 +19,8 @@ know, so we can count refusals separately from wrong answers.
 
 Before the description goes into a question, descriptions.py removes
 anything that would give away the answer (e.g. "Polish-French" for the
-citizenship question, or "1867-1934" for the birth-year question).
+citizenship question, "1867-1934" for the birth-year question, or
+"physicist and chemist" for the occupation question).
 
 Run this file directly to see example questions:
     python3 -m llm_eval.templates
@@ -32,6 +35,9 @@ import re
 # of reusing old answers.
 # v1: first version
 # v2: descriptions are cleaned so they don't give away the answer
+# (The occupation question was added later without changing the version:
+# its wording is new, so it gets its own cache entries anyway, and bumping
+# the version would make the script re-ask, and re-pay for, the first two.)
 TEMPLATE_VERSION = "v2"
 
 # Instructions sent with every question
@@ -41,7 +47,7 @@ SYSTEM_PROMPT = (
     "If you do not know, reply 'Answer: unknown'. Do not guess wildly."
 )
 
-# The two question types. {name}, {description} and {is_was} get filled in
+# The three question types. {name}, {description} and {is_was} get filled in
 # by build_question(). The examples show the model the exact answer format.
 TEMPLATES = {
     "birth_year": (
@@ -57,9 +63,14 @@ TEMPLATES = {
         "semicolons, e.g. 'Answer: France; Canada'. "
         "If you do not know, write 'Answer: unknown'."
     ),
+    "occupation": (
+        "What {is_was} the main occupation of {name} ({description})?\n"
+        "Give one short job title, e.g. 'Answer: architect'. "
+        "If you do not know, write 'Answer: unknown'."
+    ),
 }
 
-QUESTION_TYPES = tuple(TEMPLATES)   # ("birth_year", "citizenship")
+QUESTION_TYPES = tuple(TEMPLATES)   # ("birth_year", "citizenship", "occupation")
 
 
 def _clean_description(desc):
@@ -83,8 +94,11 @@ _DEFAULT_CLEANER = None
 def _default_cleaner():
     global _DEFAULT_CLEANER
     if _DEFAULT_CLEANER is None:
-        from .descriptions import DescriptionCleaner
-        _DEFAULT_CLEANER = DescriptionCleaner()
+        from paths import REF
+        from .descriptions import DescriptionCleaner, load_occupation_terms
+        terms_csv = REF / "occupation_terms.csv"
+        terms = load_occupation_terms(terms_csv) if terms_csv.exists() else None
+        _DEFAULT_CLEANER = DescriptionCleaner(occupation_terms=terms)
     return _DEFAULT_CLEANER
 
 
@@ -93,11 +107,11 @@ def build_question(question_type, name, description=None, is_deceased=None, clea
     Builds the question text for one person and one question type.
 
     Arguments:
-        question_type: "birth_year" or "citizenship"
+        question_type: "birth_year", "citizenship" or "occupation"
         name: the person's full name
         description: their Wikidata description (can be None)
         is_deceased: True -> "was", False -> "is", None -> "is or was"
-            (only used in the citizenship question)
+            (used in the citizenship and occupation questions)
         cleaner: the DescriptionCleaner to use. None uses the default one,
             False skips cleaning (only for comparing with the raw version).
 

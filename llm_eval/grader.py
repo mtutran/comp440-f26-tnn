@@ -23,6 +23,9 @@ Things it handles:
     - Historical countries: "Italy" matches "Kingdom of Italy"
     - Multiple valid answers: some people have two citizenships or a
       disputed birth year, so matching any of them counts
+    - Occupations: "footballer" matches "association football player" through
+      Wikidata's alternative names, "professional footballer" contains one,
+      and "actor" is accepted for "film actor" (a broader name for the same job)
 
 Two scores:
     When the model gives more than one value ("France; Canada"), we record
@@ -36,6 +39,8 @@ Flags for the hand-check (cases where the grader is most likely wrong):
     unrecognized      a country name we don't have in our list
     historical_match  only matched after mapping an old country to a new one
     imprecise         a vague answer like "1950s" (graded wrong)
+    partial_match     an occupation that only matched part of a name, e.g.
+                      "actor" for "film actor" (graded correct)
 
 Note: BC years are stored as negative numbers (384 BC -> -384). Wikidata can
 be off by one year for BC dates because there's no year 0, so BC cases should
@@ -91,6 +96,7 @@ class Grade:
     unrecognized: bool = False
     historical_match: bool = False
     imprecise: bool = False
+    partial_match: bool = False
 
     def as_row(self):
         """Turns the grade into a dict for one CSV row (the list becomes a JSON string)."""
@@ -343,6 +349,96 @@ def grade_citizenship(response_text, gold, resolver):
 
 
 # ---------------------------------------------------------------------------
+# Occupation
+# ---------------------------------------------------------------------------
+
+# Words too general to count on their own in a partial match. Without this,
+# "basketball player" would match a footballer through the alias "player".
+GENERIC_OCCUPATION_WORDS = {
+    "player", "worker", "person", "member", "professional", "specialist", "expert",
+    "official", "employee", "figure", "leader", "personality", "maker", "owner",
+}
+
+
+def _occ_norm(s):
+    """Lowercase, no accents or punctuation, no leading "a"/"an"/"the".
+    "Singer-songwriter" -> "singer songwriter"
+    """
+    s = normalize(s)
+    return re.sub(r"^(?:a|an|the) ", "", s)
+
+
+def _contains_phrase(text, phrase):
+    """True if phrase appears in text as whole words."""
+    return re.search(rf"(?<!\w){re.escape(phrase)}(?!\w)", text) is not None
+
+
+def split_occupations(ans):
+    """
+    Splits an answer that names more than one occupation and removes
+    brackets. "singer and actress" -> ["singer", "actress"]
+    """
+    ans = re.sub(r"\(.*?\)", "", ans)
+    parts = ans.split(";") if ";" in ans else re.split(r",|/|\band\b|&", ans)
+    return [p.strip(" .") for p in parts if p.strip(" .")]
+
+
+def match_occupation(pred, gold_terms):
+    """
+    Compares one occupation from the answer with the person's Wikidata
+    occupations (their names and alternative names, already normalized).
+    Returns (matched, partial).
+
+        exact     "footballer" is an alternative name of "association football player"
+        contains  "professional footballer" contains "footballer"
+        broader   "actor" is the last word(s) of "film actor"
+    The last two are flagged partial_match for the hand-check. Generic words
+    like "player" can't make a partial match.
+    """
+    p = _occ_norm(pred)
+    if not p:
+        return False, False
+    if p in gold_terms:
+        return True, False
+    for t in gold_terms:
+        if len(t) >= 4 and t not in GENERIC_OCCUPATION_WORDS and _contains_phrase(p, t):
+            return True, True
+    if len(p) >= 4 and p not in GENERIC_OCCUPATION_WORDS:
+        if any(t.endswith(" " + p) for t in gold_terms):
+            return True, True
+    return False, False
+
+
+def grade_occupation(response_text, gold, aliases=None):
+    """
+    Grades an occupation answer.
+
+    Arguments:
+        response_text: the model's full reply
+        gold: the person's occupations from Wikidata, e.g. "actor|singer"
+        aliases: the alternative names of those occupations, e.g.
+            "actress|vocalist" (any of them counts as correct)
+    """
+    ans, fmt = extract_answer(response_text)
+    if is_refusal(ans):
+        return Grade(REFUSED, REFUSED, ans, format_ok=fmt)
+    preds = split_occupations(ans)
+    if not preds:
+        return Grade(WRONG, WRONG, ans, format_ok=fmt)
+
+    gold_terms = {_occ_norm(t) for t in parse_gold_list(gold) + parse_gold_list(aliases)}
+    gold_terms.discard("")
+    results = [match_occupation(p, gold_terms) for p in preds]
+    hits = [m for m, _ in results]
+    return Grade(
+        outcome=CORRECT if any(hits) else WRONG,
+        outcome_strict=CORRECT if all(hits) else WRONG,
+        parsed=ans, predictions=preds, format_ok=fmt, n_pred=len(preds),
+        partial_match=any(m and part for m, part in results),
+    )
+
+
+# ---------------------------------------------------------------------------
 # Main grader
 # ---------------------------------------------------------------------------
 
@@ -362,8 +458,11 @@ class Grader:
         self.resolver = CountryResolver(aliases_csv, historical_csv)
         self.year_tolerance = year_tolerance
 
-    def grade(self, question_type, response_text, gold):
-        """Grades one answer. question_type is "birth_year" or "citizenship"."""
+    def grade(self, question_type, response_text, gold, aliases=None):
+        """Grades one answer. question_type is "birth_year", "citizenship" or
+        "occupation"; aliases (occupation only) are alternative names that also count."""
+        if question_type == "occupation":
+            return grade_occupation(response_text, gold, aliases)
         if question_type == "birth_year":
             return grade_birth_year(response_text, gold, self.year_tolerance)
         if question_type == "citizenship":

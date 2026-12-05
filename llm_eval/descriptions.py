@@ -19,11 +19,17 @@ What it does:
             "Polish-French physicist and chemist" -> "physicist and chemist"
         birth_year  -> remove years, date ranges, centuries and decades
             "physicist (1867-1934)" -> "physicist"
+        occupation  -> remove occupation words (every occupation name and
+            alternative name in the sample, from occupation_terms.csv)
+            "Ecuadorian footballer" -> "Ecuadorian"
     Everything else is kept so the person can still be identified.
 
 Limitations (for our write-up):
     - Cities and institutions can still hint at a country ("mayor of Chicago").
     - Job titles can still hint at an era.
+    - For occupation, words that aren't occupation names can still hint at
+      one ("member of the Kenyan parliament", "Olympic gold medalist"), and
+      occupation words missing from occupation_terms.csv are not removed.
     - Rare nationality words are only caught if they're in the country list,
       so for the real run we should load the full Wikidata list with
       llm_eval/fetch_country_aliases.py.
@@ -66,9 +72,11 @@ class DescriptionCleaner:
     Arguments:
         resolver: optional CountryResolver from countries.py. If it was loaded
             with the full Wikidata alias list, those names get removed too.
+        occupation_terms: occupation names to remove for the occupation
+            question (see load_occupation_terms). Needed for that question.
     """
 
-    def __init__(self, resolver=None):
+    def __init__(self, resolver=None, occupation_terms=None):
         # collect every country word: names, aliases, demonyms, historical states
         terms = set()
         for canon, aliases in BUILTIN_ALIASES.items():
@@ -94,6 +102,24 @@ class DescriptionCleaner:
             rf"(?<![\w])(?:{alt}){_NAT_SUFFIX}(?![\w])", re.IGNORECASE)
         self._acronym_re = re.compile(
             rf"(?<![\w.])(?:{'|'.join(re.escape(a) for a in acronyms)})(?![\w])")
+
+        # Occupation words, built the same way. Words under 4 letters are left
+        # out unless they're acronyms ("MP", "CEO"), so short aliases like
+        # "don" or "pol" don't cut normal words.
+        self._occupation_res = None
+        if occupation_terms:
+            occ = {t.strip() for t in occupation_terms if t and t.strip()}
+            occ_acr = sorted({t for t in occ if t.isupper() and len(t) <= 4},
+                             key=len, reverse=True)
+            occ_words = sorted({t for t in occ if t not in occ_acr and len(t) >= 4},
+                               key=len, reverse=True)
+            # plural and gendered forms that Wikidata often doesn't list
+            alt = "|".join(re.escape(w) for w in occ_words)
+            self._occupation_res = [
+                re.compile(rf"(?<![\w])(?:{alt})(?:s|es)?(?![\w])", re.IGNORECASE),
+                re.compile(rf"(?<![\w.])(?:{'|'.join(re.escape(a) for a in occ_acr)})s?(?![\w])")
+                if occ_acr else None,
+            ]
 
     def for_citizenship(self, desc):
         """
@@ -140,6 +166,25 @@ class DescriptionCleaner:
         s = re.sub(r"(?<![\w.])\d{3,4}(?![\w.])", " ", s)
         return _tidy(s)
 
+    def for_occupation(self, desc):
+        """
+        Removes occupation words.
+        "Polish-French physicist and chemist (1867-1934)"
+            -> "Polish-French (1867-1934)"
+        """
+        if self._occupation_res is None:
+            raise ValueError("no occupation terms loaded; pass occupation_terms= "
+                             "(see load_occupation_terms)")
+        s = desc
+        for rx in self._occupation_res:
+            if rx is not None:
+                s = rx.sub(" ", s)
+        s = _tidy(s)
+        # a small word left before brackets: "Polish-French and (1867-1934)"
+        s = re.sub(r"\s+(?:and|or|of|in|for|the|a|an)\s*(?=\()", " ", s, flags=re.IGNORECASE)
+        s = re.sub(r"\s+,", ",", s)
+        return s.strip(" ,;")
+
     def clean(self, question_type, desc):
         """
         Picks the right cleaning for the question type. This is the function
@@ -152,9 +197,18 @@ class DescriptionCleaner:
             out = self.for_citizenship(desc)
         elif question_type == "birth_year":
             out = self.for_birth_year(desc)
+        elif question_type == "occupation":
+            out = self.for_occupation(desc)
         else:
             out = desc
         return out or None
+
+
+def load_occupation_terms(path):
+    """Reads occupation_terms.csv (one column, "term") made by prepare_input."""
+    import csv
+    with open(path, newline="", encoding="utf-8") as f:
+        return [row["term"] for row in csv.DictReader(f)]
 
 
 def _tidy(s):

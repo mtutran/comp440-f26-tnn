@@ -31,7 +31,10 @@ Input CSV (one row per person). Default column names, change with --col-*:
     description   Wikidata description (short, disambiguating)
     birth_year    gold year(s): 1867, an ISO date, or several joined with |
     citizenship   gold country label(s), several joined with |
+    occupation    gold occupation name(s), several joined with |
+    occupation_aliases  optional alternative names of those occupations (also correct)
     is_deceased   optional true/false; changes "is" -> "was" in the question
+A person with no gold value for a question type is not asked that question.
 """
 
 from __future__ import annotations
@@ -45,7 +48,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import pandas as pd
 
-from llm_eval.descriptions import DescriptionCleaner
+from llm_eval.descriptions import DescriptionCleaner, load_occupation_terms
 from llm_eval.grader import Grader
 from llm_eval.query import LLMClient
 from llm_eval.templates import QUESTION_TYPES, TEMPLATE_VERSION, build_question
@@ -76,6 +79,9 @@ def main():
     ap.add_argument("--question-types", nargs="+", default=list(QUESTION_TYPES),
                     choices=list(QUESTION_TYPES))
     ap.add_argument("--limit", type=int, help="only the first N people (e.g. 200 for the pilot)")
+    ap.add_argument("--per-stratum", type=int,
+                    help="only N random people from each stratum (fixed --seed), for a "
+                         "balanced pilot drawn from a sorted file")
     ap.add_argument("--workers", type=int, default=4, help="parallel requests")
     ap.add_argument("--max-tokens", type=int, default=2048,
                     help="reply ceiling, including Sonnet 5.5's hidden reasoning (pilot: "
@@ -98,12 +104,15 @@ def main():
                     help="country names, aliases and demonyms (canonical,alias)")
     ap.add_argument("--historical-csv", default=REF / "historical_to_modern.csv",
                     help="historical state -> modern countries (historical,modern)")
+    ap.add_argument("--occupation-terms-csv", default=REF / "occupation_terms.csv",
+                    help="occupation names removed from descriptions (from prepare_input)")
     ap.add_argument("--year-tolerance", type=int, default=0)
     ap.add_argument("--handcheck-n", type=int, default=51,
                     help="answers to sample for hand-checking, split across the team")
     ap.add_argument("--seed", type=int, default=440)
     ap.add_argument("--out", default=None, help="output directory")
-    for c in ["qid", "name", "description", "birth_year", "citizenship", "is_deceased"]:
+    for c in ["qid", "name", "description", "birth_year", "citizenship", "occupation",
+              "occupation_aliases", "is_deceased"]:
         ap.add_argument(f"--col-{c.replace('_', '-')}", default=c, dest=f"col_{c}")
     args = ap.parse_args()
 
@@ -113,7 +122,11 @@ def main():
     people = pd.read_csv(args.people, dtype=str)
     if args.limit:
         people = people.head(args.limit)
-    gold_col = {"birth_year": args.col_birth_year, "citizenship": args.col_citizenship}
+    if args.per_stratum:
+        people = (people.sample(frac=1, random_state=args.seed)
+                  .groupby("stratum").head(args.per_stratum).reset_index(drop=True))
+    gold_col = {"birth_year": args.col_birth_year, "citizenship": args.col_citizenship,
+                "occupation": args.col_occupation}
     for c in [args.col_qid, args.col_name] + [gold_col[q] for q in args.question_types]:
         if c not in people.columns:
             raise SystemExit(f"column {c!r} not in {args.people}; columns are {list(people.columns)}")
@@ -136,23 +149,42 @@ def make_client(args):
 
 def _run(args, people, gold_col, client, grader, out):
 
-    cleaner = False if args.raw_descriptions else DescriptionCleaner(grader.resolver)
-    jobs = []
+    if args.raw_descriptions:
+        cleaner = False
+    else:
+        terms = None
+        if "occupation" in args.question_types:
+            if not os.path.exists(args.occupation_terms_csv):
+                raise SystemExit(f"{args.occupation_terms_csv} not found; it is made by "
+                                 "llm_eval.prepare_input")
+            terms = load_occupation_terms(args.occupation_terms_csv)
+        cleaner = DescriptionCleaner(grader.resolver, occupation_terms=terms)
+    alias_col = {"occupation": args.col_occupation_aliases}
+    jobs, no_gold = [], {}
     for _, p in people.iterrows():
         desc = p.get(args.col_description) if args.col_description in people.columns else None
         dec = to_bool(p.get(args.col_is_deceased)) if args.col_is_deceased in people.columns else None
         for qt in args.question_types:
+            gold = p[gold_col[qt]]
+            if pd.isna(gold) or not str(gold).strip():
+                no_gold[qt] = no_gold.get(qt, 0) + 1   # nothing to grade against: skip
+                continue
+            aliases = p.get(alias_col[qt]) if qt in alias_col and alias_col[qt] in people.columns \
+                else None
             jobs.append({
                 "qid": p[args.col_qid], "name": p[args.col_name],
                 "description": desc, "question_type": qt,
                 "description_used": (desc if cleaner is False or pd.isna(desc)
                                      else cleaner.clean(qt, desc)),
-                "gold": p[gold_col[qt]],
+                "gold": gold,
+                "gold_aliases": None if pd.isna(aliases) else aliases,
                 "prompt": build_question(qt, p[args.col_name], desc, dec, cleaner=cleaner),
             })
 
     print(f"{len(people)} people x {len(args.question_types)} question types = {len(jobs)} questions "
           f"-> {args.provider}:{args.model}  (cache has {len(client.cache)} entries)")
+    for qt, k in no_gold.items():
+        print(f"  {k} people have no {qt} in the input and are not asked it")
 
     # ----- cost estimate and confirmation before any money is spent
     new = [j for j in jobs if client.cache.get(client._key(j["prompt"])) is None]
@@ -179,7 +211,7 @@ def _run(args, people, gold_col, client, grader, out):
         futs = {pool.submit(client.ask, j["prompt"]): j for j in jobs}
         for i, f in enumerate(as_completed(futs), 1):
             j, r = futs[f], f.result()
-            g = grader.grade(j["question_type"], r.text, j["gold"])
+            g = grader.grade(j["question_type"], r.text, j["gold"], j["gold_aliases"])
             rows.append({**j, "model": r.model, "provider": r.provider,
                          "template_version": TEMPLATE_VERSION, "response": r.text,
                          **g.as_row(), "latency_s": r.latency_s,
@@ -210,7 +242,7 @@ def _run(args, people, gold_col, client, grader, out):
     n_fresh = len(fresh)
     answered = df[df["error"].isna()]   # format and flag rates only make sense for real answers
     flagged = ((~answered["format_ok"]) | answered["unrecognized"] | answered["historical_match"]
-               | answered["imprecise"] | (answered["n_pred"] > 1))
+               | answered["imprecise"] | answered["partial_match"] | (answered["n_pred"] > 1))
     summary = {
         "provider": args.provider, "model": args.model, "template_version": TEMPLATE_VERSION,
         "n_people": len(people), "n_questions": len(df),
@@ -253,7 +285,8 @@ def _run(args, people, gold_col, client, grader, out):
     # over-sampling the flagged cases where the grader is most likely to be wrong.
     graded = df[~df["outcome"].isin(["api_error", "not_asked", "truncated"])].copy()
     graded["flagged"] = (~graded["format_ok"]) | graded["unrecognized"] | \
-        graded["historical_match"] | graded["imprecise"] | (graded["n_pred"] > 1)
+        graded["historical_match"] | graded["imprecise"] | graded["partial_match"] | \
+        (graded["n_pred"] > 1)
     n = min(args.handcheck_n, len(graded))
     if n:
         n_flag = min(int(graded["flagged"].sum()), n // 3)
@@ -275,7 +308,7 @@ def _run(args, people, gold_col, client, grader, out):
                                                     random_state=args.seed)])
         sample = sample.sample(frac=1, random_state=args.seed).reset_index(drop=True)
         cols = ["qid", "name", "description", "description_used", "question_type", "prompt", "gold",
-                "response", "parsed", "outcome", "flagged"]
+                "gold_aliases", "response", "parsed", "outcome", "flagged"]
         hc = sample[cols].copy()
         hc["human_outcome"] = ""   # fill with: correct / wrong / refused
         hc["notes"] = ""
