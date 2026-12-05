@@ -96,7 +96,7 @@ def _default_cleaner():
     if _DEFAULT_CLEANER is None:
         from paths import REF
         from .descriptions import DescriptionCleaner, load_occupation_terms
-        terms_csv = REF / "occupation_terms.csv"
+        terms_csv = REF / "occupation_names.csv"
         terms = load_occupation_terms(terms_csv) if terms_csv.exists() else None
         _DEFAULT_CLEANER = DescriptionCleaner(occupation_terms=terms)
     return _DEFAULT_CLEANER

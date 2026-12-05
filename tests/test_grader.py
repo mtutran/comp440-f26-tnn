@@ -137,3 +137,27 @@ def test_occupation(resp, gold, aliases, expected, partial):
 def test_occupation_several_values_lenient_and_strict():
     g = G.grade("occupation", "Answer: footballer; coach", *FOOTBALL)
     assert g.outcome == CORRECT and g.outcome_strict == WRONG and g.n_pred == 2
+
+
+# cases from the first occupation pilot: right answers the name-only grader missed,
+# accepted through Wikidata's "kind of" links (data/reference/occupation_parents.csv)
+@pytest.mark.parametrize("resp,gold,expected", [
+    ("Answer: radiologist", "physician", CORRECT),
+    ("Answer: baseball pitcher", "baseball player", CORRECT),
+    ("Answer: tenor", "opera singer", CORRECT),
+    ("Answer: intelligence officer", "spy", CORRECT),
+    ("Answer: shipping magnate", "businessperson|ship-owner", CORRECT),
+    ("Answer: rugby coach", "rugby union player|rugby union coach", CORRECT),
+    ("Answer: footballer", "boxer", WRONG),
+    ("Answer: cricketer", "swimmer", WRONG),
+    ("Answer: worker", "businessperson", WRONG),     # too generic
+])
+def test_occupation_kind_of(resp, gold, expected):
+    g = G.grade("occupation", resp, gold, "")
+    assert g.outcome == expected
+    assert g.partial_match == (expected == CORRECT)
+
+
+def test_female_form_is_an_exact_match():
+    g = G.grade("occupation", "Answer: pornographic film actress", "pornographic film actor", "")
+    assert g.outcome == CORRECT and not g.partial_match

@@ -38,7 +38,6 @@ def test_occupations_come_from_reference_facts(tmp_path):
     pd.DataFrame({"qid": ["Q1", "Q2"], "occupation_labels": ["actor||singer", None],
                   "occupation_aliases": ["actress", None]}).to_csv(facts, index=False)
     p = pd.DataFrame({"qid": ["Q1", "Q2"]})
-    terms = add_occupations(p, facts)
+    add_occupations(p, facts)
     # an empty entry (a value with no English name) is dropped; no occupation -> ""
     assert list(p["occupation"]) == ["actor|singer", ""]
-    assert terms == ["actor", "actress", "singer"]

@@ -82,3 +82,53 @@ us stop and think, but we decided the grader handled them the way we want:
 - **Fred Estby.** The model started reasoning toward the wrong year but ended
   with the right one on its `Answer:` line. The grader only reads that line,
   which is what we intended.
+
+## 4. Occupation question: two pilots (2026-12-05)
+
+Our professor suggested adding a question with more depth, so we added the
+person's occupation. We chose it over education because Wikidata lists an
+occupation for 99% of our sample, the same in every region, gender and coverage
+level, while education is listed for only 37% (17% to 77% depending on region),
+which would have mixed up Wikidata's gaps with what the model knows.
+
+Both pilots used 6 random people from each of the 36 strata of the full sample
+(216 people, `--per-stratum 6`; one has no occupation and was not asked), so the
+answers are reused for free in the full run.
+
+**First pilot** (`results/pilot_occupation_v1/`, $0.46). Occupation words were
+removed from the description only if someone in our sample held that occupation,
+and the grader matched names and alternative names. Reading all 41 answers marked
+wrong, we found two problems:
+
+- About 12 were actually right: "baseball pitcher" for a baseball player,
+  "radiologist" for a physician, "tenor" for an opera singer, "professor" for an
+  academic, "actress" where Wikidata only lists "actor".
+- Some descriptions still gave the job away, because the word wasn't on our
+  list: "Yemeni radiologist", "British spy", "Argentine cyclist".
+
+**What we changed** (`llm_eval/occupations.py`): we downloaded every occupation
+held by at least 5 people on Wikidata (9,015 occupations, 22,468 names) and its
+"kind of" links (P279, two levels). Descriptions are now cleaned with that whole
+list, and the grader also accepts a more specific kind of the person's job (up
+to 3 links, e.g. radiologist -> medical specialist -> physician) or one step
+broader (e.g. "artist" for a painter), never a generic word like "worker". These
+matches are flagged for the hand-check. Re-grading the first pilot's answers
+turned exactly those 12 into correct and changed nothing else.
+
+**Second pilot** (`results/pilot_occupation/`, $0.04: only the 17 questions whose
+description changed were asked again):
+
+| | low | medium | high |
+|---|---|---|---|
+| correct | 24% | 51% | 71% |
+| "unknown" | 58% | 36% | 19% |
+| wrong | 18% | 12% | 10% |
+
+As with the first two questions, accuracy rises with coverage, and for
+little-covered people the model mostly says "unknown". The model said "unknown"
+more often for women (45%) than for men (30%).
+
+Limitations for the write-up: words that hint at a job without being one can
+remain ("baseball center fielder", "Provost of St Andrew's"), and some correct
+answers are still missed when Wikidata has no link between two names for the
+same job; the hand-check measures how often.

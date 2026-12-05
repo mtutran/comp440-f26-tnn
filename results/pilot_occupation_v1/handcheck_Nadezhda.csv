@@ -1,0 +1,43 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q6378756,Kaulana Noa,player of American football,,occupation,"What is the main occupation of Kaulana Noa?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",American football player,American footballer|football player|footballer|player of American football,Answer: American football player,American football player,correct,False,,
+Q626622,Han Dae-hwa,South Korean baseball player,South Korean,occupation,"What is the main occupation of Han Dae-hwa (South Korean)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,Answer: baseball player,baseball player,correct,False,,
+Q18345012,Lamyaa Badawi,Egyptian synchronized swimmer,Egyptian,occupation,"What is the main occupation of Lamyaa Badawi (Egyptian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",swimmer,competitive swimmer,Answer: unknown,unknown,refused,False,,
+Q102308323,Donna L. Cottrell,American Coast Guard admiral,American Coast Guard admiral,occupation,"What is the main occupation of Donna L. Cottrell (American Coast Guard admiral)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",military officer|helicopter pilot,helicopter captain|military official|officer,Answer: Coast Guard officer,Coast Guard officer,correct,True,,
+Q6153127,Janet Aalfs,"American poet, martial artist",American,occupation,"What is the main occupation of Janet Aalfs (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|poet,author|authors|bard|poetess|poetry author|poetry writer|writers,"Janet Aalfs is an American poet and martial arts instructor from Western Massachusetts. She was Poet Laureate of Northampton, and she teaches Okinawan karate and Kung Fu. I believe she is best known as a poet.
+
+Answer: poet",poet,correct,False,,
+Q97750856,Eli Hutchinson,American-born Israeli soccer player,American-born Israeli,occupation,"What is the main occupation of Eli Hutchinson (American-born Israeli)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: basketball player,basketball player,wrong,False,,
+Q16011396,Amarnath Vidyalankar,freedom fighter,,occupation,"What was the main occupation of Amarnath Vidyalankar?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",politician|journalist|social activist,journo|pol|polit.|political figure|political leader|social activists|social campaigner,"Amarnath Vidyalankar (1901–1980s?) was an Indian independence activist and politician from Punjab, a member of the Indian National Congress, and a Lok Sabha member from Jalandhar. He was also associated with Arya Samaj and Gurukul Kangri (Vidyalankar degree). He was a freedom fighter and politician.
+
+Answer: politician",politician,correct,False,,
+Q61016852,Gloria Inzua,Mexican volleyball player,Mexican,occupation,"What is the main occupation of Gloria Inzua (Mexican)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",volleyball player,volleyball athlete|volleyballer,Answer: unknown,unknown,refused,False,,
+Q57951356,Rogéria Bolsonaro,Brazilian politician,Brazilian,occupation,"What is the main occupation of Rogéria Bolsonaro (Brazilian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",politician,pol|polit.|political figure|political leader,Answer: politician,politician,correct,False,,
+Q5528223,Gavin Miller,Australian rugby league footballer,Australian,occupation,"What is the main occupation of Gavin Miller (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",rugby league player,rugby league footballer,Answer: rugby league player,rugby league player,correct,False,,
+Q85203,Torkel S. Wächter,Swedish writer,Swedish,occupation,"What is the main occupation of Torkel S. Wächter (Swedish)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|aircraft pilot,author|authors|aviator|aviatrix|pilot|writers,Answer: unknown,unknown,refused,False,,
+Q13099550,Pi Vèriss,Dutch songwriter and composer (1916-1998),Dutch (1916-1998),occupation,"What was the main occupation of Pi Vèriss (Dutch, 1916-1998)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|composer|songwriter,author|authors|composed by|music by|music composed by|music composer|song writer|writers,Answer: painter,painter,wrong,False,,
+Q362349,André Glucksmann,French philosopher (1937–2015),French (1937–2015),occupation,"What was the main occupation of André Glucksmann (French, 1937–2015)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|political scientist|philosopher|essayist|thinker,author|authors|essay writer|essayists|political scientists|politologist|writers,Answer: philosopher,philosopher,correct,False,,
+Q603601,Rudi Šeligo,Slovenian writer (1935-2004),Slovenian (1935-2004),occupation,"What was the main occupation of Rudi Šeligo (Slovenian, 1935-2004)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|politician|playwright|university teacher|essayist,author|authors|college lecturer|college professor|college teacher|dramatist|essay writer|essayists|pol|polit.|political figure|political leader|professor|scriptwriter|teaching-focused lecturer|university lecturer|university professor|university tutor|writers,"Rudi Šeligo was a Slovenian writer, playwright, and politician (he was also a Slovenian politician and a minister of culture in 1990s?). He's mostly known as a writer (novel ""Triptih Agate Schwarzkobler""). Main occupation: writer.
+
+Answer: writer",writer,correct,False,,
+Q59747209,José Augusto Torres Gil,Argentine cyclist,Argentine cyclist,occupation,"What is the main occupation of José Augusto Torres Gil (Argentine cyclist)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",sport cyclist,competitive biker|competitive cyclist|racing cyclist|sport bicyclist|sport biker|sports cyclist,Answer: cyclist,cyclist,correct,True,,
+Q3339690,Nichole Hiltz,American actress,American,occupation,"What is the main occupation of Nichole Hiltz (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|television actor|film actor,TV actor|TV actress|actors|actress|actresses|film actress|movie actor|movie actress|movie actresses|television actress,"Nichole Hiltz is an American actress, known for roles in Hallmark-type films and TV series such as ""Lie to Me"" and ""Rizzoli & Isles""... I recall her as an actress.
+
+Answer: actress",actress,correct,False,,
+Q21693936,Amalia Heller,Venezuelan television presenter,Venezuelan,occupation,"What is the main occupation of Amalia Heller (Venezuelan)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",television presenter|model|beauty pageant contestant,TV anchor|TV host|TV presenter|TV show host|beauty contest participant|beauty contestant|host|hostess|poser|sitter|television anchor|television host|television show host,Answer: unknown,unknown,refused,False,,

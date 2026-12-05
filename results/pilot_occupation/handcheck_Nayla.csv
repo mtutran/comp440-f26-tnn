@@ -1,0 +1,45 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q2364974,Salah Salim,Egyptian politician (1920–1962),Egyptian (1920–1962),occupation,"What was the main occupation of Salah Salim (Egyptian, 1920–1962)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",military personnel|politician|military officer,military employee|military forces|military man|military members|military official|military people|military woman|officer|pol|polit.|political figure|political leader,"Salah Salem (1920–1962) was an Egyptian army officer and member of the Free Officers who staged the 1952 revolution; he was a minister of national guidance. He was also known as a footballer?? Actually, ""Salah Salem"" was an Egyptian military officer and politician. There is also a Salah Salim, Egyptian footballer, born 1920... The question's ""Salah Salim (Egyptian, 1920–1962)"" matches Salah Salem, the officer, who was born 1920 and died 1962.
+
+Answer: army officer",army officer,correct,True,,
+Q5091914,Cheri Gerou,American politician,American,occupation,"What is the main occupation of Cheri Gerou (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",architect|politician,building architects|pol|polit.|political figure|political leader,"Cheri Gerou is a Colorado politician, a Republican who served in the Colorado House of Representatives.
+
+Answer: politician",politician,correct,False,,
+Q124293377,Yoyo Tse,Hong Kong actress,Hong Kong,occupation,"What is the main occupation of Yoyo Tse (Hong Kong)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|film director|film actor,actors|actress|actresses|director|film actress|motion picture director|movie actor|movie actress|movie actresses|movie director,Answer: unknown,unknown,refused,False,,
+Q25175938,Juscelino Filho,Brazilian politician,Brazilian,occupation,"What is the main occupation of Juscelino Filho (Brazilian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",physician|politician,doctor|doctor of medicine|medical doctor|medical doctors|medical practitioner|physicians|pol|polit.|political figure|political leader,Answer: politician,politician,correct,False,,
+Q542922,Stanislas de Laboulaye,French diplomat,French,occupation,"What is the main occupation of Stanislas de Laboulaye (French)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",diplomat,,"Stanislas de Laboulaye is a French diplomat, born in 1950s, who served as ambassador to Spain, Holy See, and Russia? Actually, Stanislas de Laboulaye was French ambassador to Russia (2000s?) and to Spain... He was ambassador to the Holy See (2007-2012?) and political director at the Quai d'Orsay. Yes, diplomat.
+
+Answer: diplomat",diplomat,correct,False,,
+Q629207,David J. Stevenson,New Zealand planetary scientist,New Zealand,occupation,"What is the main occupation of David J. Stevenson (New Zealand)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",astronomer,,Answer: planetary scientist,planetary scientist,correct,True,,
+Q121600234,Evie Haseldine,Australian sailor,Australian,occupation,"What is the main occupation of Evie Haseldine (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",sailor,sailor (sport)|sport sailor|sports sailor|yachtsman|yachtswoman,Answer: Australian rules footballer,Australian rules footballer,wrong,False,,
+Q56855918,Veronica Falcón,Mexican actress and choreographer,Mexican,occupation,"What is the main occupation of Veronica Falcón (Mexican)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|film director,actors|actress|actresses|director|motion picture director|movie actress|movie actresses|movie director,"Veronica Falcón is a Mexican actress known for playing Camila Vargas in Queen of the South.
+
+Answer: actress",actress,correct,False,,
+Q3162935,Jason Frasor,"baseball pitcher, Texas Rangers",Texas,occupation,"What is the main occupation of Jason Frasor (Texas)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,Answer: baseball pitcher,baseball pitcher,correct,True,,
+Q4725826,Alice Doria-Gamilla,Filipino composer,Filipino,occupation,"What is the main occupation of Alice Doria-Gamilla (Filipino)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",composer,composed by|music by|music composed by|music composer,Answer: unknown,unknown,refused,False,,
+Q71985592,Tsotne Nadaraia,Georgian association football player,Georgian,occupation,"What is the main occupation of Tsotne Nadaraia (Georgian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,False,,
+Q129638041,Grace Wamue Ngare,Kenyan academic,Kenyan,occupation,"What is the main occupation of Grace Wamue Ngare (Kenyan)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",academic,academics|don,Answer: professor,professor,correct,True,,
+Q15459789,Mehdi Shiri,Iranian association football player,Iranian,occupation,"What is the main occupation of Mehdi Shiri (Iranian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,
+Q6153657,Janet Yawson,Ghanaian long jumper,Ghanaian,occupation,"What is the main occupation of Janet Yawson (Ghanaian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",athletics competitor,athlete|track and field athlete,Answer: unknown,unknown,refused,False,,
+Q109638176,Davit Chaloyan,Armenian boxer,Armenian,occupation,"What is the main occupation of Davit Chaloyan (Armenian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",boxer,pugilist,Answer: footballer,footballer,wrong,False,,
+Q16151791,Jacob Kaimenyi,Kenyan dentist,Kenyan,occupation,"What is the main occupation of Jacob Kaimenyi (Kenyan)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",dentist|politician|minister,cabinet minister|cabinet secretary|dentists|government minister|odontist|pol|polit.|political figure|political leader|secretary of a government department,"Jacob Kaimenyi is a Kenyan academic and politician who served as Cabinet Secretary for Lands, Housing and Urban Development, and earlier was a university professor of law/education. His best-known role is as a politician, serving as Cabinet Secretary.
+
+Answer: politician",politician,correct,False,,
+Q116059333,Linda F. Coleman,"American lawyer, judge, and politician from Mississippi","American, from Mississippi",occupation,"What is the main occupation of Linda F. Coleman (American, from Mississippi)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",politician,pol|polit.|political figure|political leader,Answer: politician,politician,correct,False,,

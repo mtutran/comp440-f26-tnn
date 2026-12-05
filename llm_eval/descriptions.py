@@ -20,7 +20,7 @@ What it does:
         birth_year  -> remove years, date ranges, centuries and decades
             "physicist (1867-1934)" -> "physicist"
         occupation  -> remove occupation words (every occupation name and
-            alternative name in the sample, from occupation_terms.csv)
+            alternative name on Wikidata, from occupation_names.csv)
             "Ecuadorian footballer" -> "Ecuadorian"
     Everything else is kept so the person can still be identified.
 
@@ -29,7 +29,7 @@ Limitations (for our write-up):
     - Job titles can still hint at an era.
     - For occupation, words that aren't occupation names can still hint at
       one ("member of the Kenyan parliament", "Olympic gold medalist"), and
-      occupation words missing from occupation_terms.csv are not removed.
+      occupation words missing from occupation_names.csv are not removed.
     - Rare nationality words are only caught if they're in the country list,
       so for the real run we should load the full Wikidata list with
       llm_eval/fetch_country_aliases.py.
@@ -55,6 +55,11 @@ EXTRA_TERMS = [
     "Franco", "Anglo", "Sino", "Russo", "Austro", "Italo", "Hispano", "Luso",
     "Greco", "Indo",
 ]
+
+# Occupation names of 3 letters that are removed. Other 3-letter names on
+# Wikidata are mostly everyday words ("man", "kid", "fan", "act") or
+# abbreviations, so they are left alone.
+SHORT_JOBS = {"spy", "vet", "cop", "nun", "sgt", "pvt", "ump", "cox"}
 
 # Endings that go with a nationality word and should be removed with it,
 # e.g. "German-born" or "London-based"
@@ -103,23 +108,22 @@ class DescriptionCleaner:
         self._acronym_re = re.compile(
             rf"(?<![\w.])(?:{'|'.join(re.escape(a) for a in acronyms)})(?![\w])")
 
-        # Occupation words, built the same way. Words under 4 letters are left
-        # out unless they're acronyms ("MP", "CEO"), so short aliases like
-        # "don" or "pol" don't cut normal words.
-        self._occupation_res = None
+        # Occupation names, looked up word by word in for_occupation. Country
+        # words are kept out ("American" is not a job), and so are names under
+        # 4 letters except a few real jobs (SHORT_JOBS).
+        self._occupation_names = None
+        self._occupation_acronyms = set()
         if occupation_terms:
-            occ = {t.strip() for t in occupation_terms if t and t.strip()}
-            occ_acr = sorted({t for t in occ if t.isupper() and len(t) <= 4},
-                             key=len, reverse=True)
-            occ_words = sorted({t for t in occ if t not in occ_acr and len(t) >= 4},
-                               key=len, reverse=True)
-            # plural and gendered forms that Wikidata often doesn't list
-            alt = "|".join(re.escape(w) for w in occ_words)
-            self._occupation_res = [
-                re.compile(rf"(?<![\w])(?:{alt})(?:s|es)?(?![\w])", re.IGNORECASE),
-                re.compile(rf"(?<![\w.])(?:{'|'.join(re.escape(a) for a in occ_acr)})s?(?![\w])")
-                if occ_acr else None,
-            ]
+            from .occupations import fold
+            names, acr = set(), set()
+            for t in (t.strip() for t in occupation_terms if t and t.strip()):
+                if t.isupper() and len(t) <= 5:
+                    acr.add(t)                       # "MP", "CEO": exact case only
+                elif (len(fold(t)) >= 4 or fold(t) in SHORT_JOBS) \
+                        and not self._country_re.fullmatch(t):
+                    names.add(fold(t))
+            names.discard("")
+            self._occupation_names, self._occupation_acronyms = names, acr
 
     def for_citizenship(self, desc):
         """
@@ -168,21 +172,44 @@ class DescriptionCleaner:
 
     def for_occupation(self, desc):
         """
-        Removes occupation words.
+        Removes occupation words: every name and alternative name of an
+        occupation on Wikidata, with plurals and female forms.
         "Polish-French physicist and chemist (1867-1934)"
             -> "Polish-French (1867-1934)"
+        Looks at every run of up to 6 words (joined by spaces or hyphens),
+        longest first, so "rugby union player" goes as a whole.
         """
-        if self._occupation_res is None:
+        if self._occupation_names is None:
             raise ValueError("no occupation terms loaded; pass occupation_terms= "
                              "(see load_occupation_terms)")
+        from .occupations import fold
+        words = list(re.finditer(r"[\w']+", desc))
+        drop, i = [], 0
+        while i < len(words):
+            for n in range(min(6, len(words) - i), 0, -1):
+                gaps = [desc[words[k].end():words[k + 1].start()] for k in range(i, i + n - 1)]
+                if any(not re.fullmatch(rf"\s*{DASH}?\s*", g) or not g for g in gaps):
+                    continue
+                text = desc[words[i].start():words[i + n - 1].end()]
+                key = fold(text)
+                if (text in self._occupation_acronyms or key in self._occupation_names
+                        or (key.endswith("s") and key[:-1] in self._occupation_names)
+                        or (key.endswith("es") and key[:-2] in self._occupation_names)
+                        or (text.endswith("s") and text[:-1] in self._occupation_acronyms)):
+                    drop.append((words[i].start(), words[i + n - 1].end()))
+                    i += n
+                    break
+            else:
+                i += 1
         s = desc
-        for rx in self._occupation_res:
-            if rx is not None:
-                s = rx.sub(" ", s)
+        for start, end in reversed(drop):
+            s = s[:start] + " " + s[end:]
         s = _tidy(s)
         # a small word left before brackets: "Polish-French and (1867-1934)"
         s = re.sub(r"\s+(?:and|or|of|in|for|the|a|an)\s*(?=\()", " ", s, flags=re.IGNORECASE)
         s = re.sub(r"\s+,", ",", s)
+        # a small word left at the start: "and, (1901-1966)" -> "(1901-1966)"
+        s = re.sub(r"^(?:and|or|of|the)\b[\s,;]*", "", s.strip(" ,;"), flags=re.IGNORECASE)
         return s.strip(" ,;")
 
     def clean(self, question_type, desc):
@@ -205,10 +232,11 @@ class DescriptionCleaner:
 
 
 def load_occupation_terms(path):
-    """Reads occupation_terms.csv (one column, "term") made by prepare_input."""
+    """Reads the occupation names to remove: occupation_names.csv (column "name",
+    made by occupations.py)."""
     import csv
     with open(path, newline="", encoding="utf-8") as f:
-        return [row["term"] for row in csv.DictReader(f)]
+        return [row["name"] for row in csv.DictReader(f)]
 
 
 def _tidy(s):

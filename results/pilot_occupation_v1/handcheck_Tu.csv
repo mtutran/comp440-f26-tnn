@@ -1,0 +1,39 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q3551021,Sussan Taunton,Mexican actress,Mexican,occupation,"What is the main occupation of Sussan Taunton (Mexican)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|television actor,TV actor|TV actress|actors|actress|actresses|movie actress|movie actresses|television actress,Answer: unknown,unknown,refused,False,,
+Q122854658,Lucas Rafael,Brazilian footballer,Brazilian,occupation,"What is the main occupation of Lucas Rafael (Brazilian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,
+Q16596556,Charlotte Söderström,"Swedish 3rd generation H&M heiress, billionaire","Swedish 3rd generation H&M, billionaire",occupation,"What is the main occupation of Charlotte Söderström (Swedish 3rd generation H&M, billionaire)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",businessperson,business man|business people|business person|business woman|business women|businessman|businessmen|businesspeople|businesswoman|businesswomen|dealer,Answer: unknown,unknown,refused,False,,
+Q126928243,Carla Ayres,Brazilian sociologist and politician,Brazilian,occupation,"What is the main occupation of Carla Ayres (Brazilian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",politician,pol|polit.|political figure|political leader,Answer: unknown,unknown,refused,False,,
+Q18645828,Trudy Richards,American singer (19__-2008),American (19__-2008),occupation,"What was the main occupation of Trudy Richards (American, 19__-2008)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",singer,songster|songstress|vocalist,Answer: actress,actress,wrong,False,,
+Q3418231,Ralph Beauclerk,British spy (1917–2007),British spy (1917–2007),occupation,"What was the main occupation of Ralph Beauclerk (British spy, 1917–2007)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",spy,clandestine officer|intelligence agent|secret agent,Answer: intelligence officer,intelligence officer,wrong,False,,
+Q462359,Britt-Synnøve Johansen,Norwegian singer,Norwegian,occupation,"What is the main occupation of Britt-Synnøve Johansen (Norwegian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|singer,actors|actress|actresses|movie actress|movie actresses|songster|songstress|vocalist,Answer: politician,politician,wrong,False,,
+Q3422912,Redouane Bachiri,footballer,,occupation,"What is the main occupation of Redouane Bachiri?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,False,,
+Q21406824,Gloria Lim,Singaporean mycologist,Singaporean,occupation,"What was the main occupation of Gloria Lim (Singaporean)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",mycologist,,Answer: unknown,unknown,refused,False,,
+Q54861557,Wilmer Cabrera Jr.,Colombian association football player,Colombian,occupation,"What is the main occupation of Wilmer Cabrera Jr. (Colombian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,"Wilmer Cabrera Jr. is a Colombian-American soccer player who was born in 1998 and plays as a midfielder. I recall that Wilmer Cabrera Sr. is a coach, and I believe the son is a footballer, but I am not fully certain of that.
+
+Answer: soccer player",soccer player,correct,False,,
+Q5017907,Caitlin Munoz,Association footballer,,occupation,"What is the main occupation of Caitlin Munoz?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,False,,
+Q7908638,Vahid Nemati,Iranian footballer,Iranian,occupation,"What is the main occupation of Vahid Nemati (Iranian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,False,,
+Q952601,Silvestre Conti,Argentinian association football player,Argentinian,occupation,"What was the main occupation of Silvestre Conti (Argentinian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,
+Q7677055,Takahiro Aoki,Japanese baseball player,Japanese,occupation,"What is the main occupation of Takahiro Aoki (Japanese)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,Answer: footballer,footballer,wrong,False,,
+Q6001890,Marta Cantón,Spanish rhythmic gymnast,Spanish,occupation,"What is the main occupation of Marta Cantón (Spanish)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",rhythmic gymnast,,Answer: unknown,unknown,refused,False,,
+Q675295,Mitzi Green,American child actress (1920–1969),American (1920–1969),occupation,"What was the main occupation of Mitzi Green (American, 1920–1969)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|stage actor|television actor|film actor,TV actor|TV actress|actors|actress|actresses|film actress|movie actor|movie actress|movie actresses|stage actress|television actress|theater actor|theater actress|theatre actor|theatre actress|theatrical actor|theatrical actress,"Mitzi Green (1920–1969) was an American child actress who later worked as a vaudeville and Broadway performer, so I'd call her main occupation actress.
+
+Answer: actress",actress,correct,False,,
+Q62587830,Alfred Scriven,Norwegian association football player,Norwegian,occupation,"What is the main occupation of Alfred Scriven (Norwegian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,False,,

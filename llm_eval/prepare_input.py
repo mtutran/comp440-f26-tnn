@@ -9,8 +9,6 @@ Writes:
         demonyms from Wikidata (fetched once; --refresh-aliases to re-download)
     data/reference/historical_to_modern.csv   historical states -> modern
         countries, from historical_states.csv (several successors joined with "|")
-    data/reference/occupation_terms.csv   every occupation name and alternative
-        name in the sample, removed from descriptions for the occupation question
 
 What it fixes in the sample:
     - citizenship is stored as Wikidata IDs; it becomes country names
@@ -132,7 +130,7 @@ def add_is_deceased(p):
 
 def add_occupations(p, facts_path):
     """occupation (names) and occupation_aliases (alternative names), both joined
-    with "|", from the reference facts. Returns every name and alternative name."""
+    with "|", from the reference facts."""
     f = pd.read_csv(facts_path, dtype=str)
     missing = set(p["qid"]) - set(f["qid"])
     if missing:
@@ -144,15 +142,6 @@ def add_occupations(p, facts_path):
         lambda s: "|".join(x for x in s.split("|") if x))
     p["occupation_aliases"] = p["qid"].map(f["occupation_aliases"]).fillna("")
     print(f"occupation: {(p.occupation != '').sum()} of {len(p)} people have one")
-    terms = set()
-    for col in ["occupation", "occupation_aliases"]:
-        terms.update(t for s in p[col] for t in s.split("|") if t)
-    return sorted(terms)
-
-
-def write_occupation_terms(terms, path):
-    pd.DataFrame({"term": terms}).to_csv(path, index=False)
-    print(f"wrote {len(terms)} occupation terms to {path}")
 
 
 OUTPUT_COLUMNS = ["qid", "name", "description", "birth_year", "citizenship", "is_deceased",
@@ -176,10 +165,9 @@ def main():
 
     if args.occupations_only:
         p = pd.read_csv(args.out, dtype=str, keep_default_na=False)
-        terms = add_occupations(p, args.facts)
+        add_occupations(p, args.facts)
         p.to_csv(args.out, index=False)
         print(f"added occupation columns to {args.out}")
-        write_occupation_terms(terms, REF / "occupation_terms.csv")
         return
 
     p = pd.read_csv(args.sample, dtype=str)
@@ -191,7 +179,8 @@ def main():
     p["citizenship"] = citizenship_labels(p)
     p["birth_year"] = p["birth_date"]
     add_is_deceased(p)
-    terms = add_occupations(p, args.facts) if Path(args.facts).exists() else None
+    if Path(args.facts).exists():
+        add_occupations(p, args.facts)
     p[[c for c in OUTPUT_COLUMNS if c in p.columns]].to_csv(args.out, index=False)
     print(f"wrote {len(p)} people to {args.out}")
 
@@ -202,8 +191,6 @@ def main():
         print(f"keeping existing {aliases} (use --refresh-aliases to re-download)")
     # the historical table needs the alias list, so it comes after it
     write_historical(REF / "historical_to_modern.csv", aliases)
-    if terms:
-        write_occupation_terms(terms, REF / "occupation_terms.csv")
 
 
 if __name__ == "__main__":

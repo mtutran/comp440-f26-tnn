@@ -104,8 +104,8 @@ def main():
                     help="country names, aliases and demonyms (canonical,alias)")
     ap.add_argument("--historical-csv", default=REF / "historical_to_modern.csv",
                     help="historical state -> modern countries (historical,modern)")
-    ap.add_argument("--occupation-terms-csv", default=REF / "occupation_terms.csv",
-                    help="occupation names removed from descriptions (from prepare_input)")
+    ap.add_argument("--occupation-names-csv", default=REF / "occupation_names.csv",
+                    help="occupation names removed from descriptions (from llm_eval.occupations)")
     ap.add_argument("--year-tolerance", type=int, default=0)
     ap.add_argument("--handcheck-n", type=int, default=51,
                     help="answers to sample for hand-checking, split across the team")
@@ -154,10 +154,10 @@ def _run(args, people, gold_col, client, grader, out):
     else:
         terms = None
         if "occupation" in args.question_types:
-            if not os.path.exists(args.occupation_terms_csv):
-                raise SystemExit(f"{args.occupation_terms_csv} not found; it is made by "
-                                 "llm_eval.prepare_input")
-            terms = load_occupation_terms(args.occupation_terms_csv)
+            if not os.path.exists(args.occupation_names_csv):
+                raise SystemExit(f"{args.occupation_names_csv} not found; it is made by "
+                                 "llm_eval.occupations")
+            terms = load_occupation_terms(args.occupation_names_csv)
         cleaner = DescriptionCleaner(grader.resolver, occupation_terms=terms)
     alias_col = {"occupation": args.col_occupation_aliases}
     jobs, no_gold = [], {}

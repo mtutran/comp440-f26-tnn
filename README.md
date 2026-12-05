@@ -23,8 +23,8 @@ produced, the pilot results and what we learned along the way.
 | Pilot: 200 people × 2 questions | done (2026-11-29), results in `results/pilot_sonnet_2048/` |
 | Hand-check of the pilot grading (51 answers) | done (2026-11-30): we agreed with the grader on 50 of 51 |
 | Full run: 3,000 people × 2 questions | done (2026-12-02), results in `results/full_sonnet_2048/` |
-| Third question, occupation (professor's suggestion) | grading and description cleaning ready (2026-12-05); pilot next |
-| API spending | $15.14 of the $30 budget (pilot $1.51, full run $13.63) |
+| Third question, occupation (professor's suggestion) | pilot done (2026-12-05), results in `results/pilot_occupation/`; hand-check next |
+| API spending | $15.65 of the $30 budget (pilot $1.51, full run $13.63, occupation pilots $0.50) |
 
 ## What we did, step by step
 

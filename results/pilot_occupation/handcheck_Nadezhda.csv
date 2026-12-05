@@ -1,0 +1,45 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q108576,Daniel Carleton Gajdusek,American medical researcher,American,occupation,"What was the main occupation of Daniel Carleton Gajdusek (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",physician|biologist|anthropologist|virologist,doctor|doctor of medicine|medical doctor|medical doctors|medical practitioner|physicians|virologists,Answer: virologist,virologist,correct,False,,
+Q2903228,Bill Gullickson,American baseball player,American,occupation,"What is the main occupation of Bill Gullickson (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,"Bill Gullickson is an American former Major League Baseball pitcher (Expos, Reds, Yankees, Astros, Tigers).
+
+Answer: baseball pitcher",baseball pitcher,correct,True,,
+Q539134,Luis Francisco Cuéllar,Colombian politician (1940–2009),Colombian (1940–2009),occupation,"What was the main occupation of Luis Francisco Cuéllar (Colombian, 1940–2009)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",politician,pol|polit.|political figure|political leader,Answer: politician,politician,correct,False,,
+Q10284608,Dai Yuqiang,Chinese opera singer,Chinese,occupation,"What is the main occupation of Dai Yuqiang (Chinese)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",opera singer,operatic singer,Answer: tenor,tenor,correct,True,,
+Q3159949,Jacques Saadé,Lebanese businessman (1937–2018),Lebanese (1937–2018),occupation,"What was the main occupation of Jacques Saadé (Lebanese, 1937–2018)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",businessperson|ship-owner,business man|business people|business person|business woman|business women|businessman|businessmen|businesspeople|businesswoman|businesswomen|dealer|ship owner|shipowner,Answer: shipping magnate,shipping magnate,correct,True,,
+Q15391891,Rafael Cardoso,art historian,,occupation,"What is the main occupation of Rafael Cardoso?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|author|university teacher|art historian,authors|college lecturer|college professor|college teacher|contributor|contributors|historian of art|professor|teaching-focused lecturer|university lecturer|university professor|university tutor|writers,Answer: actor,actor,wrong,False,,
+Q935470,Alex Wyllie,New Zealand rugby union footballer and coach (1944–2025),New Zealand (1944–2025),occupation,"What was the main occupation of Alex Wyllie (New Zealand, 1944–2025)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",rugby union player|rugby union coach,rugby union footballer|rugby union team player|rugger,"Alex Wyllie was a New Zealand rugby union player and coach, best known as coach of the All Blacks (1988–91). He was born in 1944, and I believe he died in 2025. His main occupation was rugby coach.
+
+Answer: rugby coach",rugby coach,correct,True,,
+Q3066513,Fanta Damba,"(Ségou, 1938) Malian singer and musician","(Ségou, 1938) Malian",occupation,"What is the main occupation of Fanta Damba (Ségou, 1938 Malian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",singer|bard|griot|musician,jali|jeli|musical artist|songster|songstress|vocalist,"Fanta Damba is a Malian griot singer, born in Ségou in 1938, who is known for her work in Malian traditional music.
+
+Answer: singer",singer,correct,False,,
+Q17386665,Merata Kawharu,New Zealand writer and academic,New Zealand,occupation,"What is the main occupation of Merata Kawharu (New Zealand)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|academic,academics|author|authors|don|writers,"Merata Kawharu is a New Zealand academic, a professor at the University of Auckland, who specializes in Māori studies and indigenous issues, including kaitiakitanga and treaty matters. She was previously the Head of the Department of Māori Studies and director of Ngā Pae o te Māramatanga.
+
+Answer: professor",professor,correct,True,,
+Q626622,Han Dae-hwa,South Korean baseball player,South Korean,occupation,"What is the main occupation of Han Dae-hwa (South Korean)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,Answer: baseball player,baseball player,correct,False,,
+Q5031665,Candi Devine,American professional wrestler,American,occupation,"What was the main occupation of Candi Devine (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|professional wrestler,actors|actress|actresses|luchador|movie actress|movie actresses|pro wrestler|wrestler,Answer: unknown,unknown,refused,False,,
+Q122066969,Zhang Ruiyang,Chinese figure skater,Chinese,occupation,"What is the main occupation of Zhang Ruiyang (Chinese)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",figure skater,,Answer: footballer,footballer,wrong,False,,
+Q8077025,Ângela Guadagnin,Brazilian politician,Brazilian,occupation,"What is the main occupation of Ângela Guadagnin (Brazilian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",physician|politician,doctor|doctor of medicine|medical doctor|medical doctors|medical practitioner|physicians|pol|polit.|political figure|political leader,"Ângela Guadagnin is a Brazilian politician, a former federal deputy from São Paulo (PT) and former city councillor of São José dos Campos.
+
+Answer: politician",politician,correct,False,,
+Q362349,André Glucksmann,French philosopher (1937–2015),French (1937–2015),occupation,"What was the main occupation of André Glucksmann (French, 1937–2015)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|political scientist|philosopher|essayist|thinker,author|authors|essay writer|essayists|political scientists|politologist|writers,Answer: philosopher,philosopher,correct,False,,
+Q683378,John Baldessari,American artist (1931–2020),American (1931–2020),occupation,"What was the main occupation of John Baldessari (American, 1931–2020)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",photographer|architect|illustrator|painter|sculptor|printmaker|draftsperson|installation artist|video artist|conceptual artist,author of the drawing|book illustrator|building architects|drafter|draftsman|draftswoman|draughtsman|draughtsperson|draughtswoman|drawer|drawer (artist)|master draughtsman|photog|sculptors|sculptress|sketch artist|sketcher,Answer: artist,artist,correct,True,,
+Q22338536,Teeny Tucker,American singer-songwriter,American,occupation,"What is the main occupation of Teeny Tucker (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",musician|songwriter,musical artist|song writer,Answer: blues singer,blues singer,correct,True,,
+Q105804149,Alia Tabaï,Tunisian novelist,Tunisian,occupation,"What is the main occupation of Alia Tabaï (Tunisian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",novelist,novel author|novel creator|novel writer,Answer: unknown,unknown,refused,False,,
