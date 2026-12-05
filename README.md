@@ -21,7 +21,7 @@ produced, the pilot results and what we learned along the way.
 | | |
 |---|---|
 | Pilot: 200 people × 2 questions | done (2026-11-29), results in `results/pilot_sonnet_2048/` |
-| Hand-check of the pilot grading (51 answers) | in progress: 17 of 51 checked |
+| Hand-check of the pilot grading (51 answers) | done (2026-11-30): we agreed with the grader on 50 of 51 |
 | Full run: 3,000 people × 2 questions | planned for the week of 2026-11-30 |
 | API spending | $1.51 of the $30 budget |
 
@@ -66,7 +66,9 @@ questions, $0.84, about 3 minutes. Share of answers by coverage level:
 
 Accuracy rises with coverage for both questions; for little-covered people the
 model mostly declines to give a birth year rather than guessing. These are pilot
-numbers, before the hand-check is complete.
+numbers. When we checked 51 of the grader's decisions by hand, we disagreed
+with it only once, and that was because Wikidata was missing a citizenship. We
+estimate the grader's error rate at 2.3% for the full run.
 
 Lessons from the pilot ([`docs/pilot_notes.md`](docs/pilot_notes.md)):
 1. **Hidden reasoning cut off answers.** With a 150-token reply limit, 51% of

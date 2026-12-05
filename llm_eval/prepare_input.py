@@ -93,9 +93,14 @@ def write_historical(path, aliases_csv):
 
 
 def add_names(p):
-    """Use the Wikipedia title for the few people with no English Wikidata label."""
+    """Use the Wikipedia title for the few people with no English Wikidata label.
+
+    A title can end in a bracketed note, e.g. "Lucha Reyes (Mexican singer)".
+    The note is cut off: it is not part of the name and can give away the answer.
+    """
     no_label = p["label"].isna()
-    p["name"] = p["label"].fillna(p["enwiki_title"])
+    title = p["enwiki_title"].str.replace(r"\s*\([^()]*\)\s*$", "", regex=True)
+    p["name"] = p["label"].fillna(title)
     if no_label.any():
         print(f"{no_label.sum()} people had no label; using their Wikipedia title: "
               + ", ".join(p.loc[no_label, "name"]))
