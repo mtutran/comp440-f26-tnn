@@ -1,0 +1,402 @@
+person,value,label,alias
+Q3870203,Q1026827,California Institute of the Arts,Cal Arts
+Q3870203,Q1026827,California Institute of the Arts,CalArts
+Q3870203,Q1026827,California Institute of the Arts,CalArts School of Art
+Q3870203,Q1026827,California Institute of the Arts,Chouinard Art Institute (1921-1961)
+Q3870203,Q1026827,California Institute of the Arts,Los Angeles Conservatory of Music (1883–1961)
+Q7932640,Q1068752,Howard University,HU
+Q102308323,Q1075339,Ohio University,ohio.edu
+Q102308323,Q1075339,Ohio University,OU
+Q101864677,Q1095773,Clark University,CU
+Q22003252,Q1136874,St. Cloud State University,SCSU
+Q22003252,Q1136874,St. Cloud State University,St. Cloud State
+Q22003252,Q1136874,St. Cloud State University,stcloudstate.edu
+Q6766200,Q12070051,Stephens College,Stephens
+Q5248417,Q1277776,East Carolina University,East Carolina
+Q5248417,Q1277776,East Carolina University,East Carolina College
+Q5248417,Q1277776,East Carolina University,ECU
+Q5248417,Q1277776,East Carolina University,ecu.edu
+Q6762808,Q1298529,School of the Museum of Fine Arts,Boston Museum of Fine Arts School
+Q6762808,Q1298529,School of the Museum of Fine Arts,Boston Museum School
+Q6762808,Q1298529,School of the Museum of Fine Arts,Museum School
+Q6762808,Q1298529,School of the Museum of Fine Arts,School of the Museum of Fine Arts
+Q6762808,Q1298529,School of the Museum of Fine Arts,School of the Museum of Fine Arts at Tufts
+Q6762808,Q1298529,School of the Museum of Fine Arts,School of the Museum of Fine Arts at Tufts University
+Q6762808,Q1298529,School of the Museum of Fine Arts,SMFA
+Q27783606,Q1305521,University of South Dakota,USD
+Q27783606,Q1305521,University of South Dakota,usd.edu
+Q6308563,Q13371,Harvard University,harvard.edu
+Q6308563,Q13371,Harvard University,Harvard.edu
+Q6308563,Q13371,Harvard University,Harvard Graduate School
+Q6308563,Q13371,Harvard University,Harvard U.
+Q6308563,Q13371,Harvard University,Harvard Univ.
+Q6308563,Q13371,Harvard University,Harvard university
+Q6308563,Q13371,Harvard University,Kremlin on the Charles
+Q6308563,Q13371,Harvard University,"New College, Cambridge, Massachusetts"
+Q6308563,Q13371,Harvard University,University of Harvard
+Q105759187,Q1346135,University of Akron,Akron University
+Q105759187,Q1346135,University of Akron,Buchtel College
+Q105759187,Q1346135,University of Akron,Municipal University of Akron
+Q105759187,Q1346135,University of Akron,The University of Akron
+Q105759187,Q1346135,University of Akron,uakron.edu
+Q28534230,Q1360303,University of Kentucky,Kentucky University
+Q28534230,Q1360303,University of Kentucky,UK
+Q55237589,Q14437811,Simmons University,Simmons
+Q55237589,Q14437811,Simmons University,Simmons College
+Q5248417,Q1468607,,
+Q105759187,Q1473615,Kent State University,kent.edu
+Q105759187,Q1473615,Kent State University,Kent State
+Q105759187,Q1473615,Kent State University,KSU
+Q5125288,Q167733,Barnard College,Barnard
+Q28534230,Q168751,Duke University,
+Q19802644,Q174710,"University of California, Los Angeles",Los Angeles University of California
+Q19802644,Q174710,"University of California, Los Angeles",State Normal School at Los Angeles
+Q19802644,Q174710,"University of California, Los Angeles",UCLA
+Q19802644,Q174710,"University of California, Los Angeles",UC Los Angeles
+Q19802644,Q174710,"University of California, Los Angeles",University of California at Los Angeles
+Q19802644,Q174710,"University of California, Los Angeles",University of California Los Angeles
+Q19802644,Q174710,"University of California, Los Angeles",University of California-Los Angeles
+Q19802644,Q174710,"University of California, Los Angeles",University of California Southern Branch
+Q17090920,Q174710,"University of California, Los Angeles",Los Angeles University of California
+Q17090920,Q174710,"University of California, Los Angeles",State Normal School at Los Angeles
+Q17090920,Q174710,"University of California, Los Angeles",UCLA
+Q17090920,Q174710,"University of California, Los Angeles",UC Los Angeles
+Q17090920,Q174710,"University of California, Los Angeles",University of California at Los Angeles
+Q17090920,Q174710,"University of California, Los Angeles",University of California Los Angeles
+Q17090920,Q174710,"University of California, Los Angeles",University of California-Los Angeles
+Q17090920,Q174710,"University of California, Los Angeles",University of California Southern Branch
+Q5125288,Q1812600,Brooklyn Law School,
+Q4749420,Q1939211,Mississippi State University,Agricultural and Mechanical College of the State of Mississippi
+Q4749420,Q1939211,Mississippi State University,Mississippi Agricultural and Mechanical College
+Q4749420,Q1939211,Mississippi State University,Mississippi Agricultural & Mechanical College
+Q4749420,Q1939211,Mississippi State University,Mississippi A&M
+Q4749420,Q1939211,Mississippi State University,Mississippi State
+Q4749420,Q1939211,Mississippi State University,Mississippi State College
+Q4749420,Q1939211,Mississippi State University,Mississippi State U
+Q4749420,Q1939211,Mississippi State University,Mississippi State University of Agriculture and Applied Science
+Q4749420,Q1939211,Mississippi State University,Miss State
+Q4749420,Q1939211,Mississippi State University,Miss. State
+Q4749420,Q1939211,Mississippi State University,msstate.edu
+Q4749420,Q1939211,Mississippi State University,MSU
+Q4749420,Q1939211,Mississippi State University,The Agricultural and Mechanical College of the State of Mississippi
+Q4749420,Q1939211,Mississippi State University,The Mississippi State University of Agriculture and Applied Science
+Q6152810,Q194266,Ohio Wesleyan University,OWU
+Q6894736,Q213439,University of Virginia,
+Q6763637,Q230492,University of Michigan,The University of Michigan
+Q6763637,Q230492,University of Michigan,U-M
+Q6763637,Q230492,University of Michigan,UM
+Q6763637,Q230492,University of Michigan,umich
+Q6763637,Q230492,University of Michigan,UMich
+Q6763637,Q230492,University of Michigan,umich.edu
+Q6763637,Q230492,University of Michigan,umichigan
+Q6763637,Q230492,University of Michigan,UMichigan
+Q6763637,Q230492,University of Michigan,U Michigan Ann Arbor
+Q6763637,Q230492,University of Michigan,University of Michigan Ann Arbor
+Q6763637,Q230492,University of Michigan,University of Michigan-Ann Arbor
+Q6763637,Q230492,University of Michigan,University of Michigan–Ann Arbor
+Q6763637,Q230492,University of Michigan,"University of Michigan, Ann Arbor"
+Q6763637,Q230492,University of Michigan,Univ of Michigan
+Q6763637,Q230492,University of Michigan,Univ. of Michigan
+Q6763637,Q230492,University of Michigan,U of M
+Q6763637,Q230492,University of Michigan,uofmichigan
+Q6763637,Q230492,University of Michigan,U of Michigan
+Q6308563,Q235034,University of Pittsburgh,pitt.edu
+Q6308563,Q235034,University of Pittsburgh,Pittsburgh Academy
+Q6308563,Q235034,University of Pittsburgh,Pittsburgh University
+Q6308563,Q235034,University of Pittsburgh,University of Pittsburgh of the Commonwealth System of Higher Education
+Q6308563,Q235034,University of Pittsburgh,University of Pittsburgh- Of the Commonwealth System of Higher Education
+Q6308563,Q235034,University of Pittsburgh,University of Pittsburgh-Of the Commonwealth System of Higher Education
+Q6308563,Q235034,University of Pittsburgh,Western University of Pennsylvania
+Q19864747,Q238101,University of Minnesota,Minnesota State University
+Q19864747,Q238101,University of Minnesota,Minn. State University
+Q19864747,Q238101,University of Minnesota,State University of Minnesota
+Q19864747,Q238101,University of Minnesota,"The University of Minnesota, TwinCities"
+Q19864747,Q238101,University of Minnesota,U. Minn.
+Q19864747,Q238101,University of Minnesota,UMN
+Q19864747,Q238101,University of Minnesota,University of Minnesota-Twin Cities
+Q19864747,Q238101,University of Minnesota,"University of Minnesota, Twin Cities"
+Q19864747,Q238101,University of Minnesota,Univ. of Minnesota
+Q19864747,Q238101,University of Minnesota,U of M
+Q4782073,Q238101,University of Minnesota,Minnesota State University
+Q4782073,Q238101,University of Minnesota,Minn. State University
+Q4782073,Q238101,University of Minnesota,State University of Minnesota
+Q4782073,Q238101,University of Minnesota,"The University of Minnesota, TwinCities"
+Q4782073,Q238101,University of Minnesota,U. Minn.
+Q4782073,Q238101,University of Minnesota,UMN
+Q4782073,Q238101,University of Minnesota,University of Minnesota-Twin Cities
+Q4782073,Q238101,University of Minnesota,"University of Minnesota, Twin Cities"
+Q4782073,Q238101,University of Minnesota,Univ. of Minnesota
+Q4782073,Q238101,University of Minnesota,U of M
+Q105528131,Q29075482,Cranbrook Academy of Art,Cranbook
+Q28867752,Q30263369,The School of Architecture,Frank Lloyd Wright School of Architecture
+Q28867752,Q30263369,The School of Architecture,School of Architecture at Taliesin
+Q28867752,Q30263369,The School of Architecture,Taliesin
+Q28867752,Q30263369,The School of Architecture,Taliesin Fellowship
+Q28867752,Q30263369,The School of Architecture,The School of Architecture at Taliesin
+Q102308323,Q3052113,Embry–Riddle Aeronautical University,Embry-Riddle
+Q102308323,Q3052113,Embry–Riddle Aeronautical University,Embry-Riddle Aeronautical University
+Q102308323,Q3052113,Embry–Riddle Aeronautical University,Embry Riddle Aeronautical University-Worldwide
+Q102308323,Q3052113,Embry–Riddle Aeronautical University,ERAU
+Q17373734,Q309331,Ohio State University,Ohio Agricultural and Mechanical College
+Q17373734,Q309331,Ohio State University,OSU
+Q17373734,Q309331,Ohio State University,The Ohio State University
+Q17373734,Q309331,Ohio State University,tOSU
+Q28867752,Q3128016,Harvard Graduate School of Design,Harvard University Graduate School of Design
+Q7129270,Q371625,Brooklyn College,Brooklyn
+Q21781319,Q371625,Brooklyn College,Brooklyn
+Q5041067,Q3887993,Delta State University,deltastate.edu
+Q16214366,Q41506,Stanford University,Leland Stanford Jr. University
+Q16214366,Q41506,Stanford University,Leland Stanford Junior University
+Q16214366,Q41506,Stanford University,Leland Stanford University
+Q16214366,Q41506,Stanford University,Stanford
+Q16214366,Q41506,Stanford University,stanford.edu
+Q16214366,Q41506,Stanford University,The Farm
+Q16214366,Q41506,Stanford University,The Leland Stanford Junior University
+Q16214366,Q41506,Stanford University,University of Stanford
+Q7367251,Q41506,Stanford University,Leland Stanford Jr. University
+Q7367251,Q41506,Stanford University,Leland Stanford Junior University
+Q7367251,Q41506,Stanford University,Leland Stanford University
+Q7367251,Q41506,Stanford University,Stanford
+Q7367251,Q41506,Stanford University,stanford.edu
+Q7367251,Q41506,Stanford University,The Farm
+Q7367251,Q41506,Stanford University,The Leland Stanford Junior University
+Q7367251,Q41506,Stanford University,University of Stanford
+Q28867752,Q41506,Stanford University,Leland Stanford Jr. University
+Q28867752,Q41506,Stanford University,Leland Stanford Junior University
+Q28867752,Q41506,Stanford University,Leland Stanford University
+Q28867752,Q41506,Stanford University,Stanford
+Q28867752,Q41506,Stanford University,stanford.edu
+Q28867752,Q41506,Stanford University,The Farm
+Q28867752,Q41506,Stanford University,The Leland Stanford Junior University
+Q28867752,Q41506,Stanford University,University of Stanford
+Q105759187,Q4166619,Cleveland Institute of Art,CIA
+Q105759187,Q4166619,Cleveland Institute of Art,Cleveland Art School
+Q105759187,Q4166619,Cleveland Institute of Art,Cleveland School of Art
+Q5248417,Q4568893,Elon University,Elon College
+Q5248417,Q4568893,Elon University,Елон Cоллеге
+Q16734323,Q4614,University of Southern California,University of Southern CA
+Q16734323,Q4614,University of Southern California,Univ. of Southern California
+Q16734323,Q4614,University of Southern California,U.S.C.
+Q16734323,Q4614,University of Southern California,USC
+Q102308323,Q4697913,Air Force Institute of Technology,AFIT
+Q102308323,Q4697913,Air Force Institute of Technology,U.S. Air Force Institute of Technology
+Q5044694,Q4823124,Austin High School,Austin High
+Q5044694,Q4823124,Austin High School,S. F. Austin High School
+Q5044694,Q4823124,Austin High School,Stephen F. Austin High School
+Q5041067,Q4882717,Belhaven University,Belhaven College
+Q5041067,Q4882717,Belhaven University,Belhaven College for Young Ladies
+Q5041067,Q4882717,Belhaven University,Belhaven Collegiate and Industrial Institute
+Q6308563,Q49088,Columbia University,Columbia
+Q6308563,Q49088,Columbia University,Columbia College
+Q6308563,Q49088,Columbia University,columbia.edu
+Q6308563,Q49088,Columbia University,Columbia U
+Q6308563,Q49088,Columbia University,Columbia Univ.
+Q6308563,Q49088,Columbia University,Columbia (university)
+Q6308563,Q49088,Columbia University,Columbia University in New York
+Q6308563,Q49088,Columbia University,Columbia University in the City of New York
+Q6308563,Q49088,Columbia University,CU
+Q6308563,Q49088,Columbia University,King's College
+Q6308563,Q49088,Columbia University,King's College of New York
+Q94372034,Q49088,Columbia University,Columbia
+Q94372034,Q49088,Columbia University,Columbia College
+Q94372034,Q49088,Columbia University,columbia.edu
+Q94372034,Q49088,Columbia University,Columbia U
+Q94372034,Q49088,Columbia University,Columbia Univ.
+Q94372034,Q49088,Columbia University,Columbia (university)
+Q94372034,Q49088,Columbia University,Columbia University in New York
+Q94372034,Q49088,Columbia University,Columbia University in the City of New York
+Q94372034,Q49088,Columbia University,CU
+Q94372034,Q49088,Columbia University,King's College
+Q94372034,Q49088,Columbia University,King's College of New York
+Q105528131,Q49109,Bard College,St. Stephen's College
+Q3051882,Q49119,Brandeis University,Brandeis
+Q4782073,Q49120,Tufts University,Tufts College
+Q4782073,Q49120,Tufts University,Universitatis Tuftensis
+Q6308563,Q49124,Radcliffe College,
+Q33028532,Q4917662,Bishop Moore Catholic High School,Bishop Moore High School
+Q18157285,Q49205,Wellesley College,Wellesley Centers for Women
+Q55237589,Q49207,University of New Hampshire,UNH
+Q55237589,Q49207,University of New Hampshire,unh.edu
+Q17373734,Q49207,University of New Hampshire,UNH
+Q17373734,Q49207,University of New Hampshire,unh.edu
+Q94372034,Q49213,University of Texas at Austin,The University of Texas at Austin
+Q94372034,Q49213,University of Texas at Austin,TTexas Longhorns swimming and diving
+Q94372034,Q49213,University of Texas at Austin,University of Texas
+Q94372034,Q49213,University of Texas at Austin,"University of Texas, Austin"
+Q94372034,Q49213,University of Texas at Austin,"Univ. of Texas, Austin"
+Q94372034,Q49213,University of Texas at Austin,UT
+Q94372034,Q49213,University of Texas at Austin,UTA
+Q94372034,Q49213,University of Texas at Austin,UT Austin
+Q94372034,Q49213,University of Texas at Austin,UT-Austin
+Q5044694,Q49213,University of Texas at Austin,The University of Texas at Austin
+Q5044694,Q49213,University of Texas at Austin,TTexas Longhorns swimming and diving
+Q5044694,Q49213,University of Texas at Austin,University of Texas
+Q5044694,Q49213,University of Texas at Austin,"University of Texas, Austin"
+Q5044694,Q49213,University of Texas at Austin,"Univ. of Texas, Austin"
+Q5044694,Q49213,University of Texas at Austin,UT
+Q5044694,Q49213,University of Texas at Austin,UTA
+Q5044694,Q49213,University of Texas at Austin,UT Austin
+Q5044694,Q49213,University of Texas at Austin,UT-Austin
+Q33028532,Q492318,University of Alabama,Alabama
+Q33028532,Q492318,University of Alabama,Alabama University
+Q33028532,Q492318,University of Alabama,Bama
+Q33028532,Q492318,University of Alabama,The University of Alabama
+Q33028532,Q492318,University of Alabama,UA
+Q33028532,Q492318,University of Alabama,ua.edu
+Q33028532,Q492318,University of Alabama,University of Alabama at Tuscaloosa
+Q131620468,Q492318,University of Alabama,Alabama
+Q131620468,Q492318,University of Alabama,Alabama University
+Q131620468,Q492318,University of Alabama,Bama
+Q131620468,Q492318,University of Alabama,The University of Alabama
+Q131620468,Q492318,University of Alabama,UA
+Q131620468,Q492318,University of Alabama,ua.edu
+Q131620468,Q492318,University of Alabama,University of Alabama at Tuscaloosa
+Q47211524,Q499451,Rutgers University,newbrunswick.rutgers.edu
+Q47211524,Q499451,Rutgers University,rutgers.edu
+Q47211524,Q499451,Rutgers University,Rutgers State University of New Jersey
+Q47211524,Q499451,Rutgers University,Rutgers--the State University
+Q47211524,Q499451,Rutgers University,"Rutgers, The State University of New Jersey"
+Q47211524,Q499451,Rutgers University,State University of New Jersey Rutgers
+Q5087453,Q500154,University of Arkansas at Little Rock,Arkansas Little Rock
+Q5087453,Q500154,University of Arkansas at Little Rock,Little Rock Junior College
+Q5087453,Q500154,University of Arkansas at Little Rock,Little Rock University
+Q5087453,Q500154,University of Arkansas at Little Rock,UA Little Rock
+Q5087453,Q500154,University of Arkansas at Little Rock,UALR
+Q5087453,Q500154,University of Arkansas at Little Rock,ualr.edu
+Q5087453,Q500154,University of Arkansas at Little Rock,University of Arkansas Little Rock
+Q5087453,Q500154,University of Arkansas at Little Rock,University of Arkansas-Little Rock
+Q5087453,Q500154,University of Arkansas at Little Rock,"University of Arkansas, Little Rock"
+Q1656489,Q503246,Juilliard School,Juilliard
+Q1656489,Q503246,Juilliard School,The Juilliard School
+Q1656489,Q503246,Juilliard School,The Music Technology Center at Juilliard
+Q6763637,Q5527246,Gateway High School,
+Q101864677,Q5604445,Greensboro College,
+Q102308323,Q575662,Naval War College,NWC
+Q102308323,Q575662,Naval War College,United States Naval War College
+Q102308323,Q575662,Naval War College,U.S. Naval War College
+Q102308323,Q575662,Naval War College,US Naval War College
+Q102308323,Q575662,Naval War College,USNWC
+Q18738594,Q5762804,Hillcrest High School,Vickery Meadows High School
+Q6288298,Q617433,Syracuse University,'Cuse
+Q6288298,Q617433,Syracuse University,Cuse
+Q6288298,Q617433,Syracuse University,cuse.com
+Q6288298,Q617433,Syracuse University,SU
+Q6288298,Q617433,Syracuse University,Syracuse
+Q6288298,Q617433,Syracuse University,Syracuse College
+Q6288298,Q617433,Syracuse University,Syracuse.edu
+Q6288298,Q617433,Syracuse University,syr.edu
+Q6288298,Q617433,Syracuse University,University of Syracuse
+Q101864677,Q617433,Syracuse University,'Cuse
+Q101864677,Q617433,Syracuse University,Cuse
+Q101864677,Q617433,Syracuse University,cuse.com
+Q101864677,Q617433,Syracuse University,SU
+Q101864677,Q617433,Syracuse University,Syracuse
+Q101864677,Q617433,Syracuse University,Syracuse College
+Q101864677,Q617433,Syracuse University,Syracuse.edu
+Q101864677,Q617433,Syracuse University,syr.edu
+Q101864677,Q617433,Syracuse University,University of Syracuse
+Q5041067,Q624090,University of Southern Mississippi,Mississippi Normal College
+Q5041067,Q624090,University of Southern Mississippi,Mississippi Southern College
+Q5041067,Q624090,University of Southern Mississippi,Mississippi State Teachers College
+Q5041067,Q624090,University of Southern Mississippi,Southern Miss
+Q5041067,Q624090,University of Southern Mississippi,usm.edu
+Q16734323,Q624985,Eastern Illinois University,Eastern
+Q16734323,Q624985,Eastern Illinois University,Eastern Illinois
+Q16734323,Q624985,Eastern Illinois University,Eastern Illinois State Teachers College
+Q16734323,Q624985,Eastern Illinois University,Eastern Illinois Teachers college
+Q16734323,Q624985,Eastern Illinois University,E.I.U.
+Q16734323,Q624985,Eastern Illinois University,EIU
+Q5271262,Q632891,McMaster University,mcmaster.ca
+Q16526601,Q6550712,Lincoln High School,
+Q13562659,Q670897,Arizona State University,Arizona Normal School
+Q13562659,Q670897,Arizona State University,Arizona State
+Q13562659,Q670897,Arizona State University,Arizona State College
+Q13562659,Q670897,Arizona State University,Arizona State Teachers College
+Q13562659,Q670897,Arizona State University,Arizona Territorial Normal School
+Q13562659,Q670897,Arizona State University,ASU
+Q13562659,Q670897,Arizona State University,asu.edu
+Q13562659,Q670897,Arizona State University,ASU Tempe
+Q13562659,Q670897,Arizona State University,Normal School of Arizona
+Q13562659,Q670897,Arizona State University,Tempe Normal School
+Q13562659,Q670897,Arizona State University,Tempe State Teachers College
+Q13562659,Q670897,Arizona State University,Territorial Normal School
+Q16012439,Q6771680,Marlborough School,
+Q4749420,Q6879100,Mississippi College School of Law,
+Q6808010,Q7055609,North High School,North Phoenix High School
+Q7077758,Q739627,Pennsylvania State University,Penn State
+Q7077758,Q739627,Pennsylvania State University,PennState
+Q7077758,Q739627,Pennsylvania State University,Penn State University
+Q7077758,Q739627,Pennsylvania State University,Pennsylvania agricultural college
+Q7077758,Q739627,Pennsylvania State University,"Pennsylvania State University, State College"
+Q7077758,Q739627,Pennsylvania State University,"Pennsylvania State University, University Park"
+Q7077758,Q739627,Pennsylvania State University,PSU
+Q7077758,Q739627,Pennsylvania State University,psu.edu
+Q6766200,Q7596482,Stadium High School,Tacoma High School
+Q19802644,Q766145,University of Oregon,Oregon
+Q19802644,Q766145,University of Oregon,UO
+Q19802644,Q766145,University of Oregon,U of O
+Q19802644,Q766145,University of Oregon,UOregon
+Q19802644,Q766145,University of Oregon,uoregon.edu
+Q6308563,Q7691246,Teachers College,Columbia Teachers College
+Q6308563,Q7691246,Teachers College,Columbia University Graduate School of Education
+Q6308563,Q7691246,Teachers College,Columbia University Teachers College
+Q6308563,Q7691246,Teachers College,"TC, Columbia University"
+Q6308563,Q7691246,Teachers College,"Teachers College, Columbia University"
+Q6308563,Q7691246,Teachers College,Teachers College of Columbia University
+Q4766511,Q7691246,Teachers College,Columbia Teachers College
+Q4766511,Q7691246,Teachers College,Columbia University Graduate School of Education
+Q4766511,Q7691246,Teachers College,Columbia University Teachers College
+Q4766511,Q7691246,Teachers College,"TC, Columbia University"
+Q4766511,Q7691246,Teachers College,"Teachers College, Columbia University"
+Q4766511,Q7691246,Teachers College,Teachers College of Columbia University
+Q51140974,Q7714390,The Art Institute of Seattle,
+Q16734323,Q7866378,USC Viterbi School of Engineering,
+Q33028532,Q7895034,University of Alabama School of Law,
+Q6308854,Q7895390,University of Findlay,The University of Findlay
+Q1656489,Q7895938,University of North Carolina School of the Arts,NCSA
+Q1656489,Q7895938,University of North Carolina School of the Arts,North Carolina School of the Arts
+Q1656489,Q7895938,University of North Carolina School of the Arts,UNCSA
+Q1656489,Q7895938,University of North Carolina School of the Arts,UNC School of the Arts
+Q6894736,Q7896545,University of Virginia School of Law,University of Virginia Law School
+Q5271262,Q7987328,Westdale Secondary School,
+Q16214366,Q846183,"University of California, Berkeley School of Law",Berkeley Law
+Q16214366,Q846183,"University of California, Berkeley School of Law",Berkeley Law School
+Q16214366,Q846183,"University of California, Berkeley School of Law",Berkeley School of Law
+Q16214366,Q846183,"University of California, Berkeley School of Law",Boalt Hall
+Q16214366,Q846183,"University of California, Berkeley School of Law",Boalt Law School
+Q16214366,Q846183,"University of California, Berkeley School of Law",Boalt School of Law
+Q16214366,Q846183,"University of California, Berkeley School of Law",UC Berkeley Law
+Q16214366,Q846183,"University of California, Berkeley School of Law",UC Berkeley School of Law
+Q16214366,Q846183,"University of California, Berkeley School of Law","UC Berkeley, School of Law"
+Q16214366,Q846183,"University of California, Berkeley School of Law",UCB Law School
+Q16214366,Q846183,"University of California, Berkeley School of Law",UCB School of Law
+Q16214366,Q846183,"University of California, Berkeley School of Law",University of California Department of Jurisprudence
+Q16214366,Q846183,"University of California, Berkeley School of Law",University of California School of Jurisprudence
+Q6288298,Q861548,Florida State University,Florida Female College
+Q6288298,Q861548,Florida State University,Florida Institute
+Q6288298,Q861548,Florida State University,Florida State College
+Q6288298,Q861548,Florida State University,Florida State College for Women
+Q6288298,Q861548,Florida State University,Tallahassee Female Academy
+Q6288298,Q861548,Florida State University,The Florida Military and Collegiate Institute
+Q6288298,Q861548,Florida State University,The Literary College of the University of Florida
+Q6288298,Q861548,Florida State University,University of Florida
+Q6288298,Q861548,Florida State University,West Florida Seminary
+Q16732345,Q861888,Oregon State University,Corvallis College
+Q16732345,Q861888,Oregon State University,Corvallis State Agricultural College
+Q16732345,Q861888,Oregon State University,Oregon Agricultural College
+Q16732345,Q861888,Oregon State University,Oregon State Agricultural College
+Q16732345,Q861888,Oregon State University,Oregon State College
+Q16732345,Q861888,Oregon State University,oregonstate.edu
+Q16732345,Q861888,Oregon State University,OSU
+Q16732345,Q861888,Oregon State University,State Agricultural College
+Q6104223,Q923624,Brock University,Brock
+Q6104223,Q923624,Brock University,BrockU
+Q3870203,Q969850,Stony Brook University,SBU
+Q3870203,Q969850,Stony Brook University,State University of New York at Stony Brook
+Q3870203,Q969850,Stony Brook University,"State University of New York, Stony Brook"
+Q3870203,Q969850,Stony Brook University,Stony Brook
+Q3870203,Q969850,Stony Brook University,stonybrook.edu
+Q3870203,Q969850,Stony Brook University,SUNY SB
+Q3870203,Q969850,Stony Brook University,SUNY Stonybrook
+Q3870203,Q969850,Stony Brook University,S.U.N.Y. Stony Brook
+Q3870203,Q969850,Stony Brook University,SUNY Stony Brook
