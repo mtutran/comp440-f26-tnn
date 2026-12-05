@@ -1,0 +1,945 @@
+person,value,label,alias
+Q6780521,Q1028181,painter,
+Q7934375,Q10694573,textile artist,fiber artist
+Q7934375,Q10694573,textile artist,fibre artist
+Q7926996,Q10732476,art collector,collecting art and old things
+Q454374,Q10798782,television actor,actor
+Q454374,Q10798782,television actor,actress
+Q454374,Q10798782,television actor,television actress
+Q454374,Q10798782,television actor,TV actor
+Q454374,Q10798782,television actor,TV actress
+Q263149,Q10798782,television actor,actor
+Q263149,Q10798782,television actor,actress
+Q263149,Q10798782,television actor,television actress
+Q263149,Q10798782,television actor,TV actor
+Q263149,Q10798782,television actor,TV actress
+Q6283340,Q10798782,television actor,actor
+Q6283340,Q10798782,television actor,actress
+Q6283340,Q10798782,television actor,television actress
+Q6283340,Q10798782,television actor,TV actor
+Q6283340,Q10798782,television actor,TV actress
+Q28810235,Q10798782,television actor,actor
+Q28810235,Q10798782,television actor,actress
+Q28810235,Q10798782,television actor,television actress
+Q28810235,Q10798782,television actor,TV actor
+Q28810235,Q10798782,television actor,TV actress
+Q468601,Q10798782,television actor,actor
+Q468601,Q10798782,television actor,actress
+Q468601,Q10798782,television actor,television actress
+Q468601,Q10798782,television actor,TV actor
+Q468601,Q10798782,television actor,TV actress
+Q2024445,Q10798782,television actor,actor
+Q2024445,Q10798782,television actor,actress
+Q2024445,Q10798782,television actor,television actress
+Q2024445,Q10798782,television actor,TV actor
+Q2024445,Q10798782,television actor,TV actress
+Q3194898,Q10798782,television actor,actor
+Q3194898,Q10798782,television actor,actress
+Q3194898,Q10798782,television actor,television actress
+Q3194898,Q10798782,television actor,TV actor
+Q3194898,Q10798782,television actor,TV actress
+Q465167,Q10798782,television actor,actor
+Q465167,Q10798782,television actor,actress
+Q465167,Q10798782,television actor,television actress
+Q465167,Q10798782,television actor,TV actor
+Q465167,Q10798782,television actor,TV actress
+Q7153539,Q10798782,television actor,actor
+Q7153539,Q10798782,television actor,actress
+Q7153539,Q10798782,television actor,television actress
+Q7153539,Q10798782,television actor,TV actor
+Q7153539,Q10798782,television actor,TV actress
+Q5441692,Q10798782,television actor,actor
+Q5441692,Q10798782,television actor,actress
+Q5441692,Q10798782,television actor,television actress
+Q5441692,Q10798782,television actor,TV actor
+Q5441692,Q10798782,television actor,TV actress
+Q50359499,Q10798782,television actor,actor
+Q50359499,Q10798782,television actor,actress
+Q50359499,Q10798782,television actor,television actress
+Q50359499,Q10798782,television actor,TV actor
+Q50359499,Q10798782,television actor,TV actress
+Q17165296,Q10798782,television actor,actor
+Q17165296,Q10798782,television actor,actress
+Q17165296,Q10798782,television actor,television actress
+Q17165296,Q10798782,television actor,TV actor
+Q17165296,Q10798782,television actor,TV actress
+Q449634,Q10798782,television actor,actor
+Q449634,Q10798782,television actor,actress
+Q449634,Q10798782,television actor,television actress
+Q449634,Q10798782,television actor,TV actor
+Q449634,Q10798782,television actor,TV actress
+Q454102,Q10798782,television actor,actor
+Q454102,Q10798782,television actor,actress
+Q454102,Q10798782,television actor,television actress
+Q454102,Q10798782,television actor,TV actor
+Q454102,Q10798782,television actor,TV actress
+Q14446,Q10798782,television actor,actor
+Q14446,Q10798782,television actor,actress
+Q14446,Q10798782,television actor,television actress
+Q14446,Q10798782,television actor,TV actor
+Q14446,Q10798782,television actor,TV actress
+Q263149,Q10800557,film actor,film actress
+Q263149,Q10800557,film actor,movie actor
+Q263149,Q10800557,film actor,movie actress
+Q5441692,Q10800557,film actor,film actress
+Q5441692,Q10800557,film actor,movie actor
+Q5441692,Q10800557,film actor,movie actress
+Q14446,Q10800557,film actor,film actress
+Q14446,Q10800557,film actor,movie actor
+Q14446,Q10800557,film actor,movie actress
+Q269926,Q10800557,film actor,film actress
+Q269926,Q10800557,film actor,movie actor
+Q269926,Q10800557,film actor,movie actress
+Q454102,Q10800557,film actor,film actress
+Q454102,Q10800557,film actor,movie actor
+Q454102,Q10800557,film actor,movie actress
+Q28810235,Q10800557,film actor,film actress
+Q28810235,Q10800557,film actor,movie actor
+Q28810235,Q10800557,film actor,movie actress
+Q50359499,Q10800557,film actor,film actress
+Q50359499,Q10800557,film actor,movie actor
+Q50359499,Q10800557,film actor,movie actress
+Q449634,Q10800557,film actor,film actress
+Q449634,Q10800557,film actor,movie actor
+Q449634,Q10800557,film actor,movie actress
+Q288146,Q10800557,film actor,film actress
+Q288146,Q10800557,film actor,movie actor
+Q288146,Q10800557,film actor,movie actress
+Q468601,Q10800557,film actor,film actress
+Q468601,Q10800557,film actor,movie actor
+Q468601,Q10800557,film actor,movie actress
+Q2024445,Q10800557,film actor,film actress
+Q2024445,Q10800557,film actor,movie actor
+Q2024445,Q10800557,film actor,movie actress
+Q242842,Q10800557,film actor,film actress
+Q242842,Q10800557,film actor,movie actor
+Q242842,Q10800557,film actor,movie actress
+Q17165296,Q10800557,film actor,film actress
+Q17165296,Q10800557,film actor,movie actor
+Q17165296,Q10800557,film actor,movie actress
+Q447345,Q10800557,film actor,film actress
+Q447345,Q10800557,film actor,movie actor
+Q447345,Q10800557,film actor,movie actress
+Q3194898,Q10800557,film actor,film actress
+Q3194898,Q10800557,film actor,movie actor
+Q3194898,Q10800557,film actor,movie actress
+Q18022491,Q10800557,film actor,film actress
+Q18022491,Q10800557,film actor,movie actor
+Q18022491,Q10800557,film actor,movie actress
+Q465167,Q10800557,film actor,film actress
+Q465167,Q10800557,film actor,movie actor
+Q465167,Q10800557,film actor,movie actress
+Q42533020,Q10800557,film actor,film actress
+Q42533020,Q10800557,film actor,movie actor
+Q42533020,Q10800557,film actor,movie actress
+Q16147716,Q10843402,swimmer,competitive swimmer
+Q16012034,Q10871364,baseball player,baseballer
+Q5339436,Q11295636,car designer,automobile designer
+Q5339436,Q11295636,car designer,automotive designer
+Q5040915,Q11486702,architectural historian,architecture historian
+Q5040915,Q11486702,architectural historian,Architecture historian
+Q5040915,Q11486702,architectural historian,building archaeologist
+Q5040915,Q11486702,architectural historian,buildings archaeologist
+Q5040915,Q11486702,architectural historian,historian of architecture
+Q5040915,Q11486702,architectural historian,historici architektury
+Q5040915,Q11486702,architectural historian,historičky architektury
+Q30325303,Q11499147,political activist,political organiser
+Q30325303,Q11499147,political activist,political organizer
+Q457819,Q11513337,athletics competitor,athlete
+Q457819,Q11513337,athletics competitor,track and field athlete
+Q4784154,Q11513337,athletics competitor,athlete
+Q4784154,Q11513337,athletics competitor,track and field athlete
+Q229635,Q11631,astronaut,angkasawan
+Q229635,Q11631,astronaut,astronauts
+Q229635,Q11631,astronaut,cosmonaut
+Q229635,Q11631,astronaut,gagannaut
+Q229635,Q11631,astronaut,spaceman
+Q229635,Q11631,astronaut,space traveler
+Q229635,Q11631,astronaut,space traveller
+Q229635,Q11631,astronaut,spacewoman
+Q229635,Q11631,astronaut,spacionaut
+Q229635,Q11631,astronaut,spationaut
+Q229635,Q11631,astronaut,taikonaut
+Q229635,Q11631,astronaut,vyomanaut
+Q7847026,Q11703711,assistant coach,Assistant Manager
+Q7847026,Q11703711,assistant coach,assistant trainer
+Q7847026,Q11703711,assistant coach,associate coach
+Q231424,Q11774202,essayist,essayists
+Q231424,Q11774202,essayist,essay writer
+Q4739660,Q11774891,ice hockey player,hockey player
+Q4739660,Q11774891,ice hockey player,men's ice hockey player
+Q4739660,Q11774891,ice hockey player,women's ice hockey player
+Q6379633,Q11774891,ice hockey player,hockey player
+Q6379633,Q11774891,ice hockey player,men's ice hockey player
+Q6379633,Q11774891,ice hockey player,women's ice hockey player
+Q16732470,Q11774891,ice hockey player,hockey player
+Q16732470,Q11774891,ice hockey player,men's ice hockey player
+Q16732470,Q11774891,ice hockey player,women's ice hockey player
+Q30325303,Q11814411,documentarian,
+Q30325303,Q12369034,creative director,
+Q7823487,Q12369333,amateur wrestler,wrestler
+Q14949656,Q1238570,political scientist,political scientists
+Q14949656,Q1238570,political scientist,politologist
+Q1700372,Q12800682,saxophonist,saxophone player
+Q1700372,Q12800682,saxophonist,sax player
+Q7035249,Q131524,entrepreneur,entrepreneurs
+Q47482550,Q13382576,rower,oarsman
+Q47482550,Q13382576,rower,oarswoman
+Q47482550,Q13382576,rower,sculler
+Q7823487,Q13474373,professional wrestler,luchador
+Q7823487,Q13474373,professional wrestler,pro wrestler
+Q7823487,Q13474373,professional wrestler,wrestler
+Q445239,Q14467526,linguist,linguistic scholar
+Q30325303,Q15253558,activist,advocate
+Q30325303,Q15253558,activist,campaigner
+Q30325303,Q15253558,activist,social fighter
+Q30325303,Q15253558,activist,social promoter
+Q447345,Q1561918,Ziegfeld girl,
+Q1700372,Q15981151,jazz musician,
+Q1700372,Q16145150,music educator,
+Q7145651,Q1622272,university teacher,college lecturer
+Q7145651,Q1622272,university teacher,college professor
+Q7145651,Q1622272,university teacher,college teacher
+Q7145651,Q1622272,university teacher,professor
+Q7145651,Q1622272,university teacher,teaching-focused lecturer
+Q7145651,Q1622272,university teacher,university lecturer
+Q7145651,Q1622272,university teacher,university professor
+Q7145651,Q1622272,university teacher,university tutor
+Q27927277,Q1622272,university teacher,college lecturer
+Q27927277,Q1622272,university teacher,college professor
+Q27927277,Q1622272,university teacher,college teacher
+Q27927277,Q1622272,university teacher,professor
+Q27927277,Q1622272,university teacher,teaching-focused lecturer
+Q27927277,Q1622272,university teacher,university lecturer
+Q27927277,Q1622272,university teacher,university professor
+Q27927277,Q1622272,university teacher,university tutor
+Q7790263,Q16533,judge,justice
+Q7790263,Q16533,judge,magistrate
+Q447345,Q177220,singer,songster
+Q447345,Q177220,singer,songstress
+Q447345,Q177220,singer,vocalist
+Q449634,Q177220,singer,songster
+Q449634,Q177220,singer,songstress
+Q449634,Q177220,singer,vocalist
+Q454374,Q177220,singer,songster
+Q454374,Q177220,singer,songstress
+Q454374,Q177220,singer,vocalist
+Q455217,Q177220,singer,songster
+Q455217,Q177220,singer,songstress
+Q455217,Q177220,singer,vocalist
+Q465167,Q177220,singer,songster
+Q465167,Q177220,singer,songstress
+Q465167,Q177220,singer,vocalist
+Q26924937,Q177220,singer,songster
+Q26924937,Q177220,singer,songstress
+Q26924937,Q177220,singer,vocalist
+Q7035249,Q177220,singer,songster
+Q7035249,Q177220,singer,songstress
+Q7035249,Q177220,singer,vocalist
+Q232176,Q177220,singer,songster
+Q232176,Q177220,singer,songstress
+Q232176,Q177220,singer,vocalist
+Q28810235,Q177220,singer,songster
+Q28810235,Q177220,singer,songstress
+Q28810235,Q177220,singer,vocalist
+Q5040915,Q1792450,art historian,historian of art
+Q7660669,Q1823479,lighting designer,LD
+Q7660669,Q1823479,lighting designer,lighting director
+Q7660669,Q1823479,lighting designer,stage lighting designer
+Q7145651,Q185351,jurist,lawyer
+Q7145651,Q185351,jurist,legal expert
+Q7145651,Q185351,jurist,legal practitioner
+Q7145651,Q185351,jurist,legal professional
+Q7145651,Q185351,jurist,legal scholar
+Q7926996,Q185351,jurist,lawyer
+Q7926996,Q185351,jurist,legal expert
+Q7926996,Q185351,jurist,legal practitioner
+Q7926996,Q185351,jurist,legal professional
+Q7926996,Q185351,jurist,legal scholar
+Q454374,Q18814623,autobiographer,
+Q11614663,Q18814623,autobiographer,
+Q233033,Q18844224,science fiction writer,science fiction author
+Q233033,Q18844224,science fiction writer,sci-fi author
+Q233033,Q18844224,science fiction writer,sci-fi writer
+Q7437190,Q189290,military officer,military official
+Q7437190,Q189290,military officer,officer
+Q7373340,Q19204627,American football player,American footballer
+Q7373340,Q19204627,American football player,footballer
+Q7373340,Q19204627,American football player,football player
+Q7373340,Q19204627,American football player,player of American football
+Q20639270,Q19204627,American football player,American footballer
+Q20639270,Q19204627,American football player,footballer
+Q20639270,Q19204627,American football player,football player
+Q20639270,Q19204627,American football player,player of American football
+Q28018186,Q19204627,American football player,American footballer
+Q28018186,Q19204627,American football player,footballer
+Q28018186,Q19204627,American football player,football player
+Q28018186,Q19204627,American football player,player of American football
+Q95742269,Q19204627,American football player,American footballer
+Q95742269,Q19204627,American football player,footballer
+Q95742269,Q19204627,American football player,football player
+Q95742269,Q19204627,American football player,player of American football
+Q16232913,Q19204627,American football player,American footballer
+Q16232913,Q19204627,American football player,footballer
+Q16232913,Q19204627,American football player,football player
+Q16232913,Q19204627,American football player,player of American football
+Q98790792,Q19204627,American football player,American footballer
+Q98790792,Q19204627,American football player,footballer
+Q98790792,Q19204627,American football player,football player
+Q98790792,Q19204627,American football player,player of American football
+Q63214640,Q19204627,American football player,American footballer
+Q63214640,Q19204627,American football player,footballer
+Q63214640,Q19204627,American football player,football player
+Q63214640,Q19204627,American football player,player of American football
+Q6378756,Q19204627,American football player,American footballer
+Q6378756,Q19204627,American football player,footballer
+Q6378756,Q19204627,American football player,football player
+Q6378756,Q19204627,American football player,player of American football
+Q4924061,Q19204627,American football player,American footballer
+Q4924061,Q19204627,American football player,footballer
+Q4924061,Q19204627,American football player,football player
+Q4924061,Q19204627,American football player,player of American football
+Q5307375,Q19204627,American football player,American footballer
+Q5307375,Q19204627,American football player,footballer
+Q5307375,Q19204627,American football player,football player
+Q5307375,Q19204627,American football player,player of American football
+Q7847026,Q19204627,American football player,American footballer
+Q7847026,Q19204627,American football player,footballer
+Q7847026,Q19204627,American football player,football player
+Q7847026,Q19204627,American football player,player of American football
+Q30305756,Q19204627,American football player,American footballer
+Q30305756,Q19204627,American football player,footballer
+Q30305756,Q19204627,American football player,football player
+Q30305756,Q19204627,American football player,player of American football
+Q26837952,Q19204627,American football player,American footballer
+Q26837952,Q19204627,American football player,footballer
+Q26837952,Q19204627,American football player,football player
+Q26837952,Q19204627,American football player,player of American football
+Q6273059,Q19204627,American football player,American footballer
+Q6273059,Q19204627,American football player,footballer
+Q6273059,Q19204627,American football player,football player
+Q6273059,Q19204627,American football player,player of American football
+Q108198524,Q19204627,American football player,American footballer
+Q108198524,Q19204627,American football player,footballer
+Q108198524,Q19204627,American football player,football player
+Q108198524,Q19204627,American football player,player of American football
+Q26212487,Q19204627,American football player,American footballer
+Q26212487,Q19204627,American football player,footballer
+Q26212487,Q19204627,American football player,football player
+Q26212487,Q19204627,American football player,player of American football
+Q231424,Q1930187,journalist,journo
+Q7145651,Q1930187,journalist,journo
+Q11614663,Q1930187,journalist,journo
+Q7153539,Q1930187,journalist,journo
+Q14949656,Q1930187,journalist,journo
+Q1188501,Q193391,diplomat,
+Q27927277,Q19829990,biblical scholar,Bible scholar
+Q30305756,Q19841381,Canadian football player,
+Q229635,Q19934710,air force officer,airforce officer
+Q11614663,Q201788,historian,historians
+Q11614663,Q201788,historian,historiographer
+Q137588489,Q202883,veterinarian,vet
+Q137588489,Q202883,veterinarian,veterinarians
+Q137588489,Q202883,veterinarian,Veterinary
+Q137588489,Q202883,veterinarian,veterinary physician
+Q137588489,Q202883,veterinarian,veterinary surgeon
+Q229635,Q2095549,aircraft pilot,aviator
+Q229635,Q2095549,aircraft pilot,aviatrix
+Q229635,Q2095549,aircraft pilot,pilot
+Q25324795,Q21281706,academic administrator,college administrator
+Q25324795,Q21281706,academic administrator,education administrator
+Q25324795,Q21281706,academic administrator,educational administrator
+Q25324795,Q21281706,academic administrator,school administrator
+Q25324795,Q21281706,academic administrator,university administrator
+Q449634,Q2252262,rapper,rap artist
+Q449634,Q2252262,rapper,rap author
+Q449634,Q2252262,rapper,rap musician
+Q449634,Q2252262,rapper,rap performer
+Q449634,Q2252262,rapper,rappers
+Q449634,Q2252262,rapper,rap star
+Q449634,Q2252262,rapper,rap superstar
+Q3194898,Q2259451,stage actor,stage actress
+Q3194898,Q2259451,stage actor,theater actor
+Q3194898,Q2259451,stage actor,theater actress
+Q3194898,Q2259451,stage actor,theatre actor
+Q3194898,Q2259451,stage actor,theatre actress
+Q3194898,Q2259451,stage actor,theatrical actor
+Q3194898,Q2259451,stage actor,theatrical actress
+Q2024445,Q2259451,stage actor,stage actress
+Q2024445,Q2259451,stage actor,theater actor
+Q2024445,Q2259451,stage actor,theater actress
+Q2024445,Q2259451,stage actor,theatre actor
+Q2024445,Q2259451,stage actor,theatre actress
+Q2024445,Q2259451,stage actor,theatrical actor
+Q2024445,Q2259451,stage actor,theatrical actress
+Q454374,Q2259451,stage actor,stage actress
+Q454374,Q2259451,stage actor,theater actor
+Q454374,Q2259451,stage actor,theater actress
+Q454374,Q2259451,stage actor,theatre actor
+Q454374,Q2259451,stage actor,theatre actress
+Q454374,Q2259451,stage actor,theatrical actor
+Q454374,Q2259451,stage actor,theatrical actress
+Q263149,Q2259451,stage actor,stage actress
+Q263149,Q2259451,stage actor,theater actor
+Q263149,Q2259451,stage actor,theater actress
+Q263149,Q2259451,stage actor,theatre actor
+Q263149,Q2259451,stage actor,theatre actress
+Q263149,Q2259451,stage actor,theatrical actor
+Q263149,Q2259451,stage actor,theatrical actress
+Q447345,Q2259451,stage actor,stage actress
+Q447345,Q2259451,stage actor,theater actor
+Q447345,Q2259451,stage actor,theater actress
+Q447345,Q2259451,stage actor,theatre actor
+Q447345,Q2259451,stage actor,theatre actress
+Q447345,Q2259451,stage actor,theatrical actor
+Q447345,Q2259451,stage actor,theatrical actress
+Q2024445,Q2405480,voice actor,V A
+Q2024445,Q2405480,voice actor,V.A.
+Q2024445,Q2405480,voice actor,VA
+Q2024445,Q2405480,voice actor,vocal actor
+Q2024445,Q2405480,voice actor,vocal actress
+Q2024445,Q2405480,voice actor,vocal artist
+Q2024445,Q2405480,voice actor,voice actress
+Q2024445,Q2405480,voice actor,voice artist
+Q2024445,Q2405480,voice actor,voice-over artist
+Q2024445,Q2405480,voice actor,voiceover artist
+Q2024445,Q2405480,voice actor,voice-over performer
+Q454374,Q2405480,voice actor,V A
+Q454374,Q2405480,voice actor,V.A.
+Q454374,Q2405480,voice actor,VA
+Q454374,Q2405480,voice actor,vocal actor
+Q454374,Q2405480,voice actor,vocal actress
+Q454374,Q2405480,voice actor,vocal artist
+Q454374,Q2405480,voice actor,voice actress
+Q454374,Q2405480,voice actor,voice artist
+Q454374,Q2405480,voice actor,voice-over artist
+Q454374,Q2405480,voice actor,voiceover artist
+Q454374,Q2405480,voice actor,voice-over performer
+Q454102,Q2405480,voice actor,V A
+Q454102,Q2405480,voice actor,V.A.
+Q454102,Q2405480,voice actor,VA
+Q454102,Q2405480,voice actor,vocal actor
+Q454102,Q2405480,voice actor,vocal actress
+Q454102,Q2405480,voice actor,vocal artist
+Q454102,Q2405480,voice actor,voice actress
+Q454102,Q2405480,voice actor,voice artist
+Q454102,Q2405480,voice actor,voice-over artist
+Q454102,Q2405480,voice actor,voiceover artist
+Q454102,Q2405480,voice actor,voice-over performer
+Q465167,Q2405480,voice actor,V A
+Q465167,Q2405480,voice actor,V.A.
+Q465167,Q2405480,voice actor,VA
+Q465167,Q2405480,voice actor,vocal actor
+Q465167,Q2405480,voice actor,vocal actress
+Q465167,Q2405480,voice actor,vocal artist
+Q465167,Q2405480,voice actor,voice actress
+Q465167,Q2405480,voice actor,voice artist
+Q465167,Q2405480,voice actor,voice-over artist
+Q465167,Q2405480,voice actor,voiceover artist
+Q465167,Q2405480,voice actor,voice-over performer
+Q28810235,Q2405480,voice actor,V A
+Q28810235,Q2405480,voice actor,V.A.
+Q28810235,Q2405480,voice actor,VA
+Q28810235,Q2405480,voice actor,vocal actor
+Q28810235,Q2405480,voice actor,vocal actress
+Q28810235,Q2405480,voice actor,vocal artist
+Q28810235,Q2405480,voice actor,voice actress
+Q28810235,Q2405480,voice actor,voice artist
+Q28810235,Q2405480,voice actor,voice-over artist
+Q28810235,Q2405480,voice actor,voiceover artist
+Q28810235,Q2405480,voice actor,voice-over performer
+Q465167,Q245068,comedian,comedienne
+Q465167,Q245068,comedian,comic
+Q465167,Q245068,comedian,comic actor
+Q30325303,Q2462658,manager,MG
+Q30325303,Q2462658,manager,Mgr
+Q5532690,Q2516866,publisher,publishing director
+Q5532690,Q2516866,publisher,publishing executive
+Q26924937,Q2526255,film director,director
+Q26924937,Q2526255,film director,motion picture director
+Q26924937,Q2526255,film director,movie director
+Q18022491,Q2526255,film director,director
+Q18022491,Q2526255,film director,motion picture director
+Q18022491,Q2526255,film director,movie director
+Q50359499,Q2526255,film director,director
+Q50359499,Q2526255,film director,motion picture director
+Q50359499,Q2526255,film director,movie director
+Q288146,Q2526255,film director,director
+Q288146,Q2526255,film director,motion picture director
+Q288146,Q2526255,film director,movie director
+Q30325303,Q2526255,film director,director
+Q30325303,Q2526255,film director,motion picture director
+Q30325303,Q2526255,film director,movie director
+Q42533020,Q2526255,film director,director
+Q42533020,Q2526255,film director,motion picture director
+Q42533020,Q2526255,film director,movie director
+Q6105813,Q28389,screenwriter,scenario writer
+Q6105813,Q28389,screenwriter,scenarist
+Q6105813,Q28389,screenwriter,screenplay writer
+Q6105813,Q28389,screenwriter,screen writer
+Q6105813,Q28389,screenwriter,script writer
+Q6105813,Q28389,screenwriter,scriptwriter
+Q6105813,Q28389,screenwriter,writer
+Q18022491,Q28389,screenwriter,scenario writer
+Q18022491,Q28389,screenwriter,scenarist
+Q18022491,Q28389,screenwriter,screenplay writer
+Q18022491,Q28389,screenwriter,screen writer
+Q18022491,Q28389,screenwriter,script writer
+Q18022491,Q28389,screenwriter,scriptwriter
+Q18022491,Q28389,screenwriter,writer
+Q50359499,Q28389,screenwriter,scenario writer
+Q50359499,Q28389,screenwriter,scenarist
+Q50359499,Q28389,screenwriter,screenplay writer
+Q50359499,Q28389,screenwriter,screen writer
+Q50359499,Q28389,screenwriter,script writer
+Q50359499,Q28389,screenwriter,scriptwriter
+Q50359499,Q28389,screenwriter,writer
+Q7909083,Q2855502,chief of police,police chief
+Q7536,Q28692502,women's rights activist,feminist
+Q7536,Q28692502,women's rights activist,feminist activist
+Q7536,Q28692502,women's rights activist,women's rights advocate
+Q6990708,Q2961975,business executive,business owner
+Q6990708,Q2961975,business executive,company director
+Q6990708,Q2961975,business executive,company head
+Q6990708,Q2961975,business executive,corporate executive
+Q6990708,Q2961975,business executive,head of a company
+Q288146,Q3282637,film producer,motion picture producer
+Q288146,Q3282637,film producer,movie producer
+Q288146,Q3282637,film producer,producer
+Q537422,Q3286043,erotic photography model,adult model
+Q537422,Q3286043,erotic photography model,erotic model
+Q537422,Q3286043,erotic photography model,glamour model
+Q537422,Q3286043,erotic photography model,softcore model
+Q17165296,Q33999,actor,actors
+Q17165296,Q33999,actor,actress
+Q17165296,Q33999,actor,actresses
+Q17165296,Q33999,actor,movie actress
+Q17165296,Q33999,actor,movie actresses
+Q3194898,Q33999,actor,actors
+Q3194898,Q33999,actor,actress
+Q3194898,Q33999,actor,actresses
+Q3194898,Q33999,actor,movie actress
+Q3194898,Q33999,actor,movie actresses
+Q2024445,Q33999,actor,actors
+Q2024445,Q33999,actor,actress
+Q2024445,Q33999,actor,actresses
+Q2024445,Q33999,actor,movie actress
+Q2024445,Q33999,actor,movie actresses
+Q454374,Q33999,actor,actors
+Q454374,Q33999,actor,actress
+Q454374,Q33999,actor,actresses
+Q454374,Q33999,actor,movie actress
+Q454374,Q33999,actor,movie actresses
+Q30325303,Q33999,actor,actors
+Q30325303,Q33999,actor,actress
+Q30325303,Q33999,actor,actresses
+Q30325303,Q33999,actor,movie actress
+Q30325303,Q33999,actor,movie actresses
+Q6283340,Q33999,actor,actors
+Q6283340,Q33999,actor,actress
+Q6283340,Q33999,actor,actresses
+Q6283340,Q33999,actor,movie actress
+Q6283340,Q33999,actor,movie actresses
+Q42533020,Q33999,actor,actors
+Q42533020,Q33999,actor,actress
+Q42533020,Q33999,actor,actresses
+Q42533020,Q33999,actor,movie actress
+Q42533020,Q33999,actor,movie actresses
+Q7153539,Q33999,actor,actors
+Q7153539,Q33999,actor,actress
+Q7153539,Q33999,actor,actresses
+Q7153539,Q33999,actor,movie actress
+Q7153539,Q33999,actor,movie actresses
+Q14446,Q33999,actor,actors
+Q14446,Q33999,actor,actress
+Q14446,Q33999,actor,actresses
+Q14446,Q33999,actor,movie actress
+Q14446,Q33999,actor,movie actresses
+Q50359499,Q33999,actor,actors
+Q50359499,Q33999,actor,actress
+Q50359499,Q33999,actor,actresses
+Q50359499,Q33999,actor,movie actress
+Q50359499,Q33999,actor,movie actresses
+Q454102,Q33999,actor,actors
+Q454102,Q33999,actor,actress
+Q454102,Q33999,actor,actresses
+Q454102,Q33999,actor,movie actress
+Q454102,Q33999,actor,movie actresses
+Q5441692,Q33999,actor,actors
+Q5441692,Q33999,actor,actress
+Q5441692,Q33999,actor,actresses
+Q5441692,Q33999,actor,movie actress
+Q5441692,Q33999,actor,movie actresses
+Q288146,Q33999,actor,actors
+Q288146,Q33999,actor,actress
+Q288146,Q33999,actor,actresses
+Q288146,Q33999,actor,movie actress
+Q288146,Q33999,actor,movie actresses
+Q28810235,Q33999,actor,actors
+Q28810235,Q33999,actor,actress
+Q28810235,Q33999,actor,actresses
+Q28810235,Q33999,actor,movie actress
+Q28810235,Q33999,actor,movie actresses
+Q18022491,Q33999,actor,actors
+Q18022491,Q33999,actor,actress
+Q18022491,Q33999,actor,actresses
+Q18022491,Q33999,actor,movie actress
+Q18022491,Q33999,actor,movie actresses
+Q468601,Q33999,actor,actors
+Q468601,Q33999,actor,actress
+Q468601,Q33999,actor,actresses
+Q468601,Q33999,actor,movie actress
+Q468601,Q33999,actor,movie actresses
+Q447345,Q33999,actor,actors
+Q447345,Q33999,actor,actress
+Q447345,Q33999,actor,actresses
+Q447345,Q33999,actor,movie actress
+Q447345,Q33999,actor,movie actresses
+Q449634,Q33999,actor,actors
+Q449634,Q33999,actor,actress
+Q449634,Q33999,actor,actresses
+Q449634,Q33999,actor,movie actress
+Q449634,Q33999,actor,movie actresses
+Q6748290,Q33999,actor,actors
+Q6748290,Q33999,actor,actress
+Q6748290,Q33999,actor,actresses
+Q6748290,Q33999,actor,movie actress
+Q6748290,Q33999,actor,movie actresses
+Q269926,Q33999,actor,actors
+Q269926,Q33999,actor,actress
+Q269926,Q33999,actor,actresses
+Q269926,Q33999,actor,movie actress
+Q269926,Q33999,actor,movie actresses
+Q242842,Q33999,actor,actors
+Q242842,Q33999,actor,actress
+Q242842,Q33999,actor,actresses
+Q242842,Q33999,actor,movie actress
+Q242842,Q33999,actor,movie actresses
+Q288146,Q3455803,director,regisseur
+Q6819722,Q3560496,fiddler,violinist
+Q7934375,Q36180,writer,author
+Q7934375,Q36180,writer,authors
+Q7934375,Q36180,writer,writers
+Q5040915,Q36180,writer,author
+Q5040915,Q36180,writer,authors
+Q5040915,Q36180,writer,writers
+Q233033,Q36180,writer,author
+Q233033,Q36180,writer,authors
+Q233033,Q36180,writer,writers
+Q6153127,Q36180,writer,author
+Q6153127,Q36180,writer,authors
+Q6153127,Q36180,writer,writers
+Q231424,Q36180,writer,author
+Q231424,Q36180,writer,authors
+Q231424,Q36180,writer,writers
+Q461000,Q36180,writer,author
+Q461000,Q36180,writer,authors
+Q461000,Q36180,writer,writers
+Q432945,Q36180,writer,author
+Q432945,Q36180,writer,authors
+Q432945,Q36180,writer,writers
+Q445239,Q36180,writer,author
+Q445239,Q36180,writer,authors
+Q445239,Q36180,writer,writers
+Q108189269,Q3665646,basketball player,basketballer
+Q108189269,Q3665646,basketball player,basketeer
+Q108189269,Q3665646,basketball player,cager
+Q108189269,Q3665646,basketball player,hoopster
+Q108189269,Q3665646,basketball player,professional basketball player
+Q26837952,Q3665646,basketball player,basketballer
+Q26837952,Q3665646,basketball player,basketeer
+Q26837952,Q3665646,basketball player,cager
+Q26837952,Q3665646,basketball player,hoopster
+Q26837952,Q3665646,basketball player,professional basketball player
+Q26924937,Q36834,composer,composed by
+Q26924937,Q36834,composer,music by
+Q26924937,Q36834,composer,music composed by
+Q26924937,Q36834,composer,music composer
+Q7035249,Q36834,composer,composed by
+Q7035249,Q36834,composer,music by
+Q7035249,Q36834,composer,music composed by
+Q7035249,Q36834,composer,music composer
+Q455217,Q36834,composer,composed by
+Q455217,Q36834,composer,music by
+Q455217,Q36834,composer,music composed by
+Q455217,Q36834,composer,music composer
+Q7035249,Q37226,teacher,educator
+Q7035249,Q37226,teacher,professor
+Q7035249,Q37226,teacher,schoolmaster
+Q7035249,Q37226,teacher,schoolmistress
+Q128003414,Q378622,racing driver,auto racer
+Q128003414,Q378622,racing driver,car racer
+Q128003414,Q378622,racing driver,driver of racing vehicles
+Q128003414,Q378622,racing driver,race driver
+Q7909083,Q384593,police officer,cop
+Q7909083,Q384593,police officer,officer
+Q7909083,Q384593,police officer,Old Bill
+Q7909083,Q384593,police officer,police agent
+Q7909083,Q384593,police officer,policeman
+Q7909083,Q384593,police officer,policewoman
+Q7909083,Q384593,police officer,woodentop
+Q461000,Q384593,police officer,cop
+Q461000,Q384593,police officer,officer
+Q461000,Q384593,police officer,Old Bill
+Q461000,Q384593,police officer,police agent
+Q461000,Q384593,police officer,policeman
+Q461000,Q384593,police officer,policewoman
+Q461000,Q384593,police officer,woodentop
+Q16149421,Q39631,physician,doctor
+Q16149421,Q39631,physician,doctor of medicine
+Q16149421,Q39631,physician,medical doctor
+Q16149421,Q39631,physician,medical doctors
+Q16149421,Q39631,physician,medical practitioner
+Q16149421,Q39631,physician,physicians
+Q7926996,Q40348,lawyer,attorney
+Q7926996,Q40348,lawyer,barrister
+Q7926996,Q40348,lawyer,lawyers
+Q7926996,Q40348,lawyer,solicitor
+Q106950274,Q40348,lawyer,attorney
+Q106950274,Q40348,lawyer,barrister
+Q106950274,Q40348,lawyer,lawyers
+Q106950274,Q40348,lawyer,solicitor
+Q7790263,Q40348,lawyer,attorney
+Q7790263,Q40348,lawyer,barrister
+Q7790263,Q40348,lawyer,lawyers
+Q7790263,Q40348,lawyer,solicitor
+Q4731561,Q40348,lawyer,attorney
+Q4731561,Q40348,lawyer,barrister
+Q4731561,Q40348,lawyer,lawyers
+Q4731561,Q40348,lawyer,solicitor
+Q7145651,Q40348,lawyer,attorney
+Q7145651,Q40348,lawyer,barrister
+Q7145651,Q40348,lawyer,lawyers
+Q7145651,Q40348,lawyer,solicitor
+Q25324795,Q40348,lawyer,attorney
+Q25324795,Q40348,lawyer,barrister
+Q25324795,Q40348,lawyer,lawyers
+Q25324795,Q40348,lawyer,solicitor
+Q108198524,Q41583,coach,athletic coach
+Q108198524,Q41583,coach,coaches
+Q108198524,Q41583,coach,coaching professional
+Q108198524,Q41583,coach,sport coach
+Q108198524,Q41583,coach,sports coach
+Q108198524,Q41583,coach,trainer
+Q108198524,Q42331263,American football coach,football coach
+Q108198524,Q42331263,American football coach,gridiron football coach
+Q76570207,Q43845,businessperson,business man
+Q76570207,Q43845,businessperson,businessman
+Q76570207,Q43845,businessperson,businessmen
+Q76570207,Q43845,businessperson,business people
+Q76570207,Q43845,businessperson,businesspeople
+Q76570207,Q43845,businessperson,business person
+Q76570207,Q43845,businessperson,business woman
+Q76570207,Q43845,businessperson,businesswoman
+Q76570207,Q43845,businessperson,business women
+Q76570207,Q43845,businessperson,businesswomen
+Q76570207,Q43845,businessperson,dealer
+Q30325303,Q4610556,model,poser
+Q30325303,Q4610556,model,sitter
+Q269926,Q4610556,model,poser
+Q269926,Q4610556,model,sitter
+Q447345,Q4610556,model,poser
+Q447345,Q4610556,model,sitter
+Q20128669,Q47064,military personnel,military employee
+Q20128669,Q47064,military personnel,military forces
+Q20128669,Q47064,military personnel,military man
+Q20128669,Q47064,military personnel,military members
+Q20128669,Q47064,military personnel,military people
+Q20128669,Q47064,military personnel,military woman
+Q137588489,Q47064,military personnel,military employee
+Q137588489,Q47064,military personnel,military forces
+Q137588489,Q47064,military personnel,military man
+Q137588489,Q47064,military personnel,military members
+Q137588489,Q47064,military personnel,military people
+Q137588489,Q47064,military personnel,military woman
+Q30325303,Q47541952,producer,
+Q7145651,Q482980,author,authors
+Q7145651,Q482980,author,contributor
+Q7145651,Q482980,author,contributors
+Q6780521,Q483501,artist,
+Q7934375,Q4853732,children's writer,children literature writer
+Q7934375,Q4853732,children's writer,children's author
+Q7934375,Q4853732,children's writer,children's book author
+Q7934375,Q4853732,children's writer,children's book writer
+Q7934375,Q4853732,children's writer,children's literature writer
+Q537422,Q488111,pornographic film actor,adult actor
+Q537422,Q488111,pornographic film actor,adult actress
+Q537422,Q488111,pornographic film actor,adult entertainer
+Q537422,Q488111,pornographic film actor,adult entertainers
+Q537422,Q488111,pornographic film actor,adult entertainment performer
+Q537422,Q488111,pornographic film actor,adult film actor
+Q537422,Q488111,pornographic film actor,adult film actress
+Q537422,Q488111,pornographic film actor,adult film actresses
+Q537422,Q488111,pornographic film actor,adult film performer
+Q537422,Q488111,pornographic film actor,adult film star
+Q537422,Q488111,pornographic film actor,adult model
+Q537422,Q488111,pornographic film actor,adult models
+Q537422,Q488111,pornographic film actor,adult movies actor
+Q537422,Q488111,pornographic film actor,adult movies actress
+Q537422,Q488111,pornographic film actor,adult performer
+Q537422,Q488111,pornographic film actor,adult pornographic actor
+Q537422,Q488111,pornographic film actor,adult pornographic actress
+Q537422,Q488111,pornographic film actor,adult porn star
+Q537422,Q488111,pornographic film actor,adult star
+Q537422,Q488111,pornographic film actor,adult stars
+Q537422,Q488111,pornographic film actor,hardcore model
+Q537422,Q488111,pornographic film actor,porn actor
+Q537422,Q488111,pornographic film actor,pornactor
+Q537422,Q488111,pornographic film actor,porn actress
+Q537422,Q488111,pornographic film actor,pornographic actor
+Q537422,Q488111,pornographic film actor,pornographic actress
+Q537422,Q488111,pornographic film actor,pornographic film actresses
+Q537422,Q488111,pornographic film actor,pornographic performer
+Q537422,Q488111,pornographic film actor,porn star
+Q537422,Q488111,pornographic film actor,pornstar
+Q537422,Q488111,pornographic film actor,porn stars
+Q537422,Q488111,pornographic film actor,pornstars
+Q537422,Q488111,pornographic film actor,professional porn star
+Q537422,Q488111,pornographic film actor,XXX star
+Q5006559,Q488111,pornographic film actor,adult actor
+Q5006559,Q488111,pornographic film actor,adult actress
+Q5006559,Q488111,pornographic film actor,adult entertainer
+Q5006559,Q488111,pornographic film actor,adult entertainers
+Q5006559,Q488111,pornographic film actor,adult entertainment performer
+Q5006559,Q488111,pornographic film actor,adult film actor
+Q5006559,Q488111,pornographic film actor,adult film actress
+Q5006559,Q488111,pornographic film actor,adult film actresses
+Q5006559,Q488111,pornographic film actor,adult film performer
+Q5006559,Q488111,pornographic film actor,adult film star
+Q5006559,Q488111,pornographic film actor,adult model
+Q5006559,Q488111,pornographic film actor,adult models
+Q5006559,Q488111,pornographic film actor,adult movies actor
+Q5006559,Q488111,pornographic film actor,adult movies actress
+Q5006559,Q488111,pornographic film actor,adult performer
+Q5006559,Q488111,pornographic film actor,adult pornographic actor
+Q5006559,Q488111,pornographic film actor,adult pornographic actress
+Q5006559,Q488111,pornographic film actor,adult porn star
+Q5006559,Q488111,pornographic film actor,adult star
+Q5006559,Q488111,pornographic film actor,adult stars
+Q5006559,Q488111,pornographic film actor,hardcore model
+Q5006559,Q488111,pornographic film actor,porn actor
+Q5006559,Q488111,pornographic film actor,pornactor
+Q5006559,Q488111,pornographic film actor,porn actress
+Q5006559,Q488111,pornographic film actor,pornographic actor
+Q5006559,Q488111,pornographic film actor,pornographic actress
+Q5006559,Q488111,pornographic film actor,pornographic film actresses
+Q5006559,Q488111,pornographic film actor,pornographic performer
+Q5006559,Q488111,pornographic film actor,porn star
+Q5006559,Q488111,pornographic film actor,pornstar
+Q5006559,Q488111,pornographic film actor,porn stars
+Q5006559,Q488111,pornographic film actor,pornstars
+Q5006559,Q488111,pornographic film actor,professional porn star
+Q5006559,Q488111,pornographic film actor,XXX star
+Q232176,Q488205,singer-songwriter,singer songwriter
+Q232176,Q488205,singer-songwriter,singer/songwriter
+Q6153127,Q49757,poet,bard
+Q6153127,Q49757,poet,poetess
+Q6153127,Q49757,poet,poetry author
+Q6153127,Q49757,poet,poetry writer
+Q6780521,Q512314,socialite,socially prominent person
+Q63214640,Q5137571,basketball coach,basketball trainer
+Q7934375,Q5322166,designer,design expert
+Q233033,Q54845077,role-playing game designer,role-playing game author
+Q233033,Q54845077,role-playing game designer,role-playing game creator
+Q233033,Q54845077,role-playing game designer,RPG designer
+Q233033,Q54845077,role-playing game designer,RPG game designer
+Q233033,Q54845077,role-playing game designer,TTRPG designer
+Q233033,Q54845077,role-playing game designer,TTRPG game designer
+Q229635,Q5595977,Granjeras,
+Q232176,Q55960555,recording artist,
+Q447345,Q5716684,dancer,
+Q1700372,Q639669,musician,musical artist
+Q232176,Q639669,musician,musical artist
+Q5262108,Q639669,musician,musical artist
+Q449634,Q639669,musician,musical artist
+Q26924937,Q639669,musician,musical artist
+Q7934375,Q644687,illustrator,book illustrator
+Q231424,Q6625963,novelist,novel author
+Q231424,Q6625963,novelist,novel creator
+Q231424,Q6625963,novelist,novel writer
+Q461000,Q6625963,novelist,novel author
+Q461000,Q6625963,novelist,novel creator
+Q461000,Q6625963,novelist,novel writer
+Q233033,Q6625963,novelist,novel author
+Q233033,Q6625963,novelist,novel creator
+Q233033,Q6625963,novelist,novel writer
+Q432945,Q6625963,novelist,novel author
+Q432945,Q6625963,novelist,novel creator
+Q432945,Q6625963,novelist,novel writer
+Q30325303,Q685433,salesperson,sales agent
+Q30325303,Q685433,salesperson,sales associate
+Q30325303,Q685433,salesperson,salesman
+Q30325303,Q685433,salesperson,salespeople
+Q30325303,Q685433,salesperson,sales personnel
+Q30325303,Q685433,salesperson,saleswoman
+Q30325303,Q685433,salesperson,seller
+Q7909083,Q7019111,social worker,social assistant
+Q7909083,Q7019111,social worker,social workers
+Q7909083,Q7019111,social worker,welfare worker
+Q18022491,Q7042855,film editor,editing director
+Q18022491,Q7042855,film editor,editor
+Q18022491,Q7042855,film editor,motion picture editor
+Q18022491,Q7042855,film editor,video editor
+Q11614663,Q719039,queen consort,
+Q455217,Q753110,songwriter,song writer
+Q454374,Q753110,songwriter,song writer
+Q19880898,Q753110,songwriter,song writer
+Q449634,Q753110,songwriter,song writer
+Q5441692,Q805221,ballet dancer,ballerina
+Q5441692,Q805221,ballet dancer,ballet performer
+Q7536,Q81096,engineer,
+Q7536,Q82594,computer scientist,
+Q7909083,Q82955,politician,pol
+Q7909083,Q82955,politician,polit.
+Q7909083,Q82955,politician,political figure
+Q7909083,Q82955,politician,political leader
+Q116194267,Q82955,politician,pol
+Q116194267,Q82955,politician,polit.
+Q116194267,Q82955,politician,political figure
+Q116194267,Q82955,politician,political leader
+Q1188501,Q82955,politician,pol
+Q1188501,Q82955,politician,polit.
+Q1188501,Q82955,politician,political figure
+Q1188501,Q82955,politician,political leader
+Q110960762,Q82955,politician,pol
+Q110960762,Q82955,politician,polit.
+Q110960762,Q82955,politician,political figure
+Q110960762,Q82955,politician,political leader
+Q7790263,Q82955,politician,pol
+Q7790263,Q82955,politician,polit.
+Q7790263,Q82955,politician,political figure
+Q7790263,Q82955,politician,political leader
+Q137588489,Q82955,politician,pol
+Q137588489,Q82955,politician,polit.
+Q137588489,Q82955,politician,political figure
+Q137588489,Q82955,politician,political leader
+Q6990708,Q82955,politician,pol
+Q6990708,Q82955,politician,polit.
+Q6990708,Q82955,politician,political figure
+Q6990708,Q82955,politician,political leader
+Q5920155,Q82955,politician,pol
+Q5920155,Q82955,politician,polit.
+Q5920155,Q82955,politician,political figure
+Q5920155,Q82955,politician,political leader
+Q60429752,Q82955,politician,pol
+Q60429752,Q82955,politician,polit.
+Q60429752,Q82955,politician,political figure
+Q60429752,Q82955,politician,political leader
+Q76570207,Q82955,politician,pol
+Q76570207,Q82955,politician,polit.
+Q76570207,Q82955,politician,political figure
+Q76570207,Q82955,politician,political leader
+Q106950274,Q82955,politician,pol
+Q106950274,Q82955,politician,polit.
+Q106950274,Q82955,politician,political figure
+Q106950274,Q82955,politician,political leader
+Q4731561,Q82955,politician,pol
+Q4731561,Q82955,politician,polit.
+Q4731561,Q82955,politician,political figure
+Q4731561,Q82955,politician,political leader
+Q13452045,Q937857,association football player,association footballer
+Q13452045,Q937857,association football player,association soccer player
+Q13452045,Q937857,association football player,footballer
+Q13452045,Q937857,association football player,football player
+Q13452045,Q937857,association football player,player
+Q13452045,Q937857,association football player,soccer player
