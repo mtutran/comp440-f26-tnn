@@ -1,0 +1,41 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q6968867,Nathan Ashton,English footballer (born 1987),English (born 1987),occupation,"What is the main occupation of Nathan Ashton (English, born 1987)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,
+Q25240299,Rosemary Askin,New Zealand geologist,New Zealand,occupation,"What is the main occupation of Rosemary Askin (New Zealand)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",geologist|university teacher,college lecturer|college professor|college teacher|geologists|professor|teaching-focused lecturer|university lecturer|university professor|university tutor,Answer: palynologist,palynologist,wrong,False,,
+Q5932306,Purushottama Lal,Indian writer (1929–2010),Indian (1929–2010),occupation,"What was the main occupation of Purushottama Lal (Indian, 1929–2010)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|poet|translator|academic|literary critic|linguist,academics|author|authors|bard|book critic|critic of literature|don|linguistic scholar|literary critique|literature critic|poetess|poetry author|poetry writer|writers,"Purushottama Lal (P. Lal) was an Indian poet, translator, and publisher, founder of Writers Workshop in Calcutta. He was also a professor of English at St. Xavier's College. His main occupation is probably best described as professor, but he is most famous as a writer/translator/publisher. I'll go with ""professor of English,"" though ""publisher"" is also defensible.
+
+Answer: professor",professor,correct,True,,
+Q5367397,Elsa Cross,Mexican poet,Mexican,occupation,"What is the main occupation of Elsa Cross (Mexican)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|poet|translator|university teacher|philosopher|essayist,author|authors|bard|college lecturer|college professor|college teacher|essay writer|essayists|poetess|poetry author|poetry writer|professor|teaching-focused lecturer|university lecturer|university professor|university tutor|writers,"Elsa Cross is a Mexican poet, born in 1946, who also works as an essayist and translator and taught at UNAM.
+
+Answer: poet",poet,correct,False,,
+Q26924937,Weyes Blood,American musician (born 1988),American (born 1988),occupation,"What is the main occupation of Weyes Blood (American, born 1988)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",composer|singer|musician|film director,composed by|director|motion picture director|movie director|music by|music composed by|music composer|musical artist|songster|songstress|vocalist,Answer: singer-songwriter,singer-songwriter,correct,True,,
+Q512952,Nina Miranda,Uruguayan singer (1925–2012),Uruguayan (1925–2012),occupation,"What was the main occupation of Nina Miranda (Uruguayan, 1925–2012)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",composer|singer,composed by|music by|music composed by|music composer|songster|songstress|vocalist,Answer: unknown,unknown,refused,False,,
+Q4799369,Arthur Kisenyi,"Ugandan actor, singer and musician",Ugandan,occupation,"What is the main occupation of Arthur Kisenyi (Ugandan)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor,actors|actress|actresses|movie actress|movie actresses,Answer: artist,artist,correct,True,,
+Q19817516,Andrea Olaya,Colombian amateur wrestler,Colombian,occupation,"What is the main occupation of Andrea Olaya (Colombian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",amateur wrestler,wrestler,Answer: unknown,unknown,refused,False,,
+Q16091649,Jeong Seong-hwa,South Korean actor,South Korean,occupation,"What is the main occupation of Jeong Seong-hwa (South Korean)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|comedian|stage actor|television actor|film actor,TV actor|TV actress|actors|actress|actresses|comedienne|comic|comic actor|film actress|movie actor|movie actress|movie actresses|stage actress|television actress|theater actor|theater actress|theatre actor|theatre actress|theatrical actor|theatrical actress,Answer: actor,actor,correct,False,,
+Q84169239,Isobel Dalton,Australian association football player,Australian,occupation,"What is the main occupation of Isobel Dalton (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,False,,
+Q16579796,Mustafa Suzan,Turkish wrestler (born 1957),Turkish (born 1957),occupation,"What is the main occupation of Mustafa Suzan (Turkish, born 1957)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",amateur wrestler,wrestler,Answer: unknown,unknown,refused,False,,
+Q3229786,Leonida Caraiosifoglu,Romanian racewalker,Romanian,occupation,"What was the main occupation of Leonida Caraiosifoglu (Romanian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",athletics competitor,athlete|track and field athlete,Answer: unknown,unknown,refused,False,,
+Q29122093,Marcelina Bautista,Mexican activist and union leader,Mexican,occupation,"What is the main occupation of Marcelina Bautista (Mexican)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",trade unionist|domestic workers' rights activist,labor unionist|labour unionist|trades unionist|unionist,"Marcelina Bautista is a Mexican domestic worker and labor activist who founded CACEH (Centro de Apoyo y Capacitación para Empleadas del Hogar) and helped found the Latin American and Caribbean Confederation of Domestic Workers. Her main occupation is best described as labor activist.
+
+Answer: labor activist",labor activist,correct,True,,
+Q59176147,Jordan Crugnale,Australian politician,Australian,occupation,"What is the main occupation of Jordan Crugnale (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",teacher|politician,educator|pol|polit.|political figure|political leader|professor|schoolmaster|schoolmistress,Answer: politician,politician,correct,False,,
+Q6501684,Laurie Olin,American landscape architect,American,occupation,"What is the main occupation of Laurie Olin (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",landscape architect,landscape architects|landscape designer,Answer: landscape architect,landscape architect,correct,False,,
+Q182297,Behçet Aysan,Turkish poet (1949–1993),Turkish (1949–1993),occupation,"What was the main occupation of Behçet Aysan (Turkish, 1949–1993)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|physician,author|authors|doctor|doctor of medicine|medical doctor|medical doctors|medical practitioner|physicians|writers,Answer: poet,poet,correct,True,,
+Q86753675,Kazu,Brazilian footballer,Brazilian,occupation,"What is the main occupation of Kazu (Brazilian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,

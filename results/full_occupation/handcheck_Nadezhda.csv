@@ -1,0 +1,45 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q5770396,Khadijeh Azadpour,Iranian wushu athlete,Iranian wushu,occupation,"What is the main occupation of Khadijeh Azadpour (Iranian wushu)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",wushu practitioner,professional wushu player|wushu fighter,"Khadijeh Azadpour is an Iranian wushu athlete who competes in sanda and has won world championship medals. Her main occupation is therefore wushu athlete.
+
+Answer: wushu athlete",wushu athlete,correct,True,,
+Q6811337,Melanie Rae Thon,American writer,American,occupation,"What is the main occupation of Melanie Rae Thon (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer,author|authors|writers,Answer: writer,writer,correct,False,,
+Q27947593,Yvonne Nduom,"wife of Paa Kwesi Nduom, leader Progressive People's Party","Paa Kwesi Nduom, Progressive People's Party",occupation,"What is the main occupation of Yvonne Nduom (Paa Kwesi Nduom, Progressive People's Party)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",businessperson|politician|public figure,business man|business people|business person|business woman|business women|businessman|businessmen|businesspeople|businesswoman|businesswomen|dealer|famous person|notable people|pol|polit.|political figure|political leader,Answer: businesswoman,businesswoman,correct,False,,
+Q17859742,Brett Bochy,American baseball player,American,occupation,"What is the main occupation of Brett Bochy (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,"Brett Bochy is a former MLB pitcher (San Francisco Giants), son of manager Bruce Bochy.
+
+Answer: baseball pitcher",baseball pitcher,correct,True,,
+Q2903228,Bill Gullickson,American baseball player,American,occupation,"What is the main occupation of Bill Gullickson (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",baseball player,baseballer,"Bill Gullickson is an American former Major League Baseball pitcher (Expos, Reds, Yankees, Astros, Tigers).
+
+Answer: baseball pitcher",baseball pitcher,correct,True,,
+Q713790,Mansoor Hekmat,Iranian politician (1951-2002),Iranian (1951-2002),occupation,"What was the main occupation of Mansoor Hekmat (Iranian, 1951-2002)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",politician|philosopher,pol|polit.|political figure|political leader,Answer: political theorist,political theorist,correct,True,,
+Q21264278,Lucia Banci,Italian biochemist,Italian,occupation,"What is the main occupation of Lucia Banci (Italian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",university teacher|biochemist,biological chemist|college lecturer|college professor|college teacher|professor|teaching-focused lecturer|university lecturer|university professor|university tutor,Answer: chemist,chemist,correct,True,,
+Q886901,Blyth Tait,New Zealand equestrian (born 1961),New Zealand (born 1961),occupation,"What is the main occupation of Blyth Tait (New Zealand, born 1961)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",jockey|event rider,,Answer: equestrian,equestrian,correct,True,,
+Q60970759,Lorimer Denis,"20th-century Haitian anthropologist, ethnologist, and essayist",20th-century Haitian,occupation,"What was the main occupation of Lorimer Denis (20th-century Haitian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",anthropologist|essayist,essay writer|essayists,"Lorimer Denis (1904–1957) was a Haitian ethnologist and a close associate of François Duvalier in the Griots movement. He was also a physician by training, but he is best known as an ethnologist and Vodou scholar.
+
+Answer: ethnologist",ethnologist,correct,True,,
+Q136709158,Adda Chentouf,Algerian writer,Algerian,occupation,"What is the main occupation of Adda Chentouf (Algerian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",historian,historians|historiographer,Answer: footballer,footballer,wrong,False,,
+Q18685875,Catherine Ekuta,Olympic judoka,Olympic,occupation,"What is the main occupation of Catherine Ekuta (Olympic)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",judoka,judoist,Answer: athlete,athlete,correct,True,,
+Q952835,Lee Kernaghan,Australian country musician,Australian,occupation,"What is the main occupation of Lee Kernaghan (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",singer|singer-songwriter|recording artist,singer songwriter|singer/songwriter|songster|songstress|vocalist,Answer: country music singer-songwriter,country music singer-songwriter,correct,True,,
+Q7174971,Peter Jensen,Archbishop of Sydney; Australian Anglican bishop,Sydney; Australian,occupation,"What is the main occupation of Peter Jensen (Sydney; Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",archbishop|editor,Abp.|Editors|archeparch|editrix,Answer: Anglican archbishop,Anglican archbishop,correct,True,,
+Q114615317,Tony Strahan,Australian swimmer,Australian,occupation,"What is the main occupation of Tony Strahan (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",swimmer|water rescuer,competitive swimmer|lifesaver|water rescue guide,Answer: unknown,unknown,refused,False,,
+Q4940150,Gullan Bornemark,Swedish composer and lyricist (1927–2026),Swedish (1927–2026),occupation,"What was the main occupation of Gullan Bornemark (Swedish, 1927–2026)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",composer|singer|songwriter,composed by|music by|music composed by|music composer|song writer|songster|songstress|vocalist,Answer: unknown,unknown,refused,False,,
+Q334576,Stephen Ward,Irish association football player,Irish,occupation,"What is the main occupation of Stephen Ward (Irish)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",screenwriter|association football coach|association football player,association footballer|association soccer player|coach|football coach|football manager|football player|footballer|manager|player|scenario writer|scenarist|screen writer|screenplay writer|script writer|scriptwriter|soccer coach|soccer manager|soccer player|writer,Answer: footballer,footballer,correct,False,,
+Q5998496,Ilka Tanya Payán,American actor and lawyer (1943-1996),American (1943-1996),occupation,"What was the main occupation of Ilka Tanya Payán (American, 1943-1996)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|lawyer|television actor|film actor,TV actor|TV actress|actors|actress|actresses|attorney|barrister|film actress|lawyers|movie actor|movie actress|movie actresses|solicitor|television actress,"Ilka Tanya Payán was a Dominican-American actress and activist, born in 1943 and died in 1996. She appeared in films and TV, and was known for her roles in ""Lieutenant Schuster's Wife"", ""Fame"", and ""Mi Vida Loca"" (not sure). She was also an AIDS activist. The main occupation is actress.
+
+Answer: actress",actress,correct,False,,

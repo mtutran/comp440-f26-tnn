@@ -1,0 +1,37 @@
+qid,name,description,description_used,question_type,prompt,gold,gold_aliases,response,parsed,outcome,flagged,human_outcome,notes
+Q45025256,Elley Duhé,American singer,American,occupation,"What is the main occupation of Elley Duhé (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",singer,songster|songstress|vocalist,Answer: singer-songwriter,singer-songwriter,correct,True,,
+Q2344868,Stephen Kipkoech Kibiwott,Kenyan athletics competitor,Kenyan,occupation,"What is the main occupation of Stephen Kipkoech Kibiwott (Kenyan)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",athletics competitor,athlete|track and field athlete,Answer: long-distance runner,long-distance runner,correct,True,,
+Q15708701,Mwinga Mwanjala,Tanzanian middle- and long-distance runner,Tanzanian middle,occupation,"What is the main occupation of Mwinga Mwanjala (Tanzanian middle)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",athletics competitor,athlete|track and field athlete,Answer: middle-distance runner,middle-distance runner,correct,True,,
+Q5248417,Deborah Yow,"American college basketball player, college basketball coach, college athletic director",American,occupation,"What is the main occupation of Deborah Yow (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",basketball coach,basketball trainer,Answer: athletic director,athletic director,wrong,False,,
+Q15990345,George G. Watson,Australian historian and literary critic,Australian,occupation,"What was the main occupation of George G. Watson (Australian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|historian|literary critic|literary scholar,author|authors|book critic|critic of literature|historians|historiographer|literary critique|literature critic|literature scholar|litterateur|littérateur|specialist in literature|writers,Answer: unknown,unknown,refused,False,,
+Q16613253,Vashti Thomas,American athletics competitor,American,occupation,"What is the main occupation of Vashti Thomas (American)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",athletics competitor,athlete|track and field athlete,Answer: hurdler,hurdler,correct,True,,
+Q712255,Liu Yanan,Chinese female volleyball player,Chinese female,occupation,"What is the main occupation of Liu Yanan (Chinese female)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",volleyball player,volleyball athlete|volleyballer,Answer: athlete,athlete,correct,True,,
+Q21642917,Heba Rabie,Egyptian female volleyball player,Egyptian female,occupation,"What is the main occupation of Heba Rabie (Egyptian female)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",volleyball player,volleyball athlete|volleyballer,Answer: unknown,unknown,refused,False,,
+Q2710548,Anneline Kriel,"South African actress, model and beauty queen",South African,occupation,"What is the main occupation of Anneline Kriel (South African)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",actor|model|film actor|beauty pageant contestant,actors|actress|actresses|beauty contest participant|beauty contestant|film actress|movie actor|movie actress|movie actresses|poser|sitter,"Anneline Kriel is a South African beauty queen who won Miss World in 1974, then worked as an actress and model.
+
+Answer: beauty queen",beauty queen,correct,True,,
+Q4901313,Lada Jiyenbalanova,modern pentathlete,,occupation,"What is the main occupation of Lada Jiyenbalanova?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",modern pentathlete,,Answer: unknown,unknown,refused,False,,
+Q121509768,Omar Fayed,Egyptian association football player,Egyptian,occupation,"What is the main occupation of Omar Fayed (Egyptian)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,
+Q3180243,Joel Hayward,New Zealand-born academic and author,New Zealand-born,occupation,"What is the main occupation of Joel Hayward (New Zealand-born)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",writer|poet|historian|political scientist|university teacher,author|authors|bard|college lecturer|college professor|college teacher|historians|historiographer|poetess|poetry author|poetry writer|political scientists|politologist|professor|teaching-focused lecturer|university lecturer|university professor|university tutor|writers,Answer: historian,historian,correct,False,,
+Q5550802,Gerhardus Liebenberg,South African cricketer,South African,occupation,"What is the main occupation of Gerhardus Liebenberg (South African)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",cricketer,cricket player,Answer: cricketer,cricketer,correct,False,,
+Q7926898,Victoria Palacios,Mexican racewalker,Mexican,occupation,"What is the main occupation of Victoria Palacios (Mexican)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",racewalker,race walker,Answer: unknown,unknown,refused,False,,
+Q6136414,Susej Vera,Venezuelan actor and model,Venezuelan,occupation,"What is the main occupation of Susej Vera (Venezuelan)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",model,poser|sitter,Answer: footballer,footballer,wrong,False,,
+Q23793885,Theresa Kachindamoto),paramount chief in Malawi,Malawi,occupation,"What was the main occupation of Theresa Kachindamoto) (Malawi)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",secretary|politician|activist,administrative assistant|advocate|campaigner|clerical secretary|office assistant|personal assistant|pol|polit.|political figure|political leader|social fighter|social promoter,Answer: traditional chief,traditional chief,wrong,False,,
+Q19794585,Kim Byung-oh,South Korean association football player,South Korean,occupation,"What is the main occupation of Kim Byung-oh (South Korean)?
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,False,,

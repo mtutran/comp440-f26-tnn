@@ -20,6 +20,22 @@ all runs together under the $30 budget:
         --price-in 2 --price-out 10 --max-total-cost 30 --max-cost 15 \
         --out results/full_sonnet_2048
 
+How the occupation question was run (by Nadezhda with the project key). The
+pilot (2026-12-05) used 6 random people per stratum of the full sample; the
+first version is kept in results/pilot_occupation_v1/ (see docs/pilot_notes.md,
+section 4). The full run (2026-12-06) reused the pilot's 216 answers from the
+cache and asked the other 2,756: $6.25, 26 minutes, no errors or cut-off
+replies; results in results/full_occupation/:
+    python -m llm_eval.run_eval --people data/processed/llm_input_full.csv \
+        --question-types occupation --per-stratum 6 \
+        --provider anthropic --model claude-sonnet-5-5 \
+        --price-in 2 --price-out 10 --max-total-cost 30 --max-cost 2 \
+        --out results/pilot_occupation
+    python -m llm_eval.run_eval --people data/processed/llm_input_full.csv \
+        --question-types occupation --provider anthropic --model claude-sonnet-5-5 \
+        --price-in 2 --price-out 10 --max-total-cost 30 --max-cost 10 \
+        --out results/full_occupation
+
 Demo with a fake model (no API key, no cost):  make demo
 
 Answers are cached, so re-running a command re-grades from the cache without new
