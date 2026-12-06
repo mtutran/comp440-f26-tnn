@@ -30,7 +30,7 @@ Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'A
 Q71985592,Tsotne Nadaraia,Georgian association football player,Georgian,occupation,"What is the main occupation of Tsotne Nadaraia (Georgian)?
 Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: unknown,unknown,refused,FALSE,refused,
 Q129638041,Grace Wamue Ngare,Kenyan academic,Kenyan,occupation,"What is the main occupation of Grace Wamue Ngare (Kenyan)?
-Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",academic,academics|don,Answer: professor,professor,correct,TRUE,refused,
+Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",academic,academics|don,Answer: professor,professor,correct,TRUE,correct,
 Q15459789,Mehdi Shiri,Iranian association football player,Iranian,occupation,"What is the main occupation of Mehdi Shiri (Iranian)?
 Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'.",association football player,association footballer|association soccer player|football player|footballer|player|soccer player,Answer: footballer,footballer,correct,FALSE,correct,
 Q6153657,Janet Yawson,Ghanaian long jumper,Ghanaian,occupation,"What is the main occupation of Janet Yawson (Ghanaian)?
