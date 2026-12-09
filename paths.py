@@ -11,4 +11,3 @@ PROCESSED = DATA / "processed"     # samples, coverage, LLM input
 RESULTS = ROOT / "results"         # LLM runs: responses, summaries, hand-check sheets
 CACHE = ROOT / "cache"             # LLM answer cache + spending record (not in git)
 DOCS = ROOT / "docs"
-FIGURES = ROOT / "figures"

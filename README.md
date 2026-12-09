@@ -194,7 +194,6 @@ docs/                pilot notes, design of the asking and grading, QLever check
 data/raw/            downloads and query caches
 data/reference/      lookup tables: regions, country names, occupations
 data/processed/      samples, coverage, the questions' input
-figures/             early PopQA popularity plot
 results/             model runs and analysis:
   full_sonnet_2048/    full run: birth year and citizenship, 3,000 people
   full_occupation/     full run: occupation, 2,972 people (28 have none on Wikidata)
