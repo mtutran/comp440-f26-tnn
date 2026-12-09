@@ -229,4 +229,5 @@ spending record and stayed on the one computer that ran the paid queries.
 
 We used Claude Code to help us throughout the project, including writing some
 code, reviewing code, debugging and documentation. We designed the study, made
-the decisions and checked the results ourselves.
+the decisions, checked the results ourselves, and reviewed and edited all of the
+writing.
