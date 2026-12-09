@@ -224,3 +224,9 @@ spending record and stayed on the one computer that ran the paid queries.
 | Occupation pilots and full run | 2026-12-05 and 2026-12-06, `results/pilot_occupation/`, `results/full_occupation/`; hand-check in progress |
 | Analysis of the full runs | 2026-12-09, `results/full_analysis/` |
 | API spending | $21.90 of our $30 budget (pilot $1.51, full run $13.63, occupation pilots $0.50, occupation full run $6.25) |
+
+## Acknowledgment
+
+We used Claude Code to help us throughout the project, including writing some
+code, reviewing code, debugging and documentation. We designed the study, made
+the decisions and checked the results ourselves.
