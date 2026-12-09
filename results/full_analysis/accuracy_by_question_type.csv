@@ -1,0 +1,4 @@
+question_type,accuracy,accuracy_answered_only,refusal_rate,n
+birth_year,0.277,0.429,0.355,3000
+citizenship,0.803,0.834,0.037,3000
+occupation,0.53,0.775,0.316,2972

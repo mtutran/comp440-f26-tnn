@@ -1,0 +1,5 @@
+,odds_ratio,ci_low,ci_high,p
+Intercept,0.329,0.302,0.358,0.0
+citizenship,15.856,13.976,17.988,0.0
+occupation,3.705,3.353,4.095,0.0
+z_pv,2.664,2.48,2.861,0.0

@@ -1,0 +1,9 @@
+,adjusted_accuracy,ci_low,ci_high
+Africa,0.549,0.525,0.577
+Asia,0.54,0.518,0.567
+Latin America & Caribbean,0.514,0.493,0.54
+Oceania,0.474,0.446,0.498
+Europe,0.573,0.548,0.598
+Northern America,0.57,0.538,0.595
+women,0.522,0.508,0.538
+men,0.551,0.535,0.566
