@@ -1,3 +1,20 @@
+"""
+pilot_analysis.py - first look at the pilot results (200 people, birth year
+and citizenship), used to plan the full analysis.
+Author: Nayla Trigueros Ortiz
+
+COMP 440 Final Project, analysis of the pilot.
+
+Inputs:  data/processed/study_sample_pilot.csv, coverage_pilot.csv and
+         results/pilot_sonnet_2048/responses.csv
+Outputs: results/pilot_analysis/ (accuracy tables by gender, region and
+         page-view quartile, figures A-C, the merged table)
+
+Run from the repository root:  python analysis/pilot_analysis.py
+No API calls. With only 200 people, these numbers are rough; the full run
+(analysis/full_analysis.py) replaces them.
+"""
+
 import os
 import numpy as np
 import pandas as pd

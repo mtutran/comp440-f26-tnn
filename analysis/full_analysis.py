@@ -1,3 +1,30 @@
+"""
+full_analysis.py - the statistics for the full run: does accuracy track
+Wikipedia coverage, and does that differ by gender and region?
+Author: Nayla Trigueros Ortiz
+
+COMP 440 Final Project, step 12 (analysis of the full run).
+
+Inputs:  the full sample and its coverage (data/processed/study_sample_full.csv,
+         coverage_full.csv) and the graded answers to all three questions
+         (results/full_sonnet_2048/responses.csv,
+          results/full_occupation/occu_responses.csv)
+Outputs: results/full_analysis/
+    accuracy_by_*.csv        share correct and share "unknown" by question,
+                             gender, region and page-view decile
+    coefficients_M0..M3.csv  logistic regressions of "correct" on coverage
+                             (page views, article length, edits, languages),
+                             gender and region; model_comparison.csv compares them
+    robustness.csv           the main model refit with one thing changed
+                             (strict grading, +-1 year, one question at a time...)
+    adjusted_accuracy.csv    predicted accuracy per region and gender with
+                             coverage held the same, with bootstrap 95% CIs
+    fig1..fig7 *.png         the figures; merged_full.csv, the merged table
+
+Run from the repository root:  python analysis/full_analysis.py  (or: make analysis)
+No API calls; takes about a minute.
+"""
+
 import os
 import numpy as np
 import pandas as pd

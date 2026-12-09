@@ -1,3 +1,11 @@
+"""
+test_prepare_input.py - tests for building the questions' input
+(llm_eval/prepare_input.py): names, occupations, and the historical-state
+table (e.g. "China" must not count as correct for a Taiwanese person).
+
+COMP 440 Final Project. Run with:  make test  (or: python -m pytest)
+"""
+
 import pandas as pd
 
 from llm_eval.grader import Grader, CORRECT, WRONG

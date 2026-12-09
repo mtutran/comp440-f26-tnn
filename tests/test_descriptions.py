@@ -1,3 +1,10 @@
+"""
+test_descriptions.py - tests for description cleaning (llm_eval/descriptions.py):
+each question's answer must be removed from the description, and nothing else.
+
+COMP 440 Final Project. Run with:  make test  (or: python -m pytest)
+"""
+
 import pytest
 
 from llm_eval.descriptions import DescriptionCleaner

@@ -1,3 +1,11 @@
+"""
+test_grader.py - tests for the automatic grader (llm_eval/grader.py): year
+formats, country names and former countries, occupations and their "kind of"
+links, refusals, and answers with several values.
+
+COMP 440 Final Project. Run with:  make test  (or: python -m pytest)
+"""
+
 import pytest
 
 from llm_eval.grader import Grader, CORRECT, WRONG, REFUSED, parse_years

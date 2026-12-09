@@ -9,5 +9,6 @@ Steps, in the order they were built (each is a module: python -m sampling.<name>
     6. find_missing_citizenships data/reference/citizenship_counts.csv; then steps 3
                                  and 5 were re-run so every citizenship held by 50+
                                  candidates is mapped
-    7. fetch_coverage            data/processed/coverage_pilot.csv
+    7. fetch_coverage            data/processed/coverage_pilot.csv, coverage_full.csv
+    7b. fetch_reference_facts    data/processed/reference_facts_full.csv (occupations)
 """

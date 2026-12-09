@@ -7,8 +7,9 @@ pilot is in [`pilot_notes.md`](pilot_notes.md).
 |---|---|---|
 | `prepare_input.py` | 8 | sample + reference tables → `data/processed/llm_input_pilot.csv` |
 | `fetch_country_aliases.py` | 8 | country names, aliases, demonyms from Wikidata → `data/reference/country_name_aliases.csv` |
-| `templates.py` | 9 | the two question templates and the system prompt |
-| `descriptions.py` | 9 | removes answer leaks (nationality, years) from descriptions |
+| `templates.py` | 9 | the three question templates and the system prompt |
+| `descriptions.py` | 9 | removes answer leaks (nationality, years, job titles) from descriptions |
+| `occupations.py` | 9 | Wikidata's job names and "kind of" links, for grading occupations and cleaning descriptions |
 | `query.py` | 9 | LLM client: answer cache, spending caps, retries, token/latency logging |
 | `run_eval.py` | 9 | ask + grade every question; summary; hand-check sheets |
 | `grader.py`, `countries.py` | 9, 11 | correct / wrong / refused; country names and historical states |
@@ -26,6 +27,8 @@ Built by `prepare_input.py` from the study sample (`data/processed/study_sample_
 | `birth_year` | 1867-11-07 | gold: a year or ISO date; several valid values joined with `\|` |
 | `citizenship` | Poland\|France | gold: country names (converted from Wikidata IDs) joined with `\|` |
 | `is_deceased` | true | from Wikidata's date of death; picks "is" or "was" |
+| `occupation` | physicist\|chemist | gold: occupation names joined with `\|` (added for the third question) |
+| `occupation_aliases` | chemists | other English names for those occupations |
 
 ## The questions
 
@@ -33,6 +36,12 @@ System prompt: answer with one line `Answer: <value>`, or `Answer: unknown`.
 
 - **birth_year**: "In what year was {name} ({description}) born? Give only the year as digits, e.g. 'Answer: 1952'. For years before the common era write e.g. 'Answer: 384 BC'. If you do not know, write 'Answer: unknown'."
 - **citizenship**: "Of which country {is/was} {name} ({description}) a citizen? Give only the country name… If the person held more than one citizenship, list them separated by semicolons…"
+- **occupation** (added after the first full run, at our professor's suggestion of a question with more depth): "What {is/was} the main occupation of {name} ({description})? Give one short job title, e.g. 'Answer: architect'. If you do not know, write 'Answer: unknown'."
+
+We picked occupation over education because Wikidata lists an occupation for
+99% of our sample, evenly across regions, genders and coverage levels, but
+education for only 37%, so education would have measured Wikidata's gaps
+rather than the model's.
 
 `TEMPLATE_VERSION` in `templates.py` is part of every cache key, so a change of
 wording can never reuse answers to the old wording.
@@ -46,6 +55,7 @@ Wikidata descriptions often contain the answer: "**Polish-French** physicist
 |---|---|---|
 | citizenship | country names, nationality words, "-born" | physicist and chemist, 1867–1934 |
 | birth_year | years, date ranges, centuries, decades | Polish-French physicist and chemist |
+| occupation | any of the 22,468 job names on Wikidata | Polish-French (1867–1934) |
 
 The description actually sent is saved in `description_used` (in `responses.csv`
 and the hand-check sheets), so checkers could flag leaks that slipped through.
@@ -115,6 +125,9 @@ the cache is step 11.
 | historical states | match any modern successor (Kingdom of Italy ↔ Italy; Soviet Union ↔ Ukraine) |
 | a historical name that already means one country | treated as that country ("China" = People's Republic, not Taiwan) |
 | unknown country name | plain string match against gold; flagged `unrecognized` |
+| occupation, same job | exact name or alternative name; male and female forms count as the same (actress = actor) |
+| occupation, more specific job | correct if Wikidata says it is a kind of the person's job, up to 3 links (radiologist → physician); flagged `partial_match` |
+| occupation, one step broader | correct ("artist" for a painter), but never a vague word like "worker" or "player"; flagged `partial_match` |
 
 **Known limitations:**
 - England, Scotland and Wales count as the United Kingdom.

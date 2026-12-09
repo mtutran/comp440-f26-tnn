@@ -25,7 +25,8 @@ pilot (2026-12-05) used 6 random people per stratum of the full sample; the
 first version is kept in results/pilot_occupation_v1/ (see docs/pilot_notes.md,
 section 4). The full run (2026-12-06) reused the pilot's 216 answers from the
 cache and asked the other 2,756: $6.25, 26 minutes, no errors or cut-off
-replies; results in results/full_occupation/:
+replies; results in results/full_occupation/ (its responses.csv was later
+renamed occu_responses.csv):
     python -m llm_eval.run_eval --people data/processed/llm_input_full.csv \
         --question-types occupation --per-stratum 6 \
         --provider anthropic --model claude-sonnet-5-5 \
