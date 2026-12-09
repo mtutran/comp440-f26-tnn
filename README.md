@@ -16,8 +16,7 @@ languages, and others have a short English stub. We wanted to know:
 We asked Claude Sonnet 5.5 three questions about 3,000 people:
 1. **What year were they born?**
 2. **Which country were they a citizen of?**
-3. **What was their main occupation?** (added at our professor's suggestion, as
-   a question with more depth)
+3. **What was their main occupation?** 
 
 ## What we did
 
