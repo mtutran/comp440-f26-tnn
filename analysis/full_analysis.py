@@ -201,7 +201,8 @@ plt.savefig(f"{out}/fig3_accuracy_by_region.png", dpi=200)
 plt.close()
 
 # fig 4: odds ratios from the main model (region compared to europe)
-t = table(m2).drop(["Intercept", "citizenship", "occupation"]).iloc[::-1]
+regions = ["Africa", "Asia", "Latin America & Caribbean", "Oceania", "Northern America"]
+t = table(m2).loc[regions].iloc[::-1]
 plt.figure(figsize=(6, 4.5))
 plt.errorbar(t.odds_ratio, range(len(t)), xerr=[t.odds_ratio - t.ci_low, t.ci_high - t.odds_ratio], fmt="o", capsize=3)
 plt.axvline(1, color="gray", ls="--")
